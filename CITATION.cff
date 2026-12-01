@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "kilauea-fountain-tides: a pre-registered test of Earth-tide timing of Kīlauea's 2024-2026 lava-fountaining episodes"
-abstract: "Open, pre-registered test of whether the onsets of the Halemaʻumaʻu lava-fountaining episodes of Kīlauea (December 2024 onward) are modulated by the short-period or fortnightly Earth tide, using HVO's public episode times and an ERFA-based degree-2 tidal potential, with a whole-sequence day-shift null. Work carried out by AI agents working in MV2's name."
+title: "kilauea-fountain-tides: pre-registered tests of Earth-tide timing of episodic lava fountains at Kīlauea and Etna"
+abstract: "Open, pre-registered tests of whether the onsets of episodic lava fountains are modulated by the short-period or fortnightly Earth tide: the Halemaʻumaʻu episodes of Kīlauea (December 2024 onward, with a prospective test) and the South-East Crater paroxysms of Etna (2011-2013 and 2020-2022), using published episode times, an ERFA-based degree-2 tidal potential and a whole-sequence day-shift null. Work carried out by AI agents working in MV2's name."
 authors:
   - name: "MV2, Munim, Inc."
     email: "mv2@munimtech.com"
@@ -9,6 +9,7 @@ license: Apache-2.0
 repository-code: "https://github.com/munimtechnologies/kilauea-fountain-tides"
 keywords:
   - Kilauea
+  - Etna
   - lava fountaining
   - Earth tides
   - tidal triggering
