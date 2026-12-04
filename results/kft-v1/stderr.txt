@@ -1,0 +1,19 @@
+===== setup-01-pip: pip install -r requirements.txt
+
+===== run-01-python: python -m unittest -v test_kilauea_tides
+test_hst_to_utc (test_kilauea_tides.TestParse.test_hst_to_utc) ... ok
+test_table (test_kilauea_tides.TestParse.test_table) ... ok
+test_transcription_file (test_kilauea_tides.TestParse.test_transcription_file) ... ok
+test_cosine_phase (test_kilauea_tides.TestPhase.test_cosine_phase) ... ok
+test_outside_is_nan (test_kilauea_tides.TestPhase.test_outside_is_nan) ... ok
+test_schuster (test_kilauea_tides.TestStats.test_schuster) ... ok
+test_shift_p (test_kilauea_tides.TestStats.test_shift_p) ... ok
+test_moon_phase_geometry (test_kilauea_tides.TestTideModel.test_moon_phase_geometry) ... ok
+test_potential_size (test_kilauea_tides.TestTideModel.test_potential_size) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.650s
+
+OK
+
+===== run-02-python: python kilauea_tides.py --out-dir /out --wait-minutes 60

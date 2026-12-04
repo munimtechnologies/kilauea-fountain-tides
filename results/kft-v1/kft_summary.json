@@ -1,0 +1,164 @@
+{
+ "version": "0.1.0",
+ "page_url": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information",
+ "freeze_utc": "2026-12-01T12:00Z",
+ "site": {
+  "lat": 19.4069,
+  "lon": -155.2834,
+  "h_m": 1000.0
+ },
+ "prereg_public": true,
+ "prereg_wait_min": 0.0,
+ "page_fetch_error": null,
+ "page_parse_notes": [
+  "episode 1 appears twice; first kept",
+  "episode 2 appears twice; first kept",
+  "episode 3 appears twice; first kept",
+  "episode 4 appears twice; first kept",
+  "episode 5 appears twice; first kept",
+  "episode 6 appears twice; first kept",
+  "episode 7 appears twice; first kept",
+  "episode 8 appears twice; first kept",
+  "episode 9 appears twice; first kept",
+  "episode 10 appears twice; first kept",
+  "episode 11 appears twice; first kept",
+  "episode 12 appears twice; first kept",
+  "episode 13 appears twice; first kept",
+  "episode 14 appears twice; first kept",
+  "episode 15 appears twice; first kept",
+  "episode 16 appears twice; first kept",
+  "episode 17 appears twice; first kept",
+  "episode 18 appears twice; first kept",
+  "episode 19 appears twice; first kept",
+  "episode 20 appears twice; first kept",
+  "episode 21 appears twice; first kept",
+  "episode 22 appears twice; first kept",
+  "episode 23 appears twice; first kept",
+  "episode 24 appears twice; first kept",
+  "episode 25 appears twice; first kept",
+  "episode 26 appears twice; first kept",
+  "episode 27 appears twice; first kept",
+  "episode 28 appears twice; first kept",
+  "episode 29 appears twice; first kept",
+  "episode 30 appears twice; first kept",
+  "episode 31 appears twice; first kept",
+  "episode 32 appears twice; first kept",
+  "episode 33 appears twice; first kept",
+  "episode 34 appears twice; first kept",
+  "episode 35 appears twice; first kept",
+  "episode 36 appears twice; first kept",
+  "episode 37 appears twice; first kept",
+  "episode 38 appears twice; first kept",
+  "episode 39 appears twice; first kept",
+  "episode 40 appears twice; first kept",
+  "episode 41 appears twice; first kept",
+  "episode 42 appears twice; first kept",
+  "episode 43 appears twice; first kept",
+  "episode 44 appears twice; first kept",
+  "episode 45 appears twice; first kept",
+  "episode 46 appears twice; first kept",
+  "episode 47 appears twice; first kept",
+  "episode 48 appears twice; first kept",
+  "episode 49 appears twice; first kept",
+  "episode 50 appears twice; first kept",
+  "episode 51 appears twice; first kept",
+  "episode 52 appears twice; first kept",
+  "episode 53 appears twice; first kept",
+  "episode 54 appears twice; first kept",
+  "episode 55 appears twice; first kept",
+  "episode 56 appears twice; first kept",
+  "episode 57 appears twice; first kept"
+ ],
+ "page_vs_transcription_mismatches": [],
+ "onset_source": "usgs_page",
+ "n_retrospective": 57,
+ "n_prospective": 0,
+ "tide_seconds": 34.8,
+ "model_checks": {
+  "uz_max_m": 0.37504610696985685,
+  "uz_min_m": -0.18881504716971406,
+  "cos2E_new_moon_2025-01-29T12:36Z": 0.9910272321874201,
+  "cos2E_full_moon_2025-01-13T22:27Z": 0.9871594835639973,
+  "cos2E_first_quarter_2025-02-05T08:02Z": -0.9999991686946549,
+  "n_extrema": 5881,
+  "half_cycle_hours_min_median_max": [
+   2.978078037897746,
+   6.197205829487906,
+   9.617257975141207
+  ],
+  "G1_pass": true
+ },
+ "G0_pass": true,
+ "primary": {
+  "n": 57,
+  "P1": {
+   "n": 57,
+   "R": 0.1632447478801655,
+   "p_schuster": 0.21893414120229984,
+   "mean_phase_deg": 181.57998292437358,
+   "p_shift": 0.3393103448275862,
+   "R_null_q975": 0.24547477637643383,
+   "R_null_median": 0.14041911729994286
+  },
+  "P1_moon_only": {
+   "n": 57,
+   "R": 0.1873359277423836,
+   "p_schuster": 0.13528105985194813,
+   "mean_phase_deg": 146.39165613505335,
+   "p_shift": 0.1503448275862069
+  },
+  "P2": {
+   "C": 0.003973347406503158,
+   "p_shift": 0.46620689655172415,
+   "C_null_q975": 0.15122961455973308,
+   "C_null_q025": -0.17585144856232932
+  },
+  "range_index": {
+   "mean_percentile": 49.915731480101954,
+   "p_shift_high": 0.49379310344827587
+  },
+  "n_shifts": 724
+ },
+ "P1_pass": false,
+ "P2_pass": false,
+ "headline": "no detectable tidal modulation",
+ "detectable_modulation_amplitude_approx": 0.49094955275286767,
+ "report_only": {
+  "episodes_18_on": {
+   "n": 40,
+   "P1": {
+    "n": 40,
+    "R": 0.18376554561721925,
+    "p_schuster": 0.25903527484602634,
+    "mean_phase_deg": 170.60908384511868,
+    "p_shift": 0.30758620689655175,
+    "R_null_q975": 0.26308466892556975,
+    "R_null_median": 0.15398786506368545
+   },
+   "P1_moon_only": {
+    "n": 40,
+    "R": 0.2077283785367948,
+    "p_schuster": 0.17798728390443733,
+    "mean_phase_deg": 143.9433816522418,
+    "p_shift": 0.12413793103448276
+   },
+   "P2": {
+    "C": 0.07169342003331927,
+    "p_shift": 0.2924137931034483,
+    "C_null_q975": 0.13596976858976625,
+    "C_null_q025": -0.1594735263127513
+   },
+   "range_index": {
+    "mean_percentile": 51.29138206556479,
+    "p_shift_high": 0.4206896551724138
+   },
+   "n_shifts": 724
+  },
+  "time_of_day_HST": {
+   "n": 57,
+   "R": 0.15204743929181552,
+   "p_schuster": 0.26773699123459394,
+   "mean_phase_deg": 129.98062668811937
+  }
+ }
+}

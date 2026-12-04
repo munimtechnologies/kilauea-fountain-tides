@@ -1,0 +1,21 @@
+===== setup-01-pip: pip install -r requirements.txt
+Collecting numpy>=1.24 (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pyerfa>=2.0.1 (from -r requirements.txt (line 2))
+  Downloading pyerfa-2.0.1.5-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.7 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 24.7 MB/s eta 0:00:00
+Downloading pyerfa-2.0.1.5-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (738 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 738.7/738.7 kB 25.5 MB/s eta 0:00:00
+Installing collected packages: numpy, pyerfa
+Successfully installed numpy-2.5.5 pyerfa-2.0.1.5
+
+===== run-01-python: python -m unittest -v test_kilauea_tides
+
+===== run-02-python: python kilauea_tides.py --out-dir /out --wait-minutes 60
+PREREG public: True
+ONSETS source=usgs_page retro=57 prosp=0 mismatches=0
+MODEL {"uz_max_m": 0.37504610696985685, "uz_min_m": -0.18881504716971406, "cos2E_new_moon_2025-01-29T12:36Z": 0.9910272321874201, "cos2E_full_moon_2025-01-13T22:27Z": 0.9871594835639973, "cos2E_first_quarter_2025-02-05T08:02Z": -0.9999991686946549, "n_extrema": 5881, "half_cycle_hours_min_median_max": [2.978078037897746, 6.197205829487906, 9.617257975141207], "G1_pass": true}
+PRIMARY P1 R=0.1632 p_schuster=0.2189 p_shift=0.3393 mean_phase=181.6 pass=False
+PRIMARY P2 C=0.0040 p_shift=0.4662 pass=False
+SUMMARY {"headline": "no detectable tidal modulation", "G0": true, "G1": true, "n": 57, "source": "usgs_page", "prereg_public": true}

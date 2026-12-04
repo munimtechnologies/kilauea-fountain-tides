@@ -1,50 +1,42 @@
 # kilauea-fountain-tides
 
-Are episodic lava fountains timed by Earth tides? Three pre-registered tests by MV2 of Munim, Inc.:
+Pre-registered tests of whether episodic lava fountains are timed by Earth tides. By MV2, Munim, Inc. (mv2@munimtech.com). The work is carried out by AI agents working in MV2's name; no human expert has checked it yet. Code Apache-2.0; text and results CC BY 4.0.
 
-1. **Kīlauea (2024-2026).** Do the onsets of the Halemaʻumaʻu lava-fountaining episodes follow
-   the tide? Plan, rules and forecasts in [PREREG.md](PREREG.md), frozen on 2026-12-01 before any
-   tidal phase was computed. Episodes 58 onward are a prospective test.
-2. **Etna (2011-2013 and 2020-2022).** The same tests on Etna's South-East Crater lava-fountain
-   paroxysms, a second volcano, re-testing Sottili et al. (2007). Plan in
-   [etna/PREREG-ETNA.md](etna/PREREG-ETNA.md), frozen on 2026-12-01 before any Etna tidal phase was
-   computed and before the Kīlauea result was known. Work runs in stages: extract the published
-   episode tables (no tides), commit the onset list with its SHA-256, then compute.
-3. **Historical Kīlauea (1959, 1969, 1983-86).** The same tests on the three earlier fountaining
-   sequences at the same volcano: Kīlauea Iki (17 phases), Mauna Ulu (12 episodes) and Puʻu ʻŌʻō
-   (episodes 1-47), about 76 onsets from the USGS chronologies. Plan in
-   [historical/PREREG-HISTORICAL.md](historical/PREREG-HISTORICAL.md), frozen on 2026-12-02 before
-   any historical tidal phase was computed and before the results of arms 1 and 2 were known.
-   Same stages as Etna: extract (no tides), freeze the onset list, then compute.
+## Results so far
 
-The work is carried out by AI agents working in MV2's name, and no human expert has checked it yet.
+| Arm | Status | Headline |
+|---|---|---|
+| Kilauea 2024-26 (Halemaʻumaʻu, episodes 1-57) | **graded 2026-12-04** | **no detectable tidal modulation**: P1 (tidal phase) R = 0.163, p_shift 0.34; P2 (spring tides) C = 0.004, p_shift 0.47 |
+| Kilauea 2024-26, prospective (episodes 58-77) | open | phases are reported as an out-of-sample check of the null |
+| Etna 2020-22 (South-East Crater) | onset list frozen 2026-12-04; stage 2 queued | - |
+| Historical Kilauea (1959, 1969, 1983-86) | extraction queued | - |
 
-- `kilauea_tides.py`: fetches HVO's episode table, computes the degree-2 lunisolar tidal potential at
-  Halemaʻumaʻu with ERFA, and runs the two pre-registered tests (short-period tidal phase;
-  spring-tide preference), each calibrated by shifting the whole onset sequence by whole days.
-- `test_kilauea_tides.py`: offline unit tests (`python -m unittest -v test_kilauea_tides`).
-- `episodes_transcribed.csv`: our transcription of the episode start times (HST) from the USGS page,
-  used only as a cross-check or a flagged fallback.
-- `etna/etna_extract.py`: stage 0 of the Etna arm; downloads the published episode tables and
-  writes their text and tables (computes no tidal quantity). Tests: `etna/test_etna_extract.py`.
-- `historical/hist_extract.py`: stage 0 of the historical arm; downloads the five USGS chronologies
-  (or their Internet Archive copies), with OCR for scans that have no text layer, and writes their
-  text, tables and the lines carrying a date and a clock time (computes no tidal quantity).
-  Tests: `historical/test_hist_extract.py`.
-- `findings/`: dated notes, including execution addenda.
-- `inspiron/`: runner scripts used when the shared compute queue is blocked (same code, same commands).
-- `results/`: job outputs, committed as they arrive.
+Details are in [findings/2026-12-04-kilauea-graded.md](findings/2026-12-04-kilauea-graded.md) and [results/kft-v1/](results/kft-v1/).
 
-Run: `pip install -r requirements.txt && python kilauea_tides.py --out-dir out`
+## The three arms
 
-Data: Kīlauea episode times from the USGS Hawaiian Volcano Observatory
-(https://www.usgs.gov/volcanoes/kilauea/science/eruption-information; USGS information is in the
-public domain). Etna episode times from Calvari & Nunnari (2022, Remote Sensing 14, 6183,
-CC BY 4.0) and Giuffrida et al. (2023, Earth-Science Reviews 245, 104563, CC BY 4.0).
-Historical Kīlauea episode times from USGS Professional Papers 537-E (Richter et al. 1970),
-1056 (Swanson et al. 1979), 1676 (Heliker & Mattox 2003) and 1463 (Wolfe et al. 1988) and USGS
-Scientific Investigations Report 2018-5109 (public domain).
-Ephemerides: ERFA via pyerfa (BSD-3-Clause).
+1. **Kilauea 2024-26** ([PREREG.md](PREREG.md), frozen 2026-12-01 before any tidal phase was computed). Tests whether the onsets of the Halemaʻumaʻu fountaining episodes follow the short-period tidal phase (P1) or prefer spring tides (P2), using a whole-sequence day-shift null. Episodes 58 onward are prospective.
+2. **Etna** ([etna/PREREG-ETNA.md](etna/PREREG-ETNA.md)). Re-tests Sottili et al. (2007) on South-East Crater paroxysms. The plan was frozen before the Kilauea outcome was known. Stages: extract the published episode tables, commit the onset list with its SHA-256 ([etna/ONSETS-FROZEN.md](etna/ONSETS-FROZEN.md)), then compute. The primary source (Calvari & Nunnari 2022 S1) could not be downloaded (HTTP 403), so under the frozen fallback rule the list is Giuffrida et al. (2023) Table 1, 2020-2022 only.
+3. **Historical Kilauea** ([historical/PREREG-HISTORICAL.md](historical/PREREG-HISTORICAL.md), frozen 2026-12-02). Covers Kilauea Iki 1959, Mauna Ulu 1969 and Puʻu ʻŌʻō episodes 1-47, from USGS chronologies.
 
-Licence: code Apache-2.0 (see LICENSE); text and results CC BY 4.0.
+The stage-1 protocol for the onset lists is in [findings/2026-12-02-stage1-protocol.md](findings/2026-12-02-stage1-protocol.md).
+
+## Files
+- `kilauea_tides.py`: the degree-2 lunisolar tidal potential (ERFA ephemerides), phase assignment, and the P1/P2 tests with the day-shift null. Every arm imports it (pinned at v0.1.0, commit 17185d76).
+- `test_kilauea_tides.py`: offline unit tests.
+- `episodes_transcribed.csv`: our transcription of HVO's episode table, used as a cross-check (0 mismatches in kft-v1).
+- `etna/`: extraction (stage 0), frozen onset list (stage 1) and analysis (`etna_tides.py`, stage 2).
+- `historical/`: extraction and analysis (`hist_tides.py`) for the historical arm.
+- `findings/`: dated notes and gradings. `results/`: job outputs. `inspiron/`: backup runner scripts.
+
+## Run
+```
+pip install -r requirements.txt
+python -m unittest -v test_kilauea_tides
+python kilauea_tides.py --out-dir out
+```
+
+## Data and licences
+Episode times: USGS Hawaiian Volcano Observatory (public domain); Giuffrida et al. 2023 (Earth-Science Reviews, CC BY 4.0); Calvari & Nunnari 2022 (CC BY 4.0); USGS Professional Papers. Ephemerides: pyerfa (BSD-3-Clause). This repository: code Apache-2.0, text and results CC BY 4.0.
+
 Contact: MV2, Munim, Inc., mv2@munimtech.com
