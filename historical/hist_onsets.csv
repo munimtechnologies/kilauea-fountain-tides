@@ -1,0 +1,77 @@
+sequence,episode,start_hst,start_utc,precision,source,source_row,note,max_height_m
+S1,1,1959-11-14 20:08,1959-11-15 06:08,minute,USGS PP 537-E p. E5 (Summary of eruption),"The 1959 summit eruption of Kilauea Volcano began at 8:08p.m. on November 14, 1959, in Kilauea Iki Crater","narrative p. E7 says 'at about 20h08m a bright-orange fume cloud'; first fountains seen 20h30m",
+S1,2,1959-11-26 00:30,1959-11-26 10:30,minute,USGS PP 537-E p. E19 (Second phase),"At 00h30m, November 26, the second phase of activity was heralded by boiling lava and mild spattering in the throat of the vent.",phase start as stated by the narrative (no phase table in PP 537-E),
+S1,3,1959-11-28 16:30,1959-11-29 02:30,hour,USGS PP 537-E p. E20 (Third phase),"The third phase of eruptive activity began at about 16h30m on November 28, when blobs of spatter were again observed shooting above the rampart around the vent.",'about' -> precision hour,
+S1,4,1959-12-04 01:00,1959-12-04 11:00,hour,USGS PP 537-E p. E23 (Fourth phase),"At about 01hQQm, December 4, slight spattering was once more visible in the vent ... Thus began the fourth phase of activity","OCR '01hQQm' read as 01h00m; 'about' -> precision hour",
+S1,5,1959-12-06 14:48,1959-12-07 00:48,minute,USGS PP 537-E p. E25 (Fifth phase),"The fifth phase of activity began at 14h48m, December 6, when strong blue fume followed by minor bubbling was observed in the vent area.",,
+S1,6,1959-12-07 15:30,1959-12-08 01:30,minute,USGS PP 537-E p. E26 (Sixth phase),"at 15h30m, December 7, spatter that was again being tossed up in the vent heralded the start of the sixth phase.",,
+S1,7,1959-12-08 13:00,1959-12-08 23:00,hour,USGS PP 537-E p. E26 (Seventh phase),"The seventh phase started about 13h00m, December 8, with splashing and bubbling in the vent area.","'about' -> precision hour; narrative: low-level activity for almost 4 hours before a large fountain",
+S1,8,1959-12-10 15:15,1959-12-11 01:15,hour,USGS PP 537-E p. E28 (Eighth phase),"The vent and lake remained quiet until about 15h15m, December 10, when spatter was again observed being tossed out of the vent.","'about' -> precision hour; narrative: intermittent spattering for almost 11 hours before a fountain developed",
+S1,9,1959-12-13 05:08,1959-12-13 15:08,minute,USGS PP 537-E p. E29 (Ninth phase),"The ninth phase began at 0511 08m, December 13, with feeble spattering in the vent","OCR text layer renders the printed 'h' as '11' throughout (e.g. '1211 34m' next to '13h40m'); read as 05h08m",
+S1,10,1959-12-14 07:45,1959-12-14 17:45,minute,USGS PP 537-E p. E29-E31 (Tenth phase),"At 0711 45m, December 14, however, lava began to rise in the vent, and occasional bursts of spatter were thrown up onto the ramparts of the cone.","OCR '0711 45m' read as 07h45m (h rendered as 11); first activity of the phase as stated; narrative: fountain roared to life at 11h00m",
+S1,11,1959-12-15 06:11,1959-12-15 16:11,minute,USGS PP 537-E p. E31 (Eleventh phase),"The 11th phase started like previous phases with gentle spattering in the vent at 06hll m, December 15","OCR '06hll m' read as 06h11m",
+S1,12,1959-12-15 19:30,1959-12-16 05:30,minute,USGS PP 537-E p. E32 (Twelfth phase),"At 19h30m, December 15, the 12th phase began",,
+S1,13,1959-12-16 13:35,1959-12-16 23:35,hour,USGS PP 537-E p. E33 (Thirteenth phase),"The 13th phase started about 13h35m, December 16",'about' -> precision hour,
+S1,14,1959-12-17 02:15,1959-12-17 12:15,hour,USGS PP 537-E p. E33 (Fourteenth phase),"At approximately 02h15m, December 17, after a brief 9-hour interlude, the 14th and shortest phase of the eruption began.",'approximately' -> precision hour,
+S1,15,1959-12-17 11:10,1959-12-17 21:10,minute,USGS PP 537-E p. E33 (Fifteenth phase),"Seven hours later, at 11 h1Qm, spatter was once more observed in the vent","OCR '11 h1Qm' read as 11h10m; less than 12 h after phase 14, so the pre-registered 12-h declustering drops it from the primary tests",
+S1,16,1959-12-19 02:40,1959-12-19 12:40,hour,USGS PP 537-E p. E35 (Sixteenth phase),"At approximately 02h40m, December 19, after more than a day's repose, the 16th phase began.",'approximately' -> precision hour,
+S1,17,1959-12-19 20:45,1959-12-20 06:45,hour,USGS PP 537-E p. E35 (Seventeenth phase),"The 17th and final phase of the summit activity probably began about 20h45m, December 19, when spatter was once again observed in the vent.",'probably began about' -> precision hour,
+S2,1,1969-05-24 04:45,1969-05-24 14:45,minute,USGS PP 1056 Table 5,1 0445 May 24 1500 May 25 34 V4 4.5 0.13 50,,50
+S2,2,1969-05-27 19:00,1969-05-28 05:00,minute,USGS PP 1056 Table 5,2 _ 1900 May 27 0900 May 29 38 3.5 0.09 50,,50
+S2,3,1969-06-12 13:30,1969-06-12 23:30,minute,USGS PP 1056 Table 5,3 1330 June 12 1100 June 13 21 y2 4.0 0.19 100,,100
+S2,4,1969-06-25 21:45,1969-06-26 07:45,minute,USGS PP 1056 Table 5,4 2145 June 25 0700 June 26 9*/4 4.5 0.49 220,,220
+S2,5,1969-07-15 03:45,1969-07-15 13:45,minute,USGS PP 1056 Table 5,5 0345 July 15 1220 July 15 8V2 4.0 0.47 375,,375
+S2,6,1969-08-03 17:15,1969-08-04 03:15,minute,USGS PP 1056 Table 5,6 1715 Aug. 3 0010 Aug. 4 7 3.5 0.50 150,,150
+S2,7,1969-08-05 21:00,1969-08-06 07:00,minute,USGS PP 1056 Table 5,7 2100 Aug. 5 0545 Aug. 6 8 3/4 4.0 0.46 300,,300
+S2,8,1969-08-22 00:15,1969-08-22 10:15,minute,USGS PP 1056 Table 5,8 0015 Aug. 22 0440 Aug. 22 4V2 3.5 0.78 400,,400
+S2,9,1969-09-06 19:30,1969-09-07 05:30,minute,USGS PP 1056 Table 5,9 1930 Sept. 6 0430 Sept. 7 9 12.0 1.33 540,,540
+S2,10,1969-10-10 09:00,1969-10-10 19:00,minute,USGS PP 1056 Table 5,10 _______ _ 0900 Oct. 10 1100 Oct. 13 74 4.0 0.05 30,table title covers 'high or sustained fountaining'; episode 10 is the sustained one (74 h),30
+S2,11,1969-10-20 01:00,1969-10-20 11:00,minute,USGS PP 1056 Table 5,11 0100 Oct. 20 0820 Oct. 20 7'/4 10.5 1.45 300,,300
+S2,12A,1969-12-30 05:00,1969-12-30 15:00,minute,USGS PP 1056 Table 5,12A 0500 Dec. 30 0825 Dec. 30 3V6 1.0 0.29 75,"episode 12 has two printed rows; first start used (12B: '12B 1000 Dec. 30 1830 Dec. 30 8V* 10.0 1.18 390', 5 h later, would be dropped by the 12-h declustering anyway)",75
+S3,1,1983-01-03 00:31,1983-01-03 10:31,minute,USGS PP 1676 ch. 1 Table 1,1 | 01/03/83 | 0031 | max height --,PP 1463: 0031 Jan. 3 (0 min),
+S3,2,1983-02-25 09:00,1983-02-25 19:00,minute,USGS PP 1676 ch. 1 Table 1,2 | 02/25/83 | 0900 | max height 117,PP 1463: 0900 Feb. 25 (0 min),117
+S3,3,1983-03-28 01:00,1983-03-28 11:00,minute,USGS PP 1676 ch. 1 Table 1,3 | 03/28/83 | 0100 | max height 278,PP 1463: 0100 Mar. 28 (0 min),278
+S3,4,1983-06-13 10:25,1983-06-13 20:25,minute,USGS PP 1676 ch. 1 Table 1,4 | 06/13/83 | 1025 | max height 57,PP 1463: 1025 June 13 (0 min),57
+S3,5,1983-06-29 12:51,1983-06-29 22:51,minute,USGS PP 1676 ch. 1 Table 1,5 | 06/29/83 | 1251 | max height 61,PP 1463: 1251 June 29 (0 min),61
+S3,6,1983-07-22 15:30,1983-07-23 01:30,minute,USGS PP 1676 ch. 1 Table 1,6 | 07/22/83 | 1530 | max height 129,PP 1463: 1530 July 22 (0 min),129
+S3,7,1983-08-15 07:41,1983-08-15 17:41,minute,USGS PP 1676 ch. 1 Table 1,7 | 08/15/83 | 0741 | max height 86,PP 1463: 0741 Aug. 15 (0 min),86
+S3,8,1983-09-06 05:11,1983-09-06 15:11,minute,USGS PP 1676 ch. 1 Table 1,8 | 09/06/83 | 0511 | max height 160,PP 1463: 0511 Sept. 6 (0 min),160
+S3,9,1983-09-15 15:41,1983-09-16 01:41,minute,USGS PP 1676 ch. 1 Table 1,9 | 09/15/83 | 1541 | max height 200,PP 1463: 1541 Sept. 15 (0 min),200
+S3,10,1983-10-05 01:06,1983-10-05 11:06,minute,USGS PP 1676 ch. 1 Table 1,10 | 10/05/83 | 0106 | max height 237,PP 1463: 0106 Oct. 5 (0 min),237
+S3,11,1983-11-05 23:50,1983-11-06 09:50,minute,USGS PP 1676 ch. 1 Table 1,11 | 11/05/83 | 2350 | max height 58,PP 1463: 2350 Nov. 5 (0 min),58
+S3,12,1983-11-30 04:47,1983-11-30 14:47,minute,USGS PP 1676 ch. 1 Table 1,12 | 11/30/83 | 0447 | max height 65,PP 1463: 0447 Nov. 30 (0 min),65
+S3,13,1984-01-20 17:24,1984-01-21 03:24,minute,USGS PP 1676 ch. 1 Table 1,13 | 01/20/84 | 1724 | max height 116,PP 1463: 1724 Jan. 20 (0 min),116
+S3,14,1984-01-30 17:45,1984-01-31 03:45,minute,USGS PP 1676 ch. 1 Table 1,14 | 01/30/84 | 1745 | max height 195,PP 1463: 1745 Jan. 30 (0 min),195
+S3,15,1984-02-14 19:40,1984-02-15 05:40,minute,USGS PP 1676 ch. 1 Table 1,15 | 02/14/84 | 1940 | max height 350,PP 1463: 1940 Feb. 14 (0 min),350
+S3,16,1984-03-03 14:50,1984-03-04 00:50,minute,USGS PP 1676 ch. 1 Table 1,16 | 03/03/84 | 1450 | max height 389,PP 1463: 1450 Mar. 3 (0 min),389
+S3,17,1984-03-30 04:48,1984-03-30 14:48,minute,USGS PP 1676 ch. 1 Table 1,17 | 03/30/84 | 0448 | max height 177,PP 1463: 0448 Mar. 30 (0 min),177
+S3,18,1984-04-18 18:00,1984-04-19 04:00,minute,USGS PP 1676 ch. 1 Table 1,18 | 04/18/84 | 1800 | max height 217,PP 1463: 1800 Apr. 18 (0 min),217
+S3,19,1984-05-16 05:00,1984-05-16 15:00,minute,USGS PP 1676 ch. 1 Table 1,19 | 05/16/84 | 0500 | max height 128,PP 1463: 0500 May 16 (0 min),128
+S3,20,1984-06-07 21:04,1984-06-08 07:04,minute,USGS PP 1676 ch. 1 Table 1,20 | 06/07/84 | 2104 | max height 331,PP 1463: 2104 June 7 (0 min),331
+S3,21,1984-06-30 10:28,1984-06-30 20:28,minute,USGS PP 1676 ch. 1 Table 1,21 | 06/30/84 | 1028 | max height 318,SIR 2018-5109: 06/30/84 1028 (0 min),318
+S3,22,1984-07-08 19:30,1984-07-09 05:30,minute,USGS PP 1676 ch. 1 Table 1,22 | 07/08/84 | 1930 | max height --,SIR 2018-5109: 07/08/84 1859 revised (31 min; under the 60-min listing threshold),
+S3,23,1984-07-28 12:00,1984-07-28 22:00,minute,USGS PP 1676 ch. 1 Table 1,23 | 07/28/84 | 1200 | max height 322,SIR 2018-5109: 07/28/84 1200 (0 min),322
+S3,24,1984-08-19 21:52,1984-08-20 07:52,minute,USGS PP 1676 ch. 1 Table 1,24 | 08/19/84 | 2152 | max height 407,SIR 2018-5109: 08/19/84 2152 (0 min),407
+S3,25,1984-09-19 16:04,1984-09-20 02:04,minute,USGS PP 1676 ch. 1 Table 1,25 | 09/19/84 | 1604 | max height 467,SIR 2018-5109: 09/19/84 1604 (0 min),467
+S3,26,1984-11-02 11:40,1984-11-02 21:40,minute,USGS PP 1676 ch. 1 Table 1,26 | 11/02/84 | 1140 | max height 394,SIR 2018-5109: 11/02/84 1140 (0 min),394
+S3,27,1984-11-20 00:05,1984-11-20 10:05,minute,USGS PP 1676 ch. 1 Table 1,27 | 11/20/84 | 0005 | max height --,SIR 2018-5109: 11/20/84 0005 (0 min),
+S3,28,1984-12-03 19:05,1984-12-04 05:05,minute,USGS PP 1676 ch. 1 Table 1,28 | 12/03/84 | 1905 | max height 421,SIR 2018-5109: 12/03/84 1905 (0 min),421
+S3,29,1985-01-03 13:15,1985-01-03 23:15,minute,USGS PP 1676 ch. 1 Table 1,29 | 01/03/85 | 1315 | max height 464,SIR 2018-5109: 01/03/85 1315 (0 min),464
+S3,30,1985-02-04 05:46,1985-02-04 15:46,minute,USGS PP 1676 ch. 1 Table 1,30 | 02/04/85 | 0546 | max height 445,SIR 2018-5109: 02/04/85 0546 (0 min),445
+S3,31,1985-03-13 06:00,1985-03-13 16:00,minute,USGS PP 1676 ch. 1 Table 1,31 | 03/13/85 | 0600 | max height 309,SIR 2018-5109: 03/13/85 0720 revised (80 min; listed in ONSETS-FROZEN.md; PP 1676 value kept),309
+S3,32,1985-04-21 15:16,1985-04-22 01:16,minute,USGS PP 1676 ch. 1 Table 1,32 | 04/21/85 | 1516 | max height 391,SIR 2018-5109: 04/21/85 1804 revised (168 min; listed in ONSETS-FROZEN.md; PP 1676 value kept),391
+S3,33,1985-06-12 23:06,1985-06-13 09:06,minute,USGS PP 1676 ch. 1 Table 1,33 | 06/12/85 | 2306 | max height --,SIR 2018-5109: 06/12/85 2306 (0 min),
+S3,34,1985-07-06 19:03,1985-07-07 05:03,minute,USGS PP 1676 ch. 1 Table 1,34 | 07/06/85 | 1903 | max height 410,SIR 2018-5109: 07/06/85 1903 (0 min),410
+S3,35,1985-07-26 02:52,1985-07-26 12:52,minute,USGS PP 1676 ch. 1 Table 1,35 | 07/26/85 | 0252 | max height --,"SIR 2018-5109: 07/26/85 0252 (0 min); row '35a fissure 07/27/85 0414' is a fissure phase of episode 35 and is not a separate onset (first-start rule)",
+S3,36,1985-09-02 14:00,1985-09-03 00:00,minute,USGS PP 1676 ch. 1 Table 1,36 | 09/02/85 | 1400 | max height 441,SIR 2018-5109: 09/02/85 1400 (0 min),441
+S3,37,1985-09-24 18:08,1985-09-25 04:08,minute,USGS PP 1676 ch. 1 Table 1,37 | 09/24/85 | 1808 | max height 352,"SIR 2018-5109: 09/24/85 1808 (0 min); start day read from a low-resolution page image and fixed by PP 1676's own end date (09/25/85 0619), length (.5 d) and repose (21.8 d after 36 ended 09/02/85 2335)",352
+S3,38,1985-10-21 03:00,1985-10-21 13:00,minute,USGS PP 1676 ch. 1 Table 1,38 | 10/21/85 | 0300 | max height --,SIR 2018-5109: 10/21/85 0301 revised (1 min),
+S3,39,1985-11-13 15:34,1985-11-14 01:34,minute,USGS PP 1676 ch. 1 Table 1,39 | 11/13/85 | 1534 | max height 436,SIR 2018-5109: 11/13/85 1534 (0 min),436
+S3,40,1986-01-01 13:09,1986-01-01 23:09,minute,USGS PP 1676 ch. 1 Table 1,40 | 01/01/86 | 1309 | max height 264,SIR 2018-5109: 01/01/86 1309 (0 min),264
+S3,41,1986-01-27 20:35,1986-01-28 06:35,minute,USGS PP 1676 ch. 1 Table 1,41 | 01/27/86 | 2035 | max height --,SIR 2018-5109: 01/27/86 2035 (0 min),
+S3,42,1986-02-22 15:15,1986-02-23 01:15,minute,USGS PP 1676 ch. 1 Table 1,42 | 02/22/86 | 1515 | max height --,SIR 2018-5109: 02/22/86 1515 (0 min),
+S3,43,1986-03-22 04:50,1986-03-22 14:50,minute,USGS PP 1676 ch. 1 Table 1,43 | 03/22/86 | 0450 | max height 269,SIR 2018-5109: 03/22/86 0450 (0 min),269
+S3,44,1986-04-13 20:54,1986-04-14 06:54,minute,USGS PP 1676 ch. 1 Table 1,44 | 04/13/86 | 2054 | max height 308,SIR 2018-5109: 04/13/86 2054 (0 min),308
+S3,45,1986-05-07 22:41,1986-05-08 08:41,minute,USGS PP 1676 ch. 1 Table 1,45 | 05/07/86 | 2241 | max height 257,SIR 2018-5109: 05/07/86 2241 (0 min),257
+S3,46,1986-06-02 02:29,1986-06-02 12:29,minute,USGS PP 1676 ch. 1 Table 1,46 | 06/02/86 | 0229 | max height 223,SIR 2018-5109: 06/02/86 0229 (0 min),223
+S3,47,1986-06-26 04:19,1986-06-26 14:19,minute,USGS PP 1676 ch. 1 Table 1,47 | 06/26/86 | 0419 | max height 224,SIR 2018-5109: 06/26/86 0419 (0 min),224
