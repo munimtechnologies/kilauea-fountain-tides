@@ -1,0 +1,184 @@
+{
+ "version": "0.1.0",
+ "kilauea_tides_version": "0.1.0",
+ "site": {
+  "lat": 37.748,
+  "lon": 14.997,
+  "h_m": 3300.0
+ },
+ "grid": [
+  "2009-12-01T00:00Z",
+  "2024-01-01T00:00Z"
+ ],
+ "tt_minus_utc_s": 69.184,
+ "frozen_check": {
+  "local_sha256": "ebb375131b2bc2010d6b57287f77889ea851f284571810400184be8b7df56267",
+  "public_sha256": "ebb375131b2bc2010d6b57287f77889ea851f284571810400184be8b7df56267",
+  "frozen_sha256": "ebb375131b2bc2010d6b57287f77889ea851f284571810400184be8b7df56267",
+  "prereg_frozen_mark": true,
+  "fetch_errors": [],
+  "ok": true
+ },
+ "onset_problems": [],
+ "tide_seconds": 36.8,
+ "EG1": {
+  "uz_max_m": 0.34961943286188735,
+  "uz_min_m": -0.18878152070078855,
+  "cos2E_new_moon_2021-02-11T19:06Z": 0.9871795123299516,
+  "cos2E_full_moon_2021-02-27T08:17Z": 0.9850048773876395,
+  "cos2E_first_quarter_2021-02-19T18:47Z": -0.9999992397992903,
+  "n_extrema": 19571,
+  "half_cycle_hours_min_median_max": [
+   0.017010400626394483,
+   6.338575040135119,
+   16.697566180692778
+  ],
+  "EG1_pass": true
+ },
+ "source": "Giuffrida et al. 2023 (fallback)",
+ "n_rows_by_precision": {
+  "minute": 62,
+  "hour": 0,
+  "day": 0
+ },
+ "n_rows_by_period": {
+  "2011-2013": 0,
+  "2020-2022": 62
+ },
+ "n_rows_other_period": 0,
+ "declustering_dropped": 2,
+ "primary": {
+  "n_e1_rows": 60,
+  "n_e2": 60,
+  "n_shifts": 724,
+  "n_e1_finite": 60,
+  "E1": {
+   "n": 60,
+   "R": 0.12071132390664771,
+   "p_schuster": 0.41716501202870876,
+   "mean_phase_deg": 195.2679055929681,
+   "p_shift": 0.4027586206896552,
+   "R_null_q975": 0.20808358016464773,
+   "R_null_median": 0.10913193244892555
+  },
+  "detectable_modulation_amplitude_approx": 0.41616716032929546,
+  "E1_phase_halves": {
+   "n_falling_0_180": 31,
+   "n_rising_180_360": 29
+  },
+  "E1_moon_only": {
+   "n": 60,
+   "R": 0.08275066777725894,
+   "p_schuster": 0.6630795035989602,
+   "mean_phase_deg": 181.53917823593443,
+   "p_shift": 0.4924137931034483
+  },
+  "E2": {
+   "C": -0.053075991975292086,
+   "p_shift": 0.8027586206896552,
+   "C_null_q975": 0.07834663767809742,
+   "C_null_q025": -0.09745448912116236
+  }
+ },
+ "EG0_min": 50,
+ "EG0_pass": true,
+ "EG1_pass": true,
+ "E1_pass": false,
+ "E2_pass": false,
+ "headline": "no detectable tidal modulation",
+ "labels": [
+  "2020-2022 only",
+  "source: Giuffrida et al. 2023 (fallback)"
+ ],
+ "detectable_modulation_amplitude_approx": 0.41616716032929546,
+ "across_volcanoes": {
+  "kft_read": true,
+  "via_E1_P1": false,
+  "via_E2_P2": false,
+  "kilauea_P1_pass": false,
+  "kilauea_P2_pass": false,
+  "kilauea_headline": "no detectable tidal modulation",
+  "replicated_across_two_volcanoes": false
+ },
+ "report_only": {
+  "period_2020-2022": {
+   "n_e1_rows": 60,
+   "n_e2": 60,
+   "n_shifts": 724,
+   "n_e1_finite": 60,
+   "E1": {
+    "n": 60,
+    "R": 0.12071132390664771,
+    "p_schuster": 0.41716501202870876,
+    "mean_phase_deg": 195.2679055929681,
+    "p_shift": 0.4027586206896552,
+    "R_null_q975": 0.20808358016464773,
+    "R_null_median": 0.10913193244892555
+   },
+   "detectable_modulation_amplitude_approx": 0.41616716032929546,
+   "E1_phase_halves": {
+    "n_falling_0_180": 31,
+    "n_rising_180_360": 29
+   },
+   "E1_moon_only": {
+    "n": 60,
+    "R": 0.08275066777725894,
+    "p_schuster": 0.6630795035989602,
+    "mean_phase_deg": 181.53917823593443,
+    "p_shift": 0.4924137931034483
+   },
+   "E2": {
+    "C": -0.053075991975292086,
+    "p_shift": 0.8027586206896552,
+    "C_null_q975": 0.07834663767809742,
+    "C_null_q025": -0.09745448912116236
+   }
+  },
+  "seviri_cross_check": {
+   "n_with_seviri": 0,
+   "n_inside_window": 0,
+   "share_inside": null,
+   "outside": []
+  },
+  "undeclustered": {
+   "n_e1_rows": 62,
+   "n_e2": 62,
+   "n_shifts": 724,
+   "n_e1_finite": 62,
+   "E1": {
+    "n": 62,
+    "R": 0.10739171897256898,
+    "p_schuster": 0.48917017650254735,
+    "mean_phase_deg": 191.3961801197378,
+    "p_shift": 0.45379310344827584,
+    "R_null_q975": 0.1884877927679701,
+    "R_null_median": 0.10047481672921006
+   },
+   "detectable_modulation_amplitude_approx": 0.3769755855359402,
+   "E1_phase_halves": {
+    "n_falling_0_180": 32,
+    "n_rising_180_360": 30
+   },
+   "E1_moon_only": {
+    "n": 62,
+    "R": 0.07349096392851798,
+    "p_schuster": 0.7154402794776489,
+    "mean_phase_deg": 174.50934416284468,
+    "p_shift": 0.416551724137931
+   },
+   "E2": {
+    "C": -0.01942157489720232,
+    "p_shift": 0.593103448275862,
+    "C_null_q975": 0.07487023950854019,
+    "C_null_q025": -0.09544800851908658
+   }
+  },
+  "time_of_day_UTC": {
+   "n": 60,
+   "R": 0.18330047805050825,
+   "p_schuster": 0.1331946195830024,
+   "mean_phase_deg": 327.23801378176137
+  },
+  "E1_mean_phase_note": "phase 0 = maximum, 180 = minimum of the detrended degree-2 potential; 0-180 = potential falling. Compared with Sottili et al. 2007 only descriptively (no claim attached)."
+ }
+}

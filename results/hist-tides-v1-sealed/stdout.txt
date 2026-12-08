@@ -1,0 +1,30 @@
+===== setup-01-python: python fetch_frozen.py
+PUBLIC after 0.0 min
+GOT historical/hist_tides.py -> hist_tides.py 26033 bytes sha256 b8efa84ec5b4316d940b8bcfe57f22ae210912d51f65f651c12736b5c50f8a37
+GOT historical/test_hist_tides.py -> test_hist_tides.py 7875 bytes sha256 0fb3628c142aab9d19a7e13ef46e3b0a57619c7b6cb628bf11f4de9f92d3ccbc
+GOT requirements.txt -> requirements.txt 26 bytes sha256 5a02d03868a4418635df8b2d999ee785d8606be8984ab0bcfdd90d289618493a
+GOT historical/hist_onsets.csv -> hist_onsets.csv 13518 bytes sha256 5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e
+GOT historical/ONSETS-FROZEN.md -> ONSETS-FROZEN.md 6321 bytes sha256 18ca47f740c6c14163ccd11b7fdc3be9329f838589c2498c9d4a79dd2dd06894
+GOT results/kft-v1/kft_summary.json -> kft_summary.json 5098 bytes sha256 ab27e316f5dc2590f61493860c9c8152bde56708fb584978972cb68dc386bdfd
+GOT kilauea_tides.py@17185d76 22497 bytes sha256 fac6b6992b52c9cebf793d042609ccac9001b7aac00369192ec5196c83f1a6d5
+
+===== setup-02-pip: pip install -r requirements.txt
+Collecting numpy>=1.24 (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pyerfa>=2.0.1 (from -r requirements.txt (line 2))
+  Downloading pyerfa-2.0.1.5-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.7 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 25.6 MB/s eta 0:00:00
+Downloading pyerfa-2.0.1.5-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (738 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 738.7/738.7 kB 35.0 MB/s eta 0:00:00
+Installing collected packages: numpy, pyerfa
+Successfully installed numpy-2.5.5 pyerfa-2.0.1.5
+
+===== run-01-python: python -m unittest -v test_hist_tides
+
+===== run-02-python: python hist_tides.py --out-dir /out --onsets hist_onsets.csv --kft-summary kft_summary.json
+FROZEN {"local_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e", "public_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e", "frozen_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e", "prereg_frozen_mark": true, "fetch_errors": [], "ok": true}
+HG1 {"pass": true}
+PRIMARY H1 n=75 R=0.0784 p_schuster=0.6305 p_shift=0.2759 mean_phase=150.1 pass=False
+PRIMARY H2 n=75 C=0.0751 p_shift=0.2014 pass=False
+SUMMARY {"headline": "no detectable tidal modulation", "labels": [], "HG0": true, "HG1": true, "n_h1": 75, "n_h2": 75, "dropped": {"S1": 1, "S2": 0, "S3": 0}}

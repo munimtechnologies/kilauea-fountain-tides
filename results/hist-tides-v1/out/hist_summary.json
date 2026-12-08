@@ -1,0 +1,471 @@
+{
+ "version": "0.1.0",
+ "kilauea_tides_version": "0.1.0",
+ "sequences": {
+  "S1": {
+   "name": "Kilauea Iki 1959",
+   "lat": 19.417,
+   "lon": -155.25,
+   "h": 1100.0,
+   "grid": [
+    "1958-10-01T00:00Z",
+    "1961-01-01T00:00Z"
+   ]
+  },
+  "S2": {
+   "name": "Mauna Ulu 1969",
+   "lat": 19.366,
+   "lon": -155.246,
+   "h": 980.0,
+   "grid": [
+    "1968-04-01T00:00Z",
+    "1971-01-01T00:00Z"
+   ]
+  },
+  "S3": {
+   "name": "Pu'u 'O'o 1983-86",
+   "lat": 19.388,
+   "lon": -155.106,
+   "h": 720.0,
+   "grid": [
+    "1981-12-01T00:00Z",
+    "1987-08-01T00:00Z"
+   ]
+  }
+ },
+ "frozen_check": {
+  "local_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e",
+  "public_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e",
+  "frozen_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e",
+  "prereg_frozen_mark": true,
+  "fetch_errors": [],
+  "ok": true
+ },
+ "onset_problems": [],
+ "tide_seconds": 785.0,
+ "HG1": {
+  "grid_1959": {
+   "uz_max_m": 0.37601316775978594,
+   "uz_min_m": -0.18829045185765253,
+   "cos2E_new_moon_1959-11-30T08:46Z": 0.9871363010165087,
+   "cos2E_full_moon_1959-11-15T09:42Z": 0.9908642596356031,
+   "cos2E_first_quarter_1959-12-07T02:12Z": -0.9999993292761891,
+   "half_cycle_hours_min_median_max": [
+    4.795538165105714,
+    6.210926173643934,
+    7.672268895374404
+   ],
+   "pass": true
+  },
+  "grid_2025": {
+   "uz_max_m": 0.34260510672668104,
+   "uz_min_m": -0.17935262404688723,
+   "cos2E_new_moon_2025-01-29T12:36Z": 0.9910272321874201,
+   "cos2E_full_moon_2025-01-13T22:27Z": 0.9871594835639973,
+   "cos2E_first_quarter_2025-02-05T08:02Z": -0.9999991686946549,
+   "half_cycle_hours_min_median_max": [
+    3.375114996102121,
+    6.2581776303715175,
+    8.645767306221856
+   ],
+   "pass": true
+  },
+  "HG1_pass": true
+ },
+ "declustering_dropped": {
+  "S1": 1,
+  "S2": 0,
+  "S3": 0
+ },
+ "n_rows_by_sequence_precision": {
+  "S1": {
+   "minute": 9,
+   "hour": 8,
+   "day": 0
+  },
+  "S2": {
+   "minute": 12,
+   "hour": 0,
+   "day": 0
+  },
+  "S3": {
+   "minute": 47,
+   "hour": 0,
+   "day": 0
+  }
+ },
+ "primary": {
+  "n_h1_rows": 75,
+  "n_h1_finite": 75,
+  "n_h2": 75,
+  "H1": {
+   "n": 75,
+   "R": 0.07841672168181672,
+   "p_schuster": 0.6305337046742351,
+   "mean_phase_deg": 150.05219286943804,
+   "p_shift": 0.27586206896551724,
+   "R_null_q975": 0.11675992815282267,
+   "R_null_median": 0.05676944819258653
+  },
+  "H1_moon_only": {
+   "n": 75,
+   "R": 0.06045084387885696,
+   "p_schuster": 0.7602766951267056,
+   "mean_phase_deg": 218.03169588895983,
+   "p_shift": 0.06620689655172414
+  },
+  "detectable_modulation_amplitude_approx": 0.23351985630564534,
+  "H2": {
+   "C": 0.07507210306900815,
+   "p_shift": 0.2013793103448276,
+   "C_null_q975": 0.1138580704144669,
+   "C_null_q025": -0.142310962102664
+  },
+  "dzurisin_count": {
+   "n_cos2E_pos": 37,
+   "n_cos2E_neg": 38,
+   "binomial_p_one_sided": 0.5912230747245079
+  },
+  "n_shifts": 724
+ },
+ "HG0_pass": true,
+ "H1_pass": false,
+ "H2_pass": false,
+ "headline": "no detectable tidal modulation",
+ "labels": [],
+ "replicated": {
+  "H1": false,
+  "H2": false,
+  "arms_read": [
+   {
+    "path": "kft_summary.json",
+    "test1_pass": false,
+    "test2_pass": false
+   }
+  ]
+ },
+ "report_only": {
+  "sequence_S1": {
+   "n_h1_rows": 16,
+   "n_h1_finite": 16,
+   "n_h2": 16,
+   "H1": {
+    "n": 16,
+    "R": 0.33400869861064963,
+    "p_schuster": 0.16779891148287585,
+    "mean_phase_deg": 194.1993590870248,
+    "p_shift": 0.5089655172413793,
+    "R_null_q975": 0.47859798318448754,
+    "R_null_median": 0.33835566617386525
+   },
+   "H1_moon_only": {
+    "n": 16,
+    "R": 0.4024895550574733,
+    "p_schuster": 0.07487273518984981,
+    "mean_phase_deg": 207.2423574311763,
+    "p_shift": 0.012413793103448275
+   },
+   "detectable_modulation_amplitude_approx": 0.9571959663689751,
+   "H2": {
+    "C": 0.18627517982215608,
+    "p_shift": 0.004137931034482759,
+    "C_null_q975": 0.18062256067372057,
+    "C_null_q025": -0.2065457334897997
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 8,
+    "n_cos2E_neg": 8,
+    "binomial_p_one_sided": 0.5981903076171875
+   },
+   "n_shifts": 724
+  },
+  "sequence_S2": {
+   "n_h1_rows": 12,
+   "n_h1_finite": 12,
+   "n_h2": 12,
+   "H1": {
+    "n": 12,
+    "R": 0.23244326067859852,
+    "p_schuster": 0.5229034535406734,
+    "mean_phase_deg": 28.20887720932658,
+    "p_shift": 0.6068965517241379,
+    "R_null_q975": 0.440548813283628,
+    "R_null_median": 0.25867389899707594
+   },
+   "H1_moon_only": {
+    "n": 12,
+    "R": 0.289164768661129,
+    "p_schuster": 0.36663254905745957,
+    "mean_phase_deg": 7.661511715065685,
+    "p_shift": 0.4303448275862069
+   },
+   "detectable_modulation_amplitude_approx": 0.881097626567256,
+   "H2": {
+    "C": -0.2329437469338227,
+    "p_shift": 0.6855172413793104,
+    "C_null_q975": 0.4225265062004794,
+    "C_null_q025": -0.4401518365474393
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 3,
+    "n_cos2E_neg": 9,
+    "binomial_p_one_sided": 0.980712890625
+   },
+   "n_shifts": 724
+  },
+  "sequence_S3": {
+   "n_h1_rows": 47,
+   "n_h1_finite": 47,
+   "n_h2": 47,
+   "H1": {
+    "n": 47,
+    "R": 0.08019742476691044,
+    "p_schuster": 0.739126299897814,
+    "mean_phase_deg": 129.02102524604888,
+    "p_shift": 0.20689655172413793,
+    "R_null_q975": 0.11590473602416894,
+    "R_null_median": 0.05322182818359335
+   },
+   "H1_moon_only": {
+    "n": 47,
+    "R": 0.02810736567768966,
+    "p_schuster": 0.9635497784676021,
+    "mean_phase_deg": 193.48346241237255,
+    "p_shift": 0.5668965517241379
+   },
+   "detectable_modulation_amplitude_approx": 0.23180947204833788,
+   "H2": {
+    "C": 0.11585808119631884,
+    "p_shift": 0.09241379310344827,
+    "C_null_q975": 0.12676200574371482,
+    "C_null_q025": -0.1597983197579647
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 26,
+    "n_cos2E_neg": 21,
+    "binomial_p_one_sided": 0.2800323147901054
+   },
+   "n_shifts": 724
+  },
+  "S3_episodes_4_47": {
+   "n_h1_rows": 44,
+   "n_h1_finite": 44,
+   "n_h2": 44,
+   "H1": {
+    "n": 44,
+    "R": 0.13141091218335224,
+    "p_schuster": 0.4677466737620904,
+    "mean_phase_deg": 128.17851665371617,
+    "p_shift": 0.10206896551724139,
+    "R_null_q975": 0.16167026880750066,
+    "R_null_median": 0.06741405110458101
+   },
+   "H1_moon_only": {
+    "n": 44,
+    "R": 0.057920261134819365,
+    "p_schuster": 0.8627681389980739,
+    "mean_phase_deg": 151.3424663601561,
+    "p_shift": 0.5158620689655172
+   },
+   "detectable_modulation_amplitude_approx": 0.3233405376150013,
+   "H2": {
+    "C": 0.0935526762735368,
+    "p_shift": 0.11586206896551725,
+    "C_null_q975": 0.1114358747808504,
+    "C_null_q025": -0.1449591678245685
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 24,
+    "n_cos2E_neg": 20,
+    "binomial_p_one_sided": 0.325793913604457
+   },
+   "n_shifts": 724
+  },
+  "decluster_6h": {
+   "n_h1_rows": 76,
+   "n_h1_finite": 76,
+   "n_h2": 76,
+   "H1": {
+    "n": 76,
+    "R": 0.07041206727157166,
+    "p_schuster": 0.6860551228150349,
+    "mean_phase_deg": 158.7215418380284,
+    "p_shift": 0.3986206896551724,
+    "R_null_q975": 0.12754091803184295,
+    "R_null_median": 0.062118469330552505
+   },
+   "H1_moon_only": {
+    "n": 76,
+    "R": 0.07032567341668512,
+    "p_schuster": 0.6866893819151711,
+    "mean_phase_deg": 224.846244720723,
+    "p_shift": 0.08413793103448276
+   },
+   "detectable_modulation_amplitude_approx": 0.2550818360636859,
+   "H2": {
+    "C": 0.0807893124020957,
+    "p_shift": 0.13793103448275862,
+    "C_null_q975": 0.11000718521559047,
+    "C_null_q025": -0.13796048077254042
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 38,
+    "n_cos2E_neg": 38,
+    "binomial_p_one_sided": 0.5456115373622539
+   },
+   "n_shifts": 724,
+   "dropped": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   }
+  },
+  "decluster_24h": {
+   "n_h1_rows": 69,
+   "n_h1_finite": 69,
+   "n_h2": 69,
+   "H1": {
+    "n": 69,
+    "R": 0.05736866318816136,
+    "p_schuster": 0.7968488374546466,
+    "mean_phase_deg": 150.83907844224072,
+    "p_shift": 0.5006896551724138,
+    "R_null_q975": 0.1319161349069084,
+    "R_null_median": 0.057330729528881186
+   },
+   "H1_moon_only": {
+    "n": 69,
+    "R": 0.06212127139279411,
+    "p_schuster": 0.7662286824010175,
+    "mean_phase_deg": 242.0917477761378,
+    "p_shift": 0.2772413793103448
+   },
+   "detectable_modulation_amplitude_approx": 0.2638322698138168,
+   "H2": {
+    "C": 0.05034736321240767,
+    "p_shift": 0.34758620689655173,
+    "C_null_q975": 0.1377220486606828,
+    "C_null_q025": -0.16213386028847795
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 33,
+    "n_cos2E_neg": 36,
+    "binomial_p_one_sided": 0.684771754106601
+   },
+   "n_shifts": 724,
+   "dropped": {
+    "S1": 7,
+    "S2": 0,
+    "S3": 0
+   }
+  },
+  "minute_rows_only": {
+   "n_h1_rows": 67,
+   "n_h1_finite": 67,
+   "n_h2": 67,
+   "H1": {
+    "n": 67,
+    "R": 0.07742575608127207,
+    "p_schuster": 0.6692162039712753,
+    "mean_phase_deg": 154.76006861479135,
+    "p_shift": 0.23724137931034484,
+    "R_null_q975": 0.1079525466976264,
+    "R_null_median": 0.05471408369073339
+   },
+   "H1_moon_only": {
+    "n": 67,
+    "R": 0.053111537561818,
+    "p_schuster": 0.8277898399608882,
+    "mean_phase_deg": 219.76168847992196,
+    "p_shift": 0.19586206896551725
+   },
+   "detectable_modulation_amplitude_approx": 0.2159050933952528,
+   "H2": {
+    "C": 0.07560793745918148,
+    "p_shift": 0.296551724137931,
+    "C_null_q975": 0.14971371659574037,
+    "C_null_q025": -0.1791080439643028
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 34,
+    "n_cos2E_neg": 33,
+    "binomial_p_one_sided": 0.5
+   },
+   "n_shifts": 724
+  },
+  "height_ge_200m": {
+   "n_h1_rows": 33,
+   "n_h1_finite": 33,
+   "n_h2": 33,
+   "H1": {
+    "n": 33,
+    "R": 0.21320976216161133,
+    "p_schuster": 0.22310176005852464,
+    "mean_phase_deg": 80.58347455435373,
+    "p_shift": 0.12689655172413794,
+    "R_null_q975": 0.23547757961717009,
+    "R_null_median": 0.17765045403255347
+   },
+   "H1_moon_only": {
+    "n": 33,
+    "R": 0.1553805874974971,
+    "p_schuster": 0.4508037447080521,
+    "mean_phase_deg": 51.27890213728264,
+    "p_shift": 0.9793103448275862
+   },
+   "detectable_modulation_amplitude_approx": 0.47095515923434017,
+   "H2": {
+    "C": -0.0037040532688438414,
+    "p_shift": 0.4731034482758621,
+    "C_null_q975": 0.13688121746151002,
+    "C_null_q025": -0.15776993756780552
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 15,
+    "n_cos2E_neg": 18,
+    "binomial_p_one_sided": 0.7565748791676015
+   },
+   "n_shifts": 724
+  },
+  "height_lt_200m": {
+   "n_h1_rows": 18,
+   "n_h1_finite": 18,
+   "n_h2": 18,
+   "H1": {
+    "n": 18,
+    "R": 0.06769503064936283,
+    "p_schuster": 0.9208233079817647,
+    "mean_phase_deg": 261.89144717536465,
+    "p_shift": 0.8468965517241379,
+    "R_null_q975": 0.31343689548866754,
+    "R_null_median": 0.1849271176257767
+   },
+   "H1_moon_only": {
+    "n": 18,
+    "R": 0.1600986965092028,
+    "p_schuster": 0.6304202192742187,
+    "mean_phase_deg": 279.7857147534589,
+    "p_shift": 0.64
+   },
+   "detectable_modulation_amplitude_approx": 0.6268737909773351,
+   "H2": {
+    "C": 0.20137298628899497,
+    "p_shift": 0.09793103448275862,
+    "C_null_q975": 0.22440474988549158,
+    "C_null_q025": -0.24739081509779245
+   },
+   "dzurisin_count": {
+    "n_cos2E_pos": 11,
+    "n_cos2E_neg": 7,
+    "binomial_p_one_sided": 0.2403411865234375
+   },
+   "n_shifts": 724
+  },
+  "time_of_day_HST": {
+   "n": 75,
+   "R": 0.1294035319897862,
+   "p_schuster": 0.28482066087814956,
+   "mean_phase_deg": 308.2999498182873
+  }
+ }
+}

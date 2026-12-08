@@ -1,0 +1,74 @@
+{
+ "about": "Graded primary tests of the three finished arms of kilauea-fountain-tides, copied (rounded to 4 decimals) from each arm's own summary file, plus the single-list lock-power check. Assembled 2026-12-07 by AI agents working in MV2's name. The files named in 'from' are the record; if anything here differs, they win.",
+ "alpha": 0.025,
+ "rule": "phase test passes only if whole-list shift p <= 0.025 AND Schuster p <= 0.025; fortnightly test passes only if C > 0 and one-sided shift p <= 0.025",
+ "arms": [
+  {
+   "arm": "A1 Kilauea 2024-26",
+   "from": "results/kft-v1/kft_summary.json",
+   "graded": "2026-12-04",
+   "n": 57,
+   "phase_test": {"name": "P1", "R": 0.1632, "p_schuster": 0.219, "p_shift": 0.339, "mean_phase_deg": 181.6, "R_null_median": 0.1404, "R_null_q975": 0.2455, "pass": false},
+   "fortnightly_test": {"name": "P2", "C": 0.004, "p_shift": 0.466, "pass": false},
+   "headline": "no detectable tidal modulation"
+  },
+  {
+   "arm": "A2 Etna 2020-22",
+   "from": "results/etna-tides-v2/out/etna_summary.json",
+   "graded": "2026-12-06",
+   "n": 60,
+   "phase_test": {"name": "E1", "R": 0.1207, "p_schuster": 0.4172, "p_shift": 0.4028, "mean_phase_deg": 195.3, "R_null_median": 0.1091, "R_null_q975": 0.2081, "pass": false},
+   "fortnightly_test": {"name": "E2", "C": -0.0531, "p_shift": 0.8028, "pass": false},
+   "headline": "no detectable tidal modulation",
+   "labels": ["2020-2022 only", "source: Giuffrida et al. 2023 (fallback)"]
+  },
+  {
+   "arm": "A3 Kilauea 1959-86",
+   "from": "results/hist-tides-v1/out/hist_summary.json",
+   "graded": "2026-12-06",
+   "n": 75,
+   "phase_test": {"name": "H1", "R": 0.0784, "p_schuster": 0.6305, "p_shift": 0.2759, "mean_phase_deg": 150.1, "R_null_median": 0.0568, "R_null_q975": 0.1168, "pass": false},
+   "fortnightly_test": {"name": "H2", "C": 0.0751, "p_shift": 0.2014, "pass": false},
+   "headline": "no detectable tidal modulation"
+  }
+ ],
+ "totals": {"onsets": 192, "primary_tests": 6, "primary_tests_passed": 0},
+ "lock_power_single_lists": {
+  "from": "results/iceland-code-v1/out/lock_power.json",
+  "what": "One synthetic list per cell: 12 onsets, one every 30 days, placed on tidal maxima with Gaussian timing jitter. R, Schuster p and the whole-list day-shift p of the frozen phase rule. One list per cell, not a Monte Carlo.",
+  "kilauea": [
+   {"jitter_h": 0, "R": 1.0, "p_schuster": 6.1e-06, "p_shift": 0.0014, "frozen_rule_pass": true},
+   {"jitter_h": 1, "R": 0.9521, "p_schuster": 1.9e-05, "p_shift": 0.171, "frozen_rule_pass": false},
+   {"jitter_h": 2, "R": 0.8199, "p_schuster": 0.00031, "p_shift": 0.5172, "frozen_rule_pass": false},
+   {"jitter_h": 3, "R": 0.635, "p_schuster": 0.0079, "p_shift": 0.7821, "frozen_rule_pass": false}
+  ],
+  "etna": [
+   {"jitter_h": 0, "R": 1.0, "p_schuster": 6.1e-06, "p_shift": 0.0014, "frozen_rule_pass": true},
+   {"jitter_h": 1, "R": 0.9323, "p_schuster": 3.0e-05, "p_shift": 0.2138, "frozen_rule_pass": false},
+   {"jitter_h": 2, "R": 0.7675, "p_schuster": 0.00085, "p_shift": 0.3669, "frozen_rule_pass": false},
+   {"jitter_h": 3, "R": 0.5983, "p_schuster": 0.0136, "p_shift": 0.3862, "frozen_rule_pass": false}
+  ],
+  "svartsengi": [
+   {"jitter_h": 0, "R": 1.0, "p_schuster": 6.1e-06, "p_shift": 0.0014, "frozen_rule_pass": true},
+   {"jitter_h": 1, "R": 0.9771, "p_schuster": 1.1e-05, "p_shift": 0.0069, "frozen_rule_pass": true},
+   {"jitter_h": 2, "R": 0.9109, "p_schuster": 4.7e-05, "p_shift": 0.0138, "frozen_rule_pass": true},
+   {"jitter_h": 3, "R": 0.8085, "p_schuster": 0.00039, "p_shift": 0.0138, "frozen_rule_pass": true}
+  ]
+ },
+ "phase_histogram_45deg": {
+  "what": "Counts of the graded phase_deg values (0 = tidal uplift maximum, 180 = minimum) in 45-degree bins, counted by hand on 2026-12-07 from results/kft-v1/kft_onsets.csv (retrospective rows), results/etna-tides-v2/out/etna_onset_phases.csv (in_E1 = 1) and results/hist-tides-v1/out/hist_onset_phases.csv (in_H1 = 1). Report only.",
+  "bins": ["0-45", "45-90", "90-135", "135-180", "180-225", "225-270", "270-315", "315-360"],
+  "kilauea_2024_26": [7, 7, 7, 6, 16, 4, 6, 4],
+  "etna_2020_22": [8, 7, 5, 11, 10, 6, 7, 6],
+  "kilauea_1959_86": [13, 9, 10, 13, 9, 9, 9, 3],
+  "all_192": [28, 23, 22, 30, 35, 19, 22, 13],
+  "expected_per_bin_if_uniform": 24
+ },
+ "pooled_by_hand_report_only": {
+  "what": "Vector sum of the three graded resultants (n * R at each arm's mean phase), computed by hand on 2026-12-07 from the rounded values above. Not a pre-registered test; noticed after grading. The sealed job volc-power-null-v1 prints the exact pooled line.",
+  "n": 192,
+  "R_approx": 0.111,
+  "mean_phase_deg_approx": 178,
+  "p_schuster_approx": 0.09
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "volc-power-null-v1",
+ "kind": "compete",
+ "workdir": "a folder holding fetch_power.py, run_step.py (this folder) and upper_limit.py, test_upper_limit.py (from power/)",
+ "image": "python:3.12",
+ "setup": [
+  "python fetch_power.py",
+  "pip install -r requirements.txt"
+ ],
+ "run": [
+  "python -m unittest -v test_power_null",
+  "python power_null.py --checks --out-dir /out",
+  "python run_step.py arms /out",
+  "python run_step.py large /out",
+  "python -m unittest -v test_upper_limit",
+  "python upper_limit.py --out-dir /out"
+ ],
+ "network": true,
+ "cpu": 1,
+ "memory_gb": 2,
+ "timeout_minutes": 180
+}

@@ -1,0 +1,5 @@
+FROZEN {"local_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e", "public_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e", "frozen_sha256": "5dfc0acefafce1be727ec65e3debbf4c6aec35b607600834bdb85257b81f947e", "prereg_frozen_mark": true, "fetch_errors": [], "ok": true}
+HG1 {"pass": true}
+PRIMARY H1 n=75 R=0.0784 p_schuster=0.6305 p_shift=0.2759 mean_phase=150.1 pass=False
+PRIMARY H2 n=75 C=0.0751 p_shift=0.2014 pass=False
+SUMMARY {"headline": "no detectable tidal modulation", "labels": [], "HG0": true, "HG1": true, "n_h1": 75, "n_h2": 75, "dropped": {"S1": 1, "S2": 0, "S3": 0}}

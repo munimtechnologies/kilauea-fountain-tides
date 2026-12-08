@@ -1,0 +1,20 @@
+test_locked_onsets (test_hist_tides.TestAnalyse.test_locked_onsets) ... ok
+test_pooled_and_nan (test_hist_tides.TestAnalyse.test_pooled_and_nan) ... ok
+test_replication (test_hist_tides.TestAnalyse.test_replication) ... ok
+test_verdict (test_hist_tides.TestAnalyse.test_verdict) ... ok
+test_binom (test_hist_tides.TestHelpers.test_binom) ... ok
+test_constants_restored (test_hist_tides.TestHelpers.test_constants_restored) ... ok
+test_delta_t (test_hist_tides.TestHelpers.test_delta_t) ... ok
+test_frozen_hash (test_hist_tides.TestHelpers.test_frozen_hash) ... ok
+test_kt_version (test_hist_tides.TestHelpers.test_kt_version) ... ok
+test_moon_geometry_1959 (test_hist_tides.TestModel1959.test_moon_geometry_1959) ... ok
+test_decluster_literal (test_hist_tides.TestOnsets.test_decluster_literal) ... ok
+test_last_mauna_ulu_day_inside_margin (test_hist_tides.TestOnsets.test_last_mauna_ulu_day_inside_margin) ... ok
+test_problems (test_hist_tides.TestOnsets.test_problems) ... ok
+test_read_rows (test_hist_tides.TestOnsets.test_read_rows) ... ok
+test_select_declusters_before_precision (test_hist_tides.TestOnsets.test_select_declusters_before_precision) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 10.864s
+
+OK

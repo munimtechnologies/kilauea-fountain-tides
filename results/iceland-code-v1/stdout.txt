@@ -1,0 +1,29 @@
+===== setup-01-python: python fetch_deps.py
+GOT main/etna/etna_tides.py -> etna_tides.py 24275 bytes sha256 c18a245f5e691a84c41f86fa7e06101f79ea36640ca962cc22907736b158f0b4
+GOT 17185d76d3f8f5e968eaf1f62982b648b6168a8a/kilauea_tides.py -> kilauea_tides.py 22497 bytes sha256 fac6b6992b52c9cebf793d042609ccac9001b7aac00369192ec5196c83f1a6d5
+GOT main/requirements.txt -> requirements.txt 26 bytes sha256 5a02d03868a4418635df8b2d999ee785d8606be8984ab0bcfdd90d289618493a
+
+===== setup-02-pip: pip install -r requirements.txt
+Collecting numpy>=1.24 (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pyerfa>=2.0.1 (from -r requirements.txt (line 2))
+  Downloading pyerfa-2.0.1.5-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.7 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 43.4 MB/s eta 0:00:00
+Downloading pyerfa-2.0.1.5-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (738 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 738.7/738.7 kB 9.2 MB/s eta 0:00:00
+Installing collected packages: numpy, pyerfa
+Successfully installed numpy-2.5.5 pyerfa-2.0.1.5
+
+===== run-01-python: python -m unittest -v test_iceland_tides
+
+===== run-02-python: python iceland_tides.py --selftest --out-dir /out
+SELFTEST pass=True locked_R=1.000 random_R=0.051
+
+===== run-03-python: python iceland_tides.py --lock-power --out-dir /out
+LOCK_POWER svartsengi [[0.0, 1.0, 0.001379310344827586], [1.0, 0.9771003929963537, 0.006896551724137931], [2.0, 0.9108981170710354, 0.013793103448275862], [3.0, 0.8085413159580517, 0.013793103448275862]]
+LOCK_POWER kilauea [[0.0, 1.0, 0.001379310344827586], [1.0, 0.9520889270492545, 0.17103448275862068], [2.0, 0.8199297066186598, 0.5172413793103449], [3.0, 0.6350033369780909, 0.7820689655172414]]
+LOCK_POWER etna [[0.0, 1.0, 0.001379310344827586], [1.0, 0.9322548032138691, 0.21379310344827587], [2.0, 0.7675006691884122, 0.36689655172413793], [3.0, 0.5983451580611453, 0.38620689655172413]]
+
+===== run-04-python: python iceland_tides.py --phase-table 2026-12-06 2027-07-01 --out-dir /out
+PHASE_TABLE rows=29808 IG1=True

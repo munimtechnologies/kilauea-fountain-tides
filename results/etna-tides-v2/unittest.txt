@@ -1,0 +1,23 @@
+test_empty_and_nan (test_etna_tides.TestAnalyse.test_empty_and_nan) ... ok
+test_locked_onsets (test_etna_tides.TestAnalyse.test_locked_onsets) ... ok
+test_replication (test_etna_tides.TestAnalyse.test_replication) ... ok
+test_verdict (test_etna_tides.TestAnalyse.test_verdict) ... ok
+test_frozen_hash (test_etna_tides.TestHelpers.test_frozen_hash) ... ok
+test_kt_version (test_etna_tides.TestHelpers.test_kt_version) ... ok
+test_prereg_constants (test_etna_tides.TestHelpers.test_prereg_constants) ... ok
+test_site_restored (test_etna_tides.TestHelpers.test_site_restored) ... ok
+test_source_and_period (test_etna_tides.TestHelpers.test_source_and_period) ... ok
+test_moon_geometry_2021 (test_etna_tides.TestModel2021.test_moon_geometry_2021) ... ok
+test_decluster_and_select (test_etna_tides.TestOnsets.test_decluster_and_select) ... ok
+test_eg0_threshold (test_etna_tides.TestOnsets.test_eg0_threshold) ... ok
+test_missing_column (test_etna_tides.TestOnsets.test_missing_column) ... ok
+test_mixed_sources_refused (test_etna_tides.TestOnsets.test_mixed_sources_refused) ... ok
+test_optional_columns_absent (test_etna_tides.TestOnsets.test_optional_columns_absent) ... ok
+test_problems (test_etna_tides.TestOnsets.test_problems) ... ok
+test_read_rows (test_etna_tides.TestOnsets.test_read_rows) ... ok
+test_seviri_check (test_etna_tides.TestOnsets.test_seviri_check) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 9.305s
+
+OK

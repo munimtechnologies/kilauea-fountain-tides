@@ -1,0 +1,5 @@
+FROZEN {"local_sha256": "ebb375131b2bc2010d6b57287f77889ea851f284571810400184be8b7df56267", "public_sha256": "ebb375131b2bc2010d6b57287f77889ea851f284571810400184be8b7df56267", "frozen_sha256": "ebb375131b2bc2010d6b57287f77889ea851f284571810400184be8b7df56267", "prereg_frozen_mark": true, "fetch_errors": [], "ok": true}
+EG1 {"pass": true}
+PRIMARY E1 n=60 R=0.1207 p_schuster=0.4172 p_shift=0.4028 mean_phase=195.3 pass=False
+PRIMARY E2 n=60 C=-0.0531 p_shift=0.8028 pass=False
+SUMMARY {"headline": "no detectable tidal modulation", "labels": ["2020-2022 only", "source: Giuffrida et al. 2023 (fallback)"], "EG0": true, "EG1": true, "n_e1": 60, "n_e2": 60, "dropped": 2, "replicated": false}
