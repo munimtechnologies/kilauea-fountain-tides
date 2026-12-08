@@ -1,0 +1,12 @@
+{
+ "name": "pooled-p4-code-v1",
+ "kind": "compete",
+ "workdir": "power/sealed-p4 (fetch_p4.py) + power/pooled_fortnightly.py + power/test_pooled_fortnightly.py",
+ "image": "python:3.12",
+ "setup": ["python fetch_p4.py", "pip install -r requirements.txt"],
+ "run": ["python -m unittest -v test_pooled_fortnightly", "python pooled_fortnightly.py --check-arms --out-dir /out"],
+ "network": true,
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 60
+}
