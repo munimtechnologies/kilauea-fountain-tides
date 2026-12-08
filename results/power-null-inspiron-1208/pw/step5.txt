@@ -1,0 +1,4 @@
+LIMIT kilauea n=57 R=0.1633 a95=0.57 a50=0.47 a80=0.62 size=0.025
+LIMIT etna n=60 R=0.1207 a95=0.48 a50=0.46 a80=0.61 size=0.026
+LIMIT historical n=75 R=0.0784 a95=0.36 a50=0.41 a80=0.55 size=0.026
+LIMIT pooled n=192 R=0.1115 a95=0.38 a50=0.26 a80=0.35 size=0.025

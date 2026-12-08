@@ -1,0 +1,22 @@
+test_main_missing_files (test_upper_limit.TestFiles.test_main_missing_files) ... LIMIT kilauea missing /tmp/mv2-upper-limit-test-okthj2gy/nope.csv
+LIMIT etna missing /tmp/mv2-upper-limit-test-okthj2gy/nope.csv
+LIMIT historical missing /tmp/mv2-upper-limit-test-okthj2gy/nope.csv
+ok
+test_main_small_run (test_upper_limit.TestFiles.test_main_small_run) ... LIMIT kilauea n=30 R=0.0673 a95=0.34 a50=0.64 a80=0.83 size=0.020
+LIMIT etna n=30 R=0.0536 a95=0.16 a50=0.64 a80=0.84 size=0.020
+LIMIT historical missing /tmp/mv2-upper-limit-test-_f9tpgqr/nope.csv
+LIMIT pooled n=60 R=0.0328 a95=0.07 a50=0.46 a80=0.59 size=0.020
+ok
+test_read_phases (test_upper_limit.TestFiles.test_read_phases) ... ok
+test_first_a_none (test_upper_limit.TestLimits.test_first_a_none) ... ok
+test_grid_and_threshold (test_upper_limit.TestLimits.test_grid_and_threshold) ... ok
+test_limits_sixty_onsets (test_upper_limit.TestLimits.test_limits_sixty_onsets) ... ok
+test_weaker_clustering_gives_tighter_limit (test_upper_limit.TestLimits.test_weaker_clustering_gives_tighter_limit) ... ok
+test_mean_cosine_is_half_a (test_upper_limit.TestSampling.test_mean_cosine_is_half_a) ... ok
+test_shapes_and_resultant (test_upper_limit.TestSampling.test_shapes_and_resultant) ... ok
+test_uniform_when_a_is_zero (test_upper_limit.TestSampling.test_uniform_when_a_is_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 49.124s
+
+OK

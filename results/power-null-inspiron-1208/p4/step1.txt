@@ -1,0 +1,19 @@
+test_check_arms_mode_never_pools (test_pooled_fortnightly.TestFiles.test_check_arms_mode_never_pools) ... ARM kilauea_2024_26 {"C": 1.0, "graded_C": 0.004, "graded_n": 57, "max_row_diff": 0.0, "n": 1, "ok": false, "rows_ok": true}
+ARM etna_2020_22 {"C": 1.0, "graded_C": -0.0531, "graded_n": 60, "max_row_diff": 0.0, "n": 1, "ok": false, "rows_ok": true}
+ARM kilauea_1959_86 {"C": 1.0, "graded_C": 0.0751, "graded_n": 75, "max_row_diff": 0.0, "n": 1, "ok": false, "rows_ok": true}
+ok
+test_frozen_ok (test_pooled_fortnightly.TestFiles.test_frozen_ok) ... ok
+test_reproduce_and_keep_rules (test_pooled_fortnightly.TestFiles.test_reproduce_and_keep_rules) ... ok
+test_one_sided_formula (test_pooled_fortnightly.TestPValue.test_one_sided_formula) ... ok
+test_joint_shift_equals_manual_loop (test_pooled_fortnightly.TestPooled.test_joint_shift_equals_manual_loop) ... ok
+test_neap_lock_passes_two_sided (test_pooled_fortnightly.TestPooled.test_neap_lock_passes_two_sided) ... ok
+test_one_weight_per_onset (test_pooled_fortnightly.TestPooled.test_one_weight_per_onset) ... ok
+test_spring_lock_passes (test_pooled_fortnightly.TestPooled.test_spring_lock_passes) ... ok
+test_cos2e_reference_moments (test_pooled_fortnightly.TestRealModel.test_cos2e_reference_moments) ... ok
+test_shift_set_size (test_pooled_fortnightly.TestRealModel.test_shift_set_size) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.317s
+
+OK
+CHECK_ARMS ok=False

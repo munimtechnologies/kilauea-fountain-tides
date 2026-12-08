@@ -1,0 +1,21 @@
+event_id,kind,onset_utc,precision,source,note
+D01,dike,2023-11-10T15:00Z,hour,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),IMO: due to the intense earthquake swarm that commenced 3pm today at Sundhnjukagigar; Parks 2025 Table 1 start 16:55
+D02,dike,2023-12-18T21:00Z,hour,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),IMO: The eruption was preceded by an earthquake swarm that started at 21:00.; Parks 2025 Table 1 start 20:47
+D03,dike,2024-01-14T03:00Z,hour,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),"IMO: At around 03:00 UTC today, an intense series of earthquakes began at the Sundhn...; Parks 2025 Table 1 start 02:55"
+D04,dike,2024-02-08T05:30Z,minute,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),IMO: At 5:30 this morning an intense seismic activity started north-east of mt. Syli...; Parks 2025 Table 1 start 05:07
+D05,dike,2024-03-02T16:00Z,hour,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),IMO: the seismicity that began just before 16:00 UTC today has ceased; no eruption; Parks 2025 Table 1 start 14:37
+D06,dike,2024-03-16T19:29Z,minute,Parks et al. 2025 EPSL 658 119324 Table 1 (White Rose eprint 229677),IMO gives no swarm start (first warning to Civil Protection 19:43 UTC); Parks Table 1 row 6 16.3.2024 start 19:29; table states no time zone (Iceland keeps UTC)
+D07,dike,2024-05-29T10:42Z,minute,Parks et al. 2025 EPSL 658 119324 Table 1 (White Rose eprint 229677),IMO gives no swarm start (Intense seismic activity is ongoing...); Parks Table 1 row 7 29.5.2024 start 10:42; table states no time zone (Iceland keeps UTC)
+D08,dike,2024-08-22T20:48Z,minute,IMO en.vedur.is volcanic-unrest-grindavik (Wayback copy),IMO: At 20:48 UTC an intense earthquake swarm started in the Sundhnukur crater row...; Parks 2025 Table 1 start 20:48
+D09,dike,2024-11-20T22:30Z,hour,IMO en.vedur.is news archive 2024 (Wayback copy),IMO: A small earthquake swarm began at around 10:30 PM on 20 November.; Parks 2025 Table 1 start 22:20
+D10,dike,2025-04-01T06:30Z,hour,IMO en.vedur.is new-magma-instrusion-on-sundhnukur-crater-row (Wayback copy),IMO: An earthquake swarm began at around 6:30 AM this morning on the Sundhnuks Crater...; after the Parks table period
+D11,dike,2025-07-16T12:00Z,day,IMO en.vedur.is a-magma-instrusion-has-started-on-sundhnuksgigarod-crater-row (Wayback copy),No start time found: IMO update of 01:20 says a swarm has started but gives no start time; Parks table ends Dec 2024; Science adu0225 predates the event; JES 2026 main text has no clock times; day precision per PREREG-ICELAND section 2 (P2 only)
+E01,eruption,2023-12-18T22:17Z,minute,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),eruption onset as given by IMO
+E02,eruption,2024-01-14T07:57Z,minute,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),eruption onset as given by IMO
+E03,eruption,2024-02-08T06:02Z,minute,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),eruption onset as given by IMO
+E04,eruption,2024-03-16T20:23Z,minute,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),eruption onset as given by IMO; same time in Science adu0225 Fig. 2
+E05,eruption,2024-05-29T12:46Z,minute,IMO en.vedur.is volcanic-unrest-grindavik-older-updates (Wayback copy),eruption onset as given by IMO; same time in Science adu0225 Fig. 2
+E06,eruption,2024-08-22T21:26Z,minute,IMO en.vedur.is volcanic-unrest-grindavik (Wayback copy),eruption onset from an IMO update header only
+E07,eruption,2024-11-20T23:14Z,minute,IMO en.vedur.is news archive 2024 (Wayback copy),eruption onset as given by IMO
+E08,eruption,2025-04-01T09:44Z,minute,IMO en.vedur.is new-magma-instrusion-on-sundhnukur-crater-row (Wayback copy),eruption onset as given by IMO
+E09,eruption,2025-07-16T12:00Z,day,IMO en.vedur.is a-magma-instrusion-has-started-on-sundhnuksgigarod-crater-row (Wayback copy),No eruption time found at IMO (update of 3:56 gives none); Parks and Science predate the event; day precision

@@ -1,0 +1,18 @@
+test_main_missing_file (test_power_null.TestArmFiles.test_main_missing_file) ... ok
+test_read_etna_and_historical (test_power_null.TestArmFiles.test_read_etna_and_historical) ... ok
+test_read_kilauea_and_iceland (test_power_null.TestArmFiles.test_read_kilauea_and_iceland) ... ok
+test_independent_null_keeps_clock_time (test_power_null.TestNulls.test_independent_null_keeps_clock_time) ... ok
+test_pooled_offsets_columns (test_power_null.TestNulls.test_pooled_offsets_columns) ... ok
+test_size_on_random_lists (test_power_null.TestNulls.test_size_on_random_lists) ... ok
+test_whole_list_shift_cannot_see_a_lock (test_power_null.TestNulls.test_whole_list_shift_cannot_see_a_lock)
+The heart of the matter: on a pure semidiurnal tide a whole-day shift rotates every ... ok
+test_matches_phase_at_and_groups (test_power_null.TestPhaseMatrix.test_matches_phase_at_and_groups) ... ok
+test_two_dimensional (test_power_null.TestPhaseMatrix.test_two_dimensional) ... ok
+test_circ_diff (test_power_null.TestResultant.test_circ_diff) ... ok
+test_values (test_power_null.TestResultant.test_values) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.164s
+
+OK
+ARM etna missing /tmp/mv2-power-null-test-vjr4sjg1/nope.csv

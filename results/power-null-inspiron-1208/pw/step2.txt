@@ -1,0 +1,36 @@
+POWER svartsengi n=12 jitter=0h R=1.00 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER svartsengi n=12 jitter=1h R=0.94 schuster=1.00 whole=0.88 indep=1.00 frozen=0.88 honest=1.00
+POWER svartsengi n=12 jitter=2h R=0.77 schuster=1.00 whole=0.50 indep=1.00 frozen=0.50 honest=1.00
+POWER svartsengi n=12 jitter=3h R=0.62 schuster=0.68 whole=0.45 indep=0.70 frozen=0.38 honest=0.65
+POWER svartsengi n=57 jitter=0h R=1.00 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER svartsengi n=57 jitter=1h R=0.93 schuster=1.00 whole=0.97 indep=1.00 frozen=0.97 honest=1.00
+POWER svartsengi n=57 jitter=2h R=0.77 schuster=1.00 whole=0.93 indep=1.00 frozen=0.93 honest=1.00
+POWER svartsengi n=57 jitter=3h R=0.59 schuster=1.00 whole=0.70 indep=1.00 frozen=0.70 honest=1.00
+SIZE svartsengi n=12 daytime=False schuster=0.020 whole=0.015 indep=0.020
+SIZE svartsengi n=12 daytime=True schuster=0.030 whole=0.010 indep=0.025
+SIZE svartsengi n=57 daytime=False schuster=0.030 whole=0.035 indep=0.035
+SIZE svartsengi n=57 daytime=True schuster=0.055 whole=0.010 indep=0.020
+POWER kilauea n=12 jitter=0h R=1.00 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER kilauea n=12 jitter=1h R=0.90 schuster=1.00 whole=0.23 indep=1.00 frozen=0.23 honest=1.00
+POWER kilauea n=12 jitter=2h R=0.69 schuster=0.85 whole=0.12 indep=0.85 frozen=0.10 honest=0.85
+POWER kilauea n=12 jitter=3h R=0.41 schuster=0.12 whole=0.00 indep=0.10 frozen=0.00 honest=0.07
+POWER kilauea n=57 jitter=0h R=1.00 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER kilauea n=57 jitter=1h R=0.89 schuster=1.00 whole=0.97 indep=1.00 frozen=0.97 honest=1.00
+POWER kilauea n=57 jitter=2h R=0.59 schuster=1.00 whole=0.53 indep=1.00 frozen=0.53 honest=1.00
+POWER kilauea n=57 jitter=3h R=0.31 schuster=0.75 whole=0.15 indep=0.75 frozen=0.15 honest=0.75
+SIZE kilauea n=12 daytime=False schuster=0.025 whole=0.025 indep=0.030
+SIZE kilauea n=12 daytime=True schuster=0.010 whole=0.020 indep=0.020
+SIZE kilauea n=57 daytime=False schuster=0.025 whole=0.025 indep=0.025
+SIZE kilauea n=57 daytime=True schuster=0.110 whole=0.045 indep=0.025
+POWER etna n=12 jitter=0h R=1.00 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER etna n=12 jitter=1h R=0.89 schuster=1.00 whole=0.40 indep=1.00 frozen=0.40 honest=1.00
+POWER etna n=12 jitter=2h R=0.63 schuster=0.70 whole=0.07 indep=0.68 frozen=0.07 honest=0.68
+POWER etna n=12 jitter=3h R=0.43 schuster=0.23 whole=0.10 indep=0.17 frozen=0.03 honest=0.15
+POWER etna n=57 jitter=0h R=1.00 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER etna n=57 jitter=1h R=0.86 schuster=1.00 whole=1.00 indep=1.00 frozen=1.00 honest=1.00
+POWER etna n=57 jitter=2h R=0.61 schuster=1.00 whole=0.82 indep=1.00 frozen=0.82 honest=1.00
+POWER etna n=57 jitter=3h R=0.34 schuster=0.82 whole=0.35 indep=0.85 frozen=0.35 honest=0.80
+SIZE etna n=12 daytime=False schuster=0.025 whole=0.020 indep=0.030
+SIZE etna n=12 daytime=True schuster=0.015 whole=0.030 indep=0.015
+SIZE etna n=57 daytime=False schuster=0.035 whole=0.020 indep=0.035
+SIZE etna n=57 daytime=True schuster=0.130 whole=0.030 indep=0.055

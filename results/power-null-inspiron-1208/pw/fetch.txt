@@ -1,0 +1,11 @@
+GOT main/power/power_null.py -> power_null.py 17601 bytes sha256 56f681fcd362e36dd3871f6c642609149ac3ba509f122d00da9ce093f2a3ad6d
+GOT main/power/test_power_null.py -> test_power_null.py 8517 bytes sha256 6cf87c8381b8f88e4b57a7bb7c8fdef36e563ddba9db12d80f228e90147daa5b
+GOT main/etna/etna_tides.py -> etna_tides.py 24275 bytes sha256 c18a245f5e691a84c41f86fa7e06101f79ea36640ca962cc22907736b158f0b4 HASH_OK
+GOT main/historical/hist_tides.py -> hist_tides.py 26033 bytes sha256 b8efa84ec5b4316d940b8bcfe57f22ae210912d51f65f651c12736b5c50f8a37 HASH_OK
+GOT main/iceland/iceland_tides.py -> iceland_tides.py 18879 bytes sha256 0bdf7a64f6412ad6d14b85712394cd40ba0b6fc1b263087f6dc10ba3ed144931
+GOT 17185d76d3f8f5e968eaf1f62982b648b6168a8a/kilauea_tides.py -> kilauea_tides.py 22497 bytes sha256 fac6b6992b52c9cebf793d042609ccac9001b7aac00369192ec5196c83f1a6d5 HASH_OK
+GOT main/requirements.txt -> requirements.txt 26 bytes sha256 5a02d03868a4418635df8b2d999ee785d8606be8984ab0bcfdd90d289618493a HASH_OK
+GOT main/results/kft-v1/kft_onsets.csv -> kft_onsets.csv 3471 bytes sha256 42fccaea060ab322654f6ef7a7852478f0c3d1df016a1d55745392d4de2bc447
+GOT main/results/etna-tides-v2/out/etna_onset_phases.csv -> etna_onset_phases.csv 3662 bytes sha256 ddc2b0b2dc8e31d0a48ccf00209818d476af07f7dac3070e6350caaf819c8027
+GOT main/results/hist-tides-v1/out/hist_onset_phases.csv -> hist_onset_phases.csv 3996 bytes sha256 5610dac35a0518191c3f1c3e4fabdd8de3dfe959b28dd6108b82281c3b6f3339
+FETCH done after 0.0 min
