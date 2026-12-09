@@ -1,0 +1,22 @@
+test_bad_header (test_iceland_tides.TestParsing.test_bad_header) ... ok
+test_frozen_hash (test_iceland_tides.TestParsing.test_frozen_hash) ... ok
+test_parse_utc (test_iceland_tides.TestParsing.test_parse_utc) ... ok
+test_read_onsets_ok_and_prospective (test_iceland_tides.TestParsing.test_read_onsets_ok_and_prospective) ... ok
+test_read_onsets_problems (test_iceland_tides.TestParsing.test_read_onsets_problems) ... ok
+test_decluster_and_precision (test_iceland_tides.TestSelect.test_decluster_and_precision) ... ok
+test_empty_period (test_iceland_tides.TestTide.test_empty_period) ... ok
+test_fortnightly_two_sided (test_iceland_tides.TestTide.test_fortnightly_two_sided) ... ok
+test_ig1_reference_moments (test_iceland_tides.TestTide.test_ig1_reference_moments) ... ok
+test_locked_onsets_detected (test_iceland_tides.TestTide.test_locked_onsets_detected) ... ok
+test_phase_table_refuses_past (test_iceland_tides.TestTide.test_phase_table_refuses_past) ... ok
+test_site_restored (test_iceland_tides.TestTide.test_site_restored) ... ok
+test_verdict_labels (test_iceland_tides.TestTide.test_verdict_labels) ... ok
+test_circ_diff (test_parks_first.ParksFirstTests.test_circ_diff) ... ok
+test_parks_table_parses (test_parks_first.ParksFirstTests.test_parks_table_parses) ... ok
+test_selection_counts_after_substitution (test_parks_first.ParksFirstTests.test_selection_counts_after_substitution) ... ok
+test_substitute_changes_only_d01_d09 (test_parks_first.ParksFirstTests.test_substitute_changes_only_d01_d09) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 29.999s
+
+OK

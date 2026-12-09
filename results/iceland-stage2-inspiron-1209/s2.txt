@@ -1,0 +1,5 @@
+FROZEN ok=True
+IG1 pass=True
+PRIMARY retrospective n=10 NULL
+PRIMARY prospective n=0 UNDERPOWERED (n < 8): report only
+SUMMARY {"retrospective": "NULL", "prospective": "UNDERPOWERED (n < 8): report only"}

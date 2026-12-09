@@ -1,0 +1,4 @@
+FROZEN ok=True
+PF IMO-FIRST n1=10 R=0.1701 p_schuster=0.7488 p_shift=0.5931 mean_phase=267.3 n2=11 C=-0.3159 p_two=0.5407
+PF PARKS-FIRST n1=10 R=0.2918 p_schuster=0.4267 p_shift=0.3476 mean_phase=255.6 n2=11 C=-0.3125 p_two=0.5407
+PF DIFF events=10 max_abs_phase_diff_deg=57.89568164432157 minutes=[["D01", 115.0], ["D02", -13.0], ["D03", -5.0], ["D04", -23.0], ["D05", -83.0], ["D06", 0.0], ["D07", 0.0], ["D08", 0.0], ["D09", -10.0]]

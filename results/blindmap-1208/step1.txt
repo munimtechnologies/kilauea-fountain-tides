@@ -1,0 +1,13 @@
+test_default_lats (test_blindmap.TestBlindmap.test_default_lats) ... ok
+test_site_for (test_blindmap.TestBlindmap.test_site_for) ... ok
+test_tiny_run_writes_json_and_lines (test_blindmap.TestBlindmap.test_tiny_run_writes_json_and_lines) ... MAP lat=60 n=12 jitter=1h R=0.76 schuster=1.00 whole=0.00 indep=0.00 frozen=0.00 honest=0.00
+MAP lat=60 n=12 jitter=2h R=0.56 schuster=0.50 whole=0.00 indep=0.00 frozen=0.00 honest=0.00
+MAPSIZE lat=60 n=57 daytime=False lists=2 schuster=0.000 whole=0.000 indep=0.000
+MAPSIZE lat=60 n=57 daytime=True lists=2 schuster=0.500 whole=0.000 indep=0.000
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 391.672s
+
+OK
+BLINDMAP done sites=1

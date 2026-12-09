@@ -1,0 +1,102 @@
+{
+ "P4": {
+  "C_null_q025": -0.0662154020368161,
+  "C_null_q975": 0.03881718628016582,
+  "C_pool": -0.00395018144178415,
+  "arms": [
+   "kilauea_2024_26",
+   "etna_2020_22",
+   "kilauea_1959_86",
+   "iceland_2023_25"
+  ],
+  "direction": "neap",
+  "n": 203,
+  "n_shifts": 724,
+  "p_neap": 0.576551724137931,
+  "p_spring": 0.42482758620689653,
+  "p_two": 0.8496551724137931,
+  "pass": false
+ },
+ "iceland_frozen": {
+  "frozen_sha256": "8bf5d540c5d2d152517e9f18f128f66364a47c8b06b32f676d623bc8741f2814",
+  "local_sha256": "8bf5d540c5d2d152517e9f18f128f66364a47c8b06b32f676d623bc8741f2814",
+  "ok": true
+ },
+ "iceland_selection": {
+  "declustered_out": 0
+ },
+ "report_only": {
+  "equal_weight_per_arm": {
+   "C": -0.07248588876360801,
+   "p_two": 0.25103448275862067
+  },
+  "per_arm": {
+   "etna_2020_22": {
+    "C": -0.053076000745792426,
+    "C_null_q025": -0.09745449829634144,
+    "C_null_q975": 0.07834667002700958,
+    "median_interval_days": 2.0520833333333335,
+    "n": 60
+   },
+   "iceland_2023_25": {
+    "C": -0.3159259545679939,
+    "C_null_q025": -0.4858546579529757,
+    "C_null_q975": 0.4623304903210968,
+    "median_interval_days": 55.94201388888889,
+    "n": 11
+   },
+   "kilauea_1959_86": {
+    "C": 0.07508499430722783,
+    "C_null_q025": -0.1423155660313306,
+    "C_null_q975": 0.11385904747959331,
+    "median_interval_days": 22.034027777777776,
+    "n": 75
+   },
+   "kilauea_2024_26": {
+    "C": 0.003973405952126457,
+    "C_null_q025": -0.17585153727445077,
+    "C_null_q975": 0.15122971212937886,
+    "median_interval_days": 10.902777777777779,
+    "n": 57
+   }
+  }
+ },
+ "reproduction": {
+  "etna_2020_22": {
+   "C": -0.053076000745792426,
+   "graded_C": -0.0531,
+   "graded_n": 60,
+   "max_row_diff": 4.78295017368735e-05,
+   "n": 60,
+   "ok": true,
+   "rows_ok": true
+  },
+  "iceland_2023_25": {
+   "C": -0.3159259545679939,
+   "max_row_diff": null,
+   "n": 11,
+   "ok": true,
+   "rows_ok": true
+  },
+  "kilauea_1959_86": {
+   "C": 0.07508499430722783,
+   "graded_C": 0.0751,
+   "graded_n": 75,
+   "max_row_diff": 0.00019437200603644733,
+   "n": 75,
+   "ok": true,
+   "rows_ok": true
+  },
+  "kilauea_2024_26": {
+   "C": 0.003973405952126457,
+   "graded_C": 0.004,
+   "graded_n": 57,
+   "max_row_diff": 5.014947056014574e-05,
+   "n": 57,
+   "ok": true,
+   "rows_ok": true
+  }
+ },
+ "reproduction_ok": true,
+ "version": "0.1.0"
+}

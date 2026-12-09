@@ -1,0 +1,5 @@
+ARM kilauea n=57 R=0.1632 p_schuster=0.2189 p_whole=0.3393 p_indep=0.2293 frozen_rule=False power_honest=False phase_check=True maxdiff=0.04766684507177388
+ARM etna n=60 R=0.1207 p_schuster=0.4172 p_whole=0.4028 p_indep=0.5225 frozen_rule=False power_honest=False phase_check=True maxdiff=0.04843020718655566
+ARM historical n=75 R=0.0784 p_schuster=0.6305 p_whole=0.2759 p_indep=0.6413 frozen_rule=False power_honest=False phase_check=True maxdiff=0.04955599143670497
+ARM iceland n=10 R=0.1701 p_schuster=0.7488 p_whole=0.5931 p_indep=0.7514 frozen_rule=False power_honest=False phase_check=True maxdiff=0.047127974971573394
+POOLED n=202 R=0.1064 p_schuster=0.1018 p_whole=0.05517 p_indep=0.1022

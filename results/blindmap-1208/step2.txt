@@ -1,0 +1,33 @@
+MAP lat=0 n=12 jitter=1h R=0.90 schuster=1.00 whole=0.28 indep=1.00 frozen=0.28 honest=1.00
+MAP lat=0 n=12 jitter=2h R=0.64 schuster=0.73 whole=0.12 indep=0.69 frozen=0.10 honest=0.68
+MAPSIZE lat=0 n=57 daytime=False lists=400 schuster=0.030 whole=0.028 indep=0.030
+MAPSIZE lat=0 n=57 daytime=True lists=400 schuster=0.077 whole=0.030 indep=0.018
+MAP lat=10 n=12 jitter=1h R=0.89 schuster=1.00 whole=0.30 indep=1.00 frozen=0.30 honest=1.00
+MAP lat=10 n=12 jitter=2h R=0.62 schuster=0.67 whole=0.08 indep=0.65 frozen=0.06 honest=0.64
+MAPSIZE lat=10 n=57 daytime=False lists=400 schuster=0.040 whole=0.025 indep=0.043
+MAPSIZE lat=10 n=57 daytime=True lists=400 schuster=0.085 whole=0.033 indep=0.028
+MAP lat=20 n=12 jitter=1h R=0.89 schuster=1.00 whole=0.42 indep=1.00 frozen=0.42 honest=1.00
+MAP lat=20 n=12 jitter=2h R=0.61 schuster=0.71 whole=0.10 indep=0.68 frozen=0.07 honest=0.66
+MAPSIZE lat=20 n=57 daytime=False lists=400 schuster=0.035 whole=0.028 indep=0.035
+MAPSIZE lat=20 n=57 daytime=True lists=400 schuster=0.117 whole=0.020 indep=0.045
+MAP lat=30 n=12 jitter=1h R=0.88 schuster=1.00 whole=0.36 indep=1.00 frozen=0.36 honest=1.00
+MAP lat=30 n=12 jitter=2h R=0.62 schuster=0.68 whole=0.14 indep=0.65 frozen=0.12 honest=0.64
+MAPSIZE lat=30 n=57 daytime=False lists=400 schuster=0.022 whole=0.018 indep=0.022
+MAPSIZE lat=30 n=57 daytime=True lists=400 schuster=0.113 whole=0.037 indep=0.037
+MAP lat=40 n=12 jitter=1h R=0.89 schuster=0.99 whole=0.46 indep=0.99 frozen=0.46 honest=0.99
+MAP lat=40 n=12 jitter=2h R=0.64 schuster=0.69 whole=0.14 indep=0.63 frozen=0.14 honest=0.62
+MAPSIZE lat=40 n=57 daytime=False lists=400 schuster=0.025 whole=0.025 indep=0.028
+MAPSIZE lat=40 n=57 daytime=True lists=400 schuster=0.133 whole=0.025 indep=0.025
+MAP lat=50 n=12 jitter=1h R=0.89 schuster=1.00 whole=0.51 indep=0.99 frozen=0.51 honest=0.99
+MAP lat=50 n=12 jitter=2h R=0.64 schuster=0.73 whole=0.29 indep=0.68 frozen=0.29 honest=0.68
+MAPSIZE lat=50 n=57 daytime=False lists=400 schuster=0.015 whole=0.018 indep=0.015
+MAPSIZE lat=50 n=57 daytime=True lists=400 schuster=0.113 whole=0.030 indep=0.022
+MAP lat=60 n=12 jitter=1h R=0.91 schuster=1.00 whole=0.66 indep=0.99 frozen=0.66 honest=0.99
+MAP lat=60 n=12 jitter=2h R=0.71 schuster=0.79 whole=0.36 indep=0.79 frozen=0.35 honest=0.77
+MAPSIZE lat=60 n=57 daytime=False lists=400 schuster=0.022 whole=0.035 indep=0.025
+MAPSIZE lat=60 n=57 daytime=True lists=400 schuster=0.098 whole=0.033 indep=0.037
+MAP lat=70 n=12 jitter=1h R=0.96 schuster=1.00 whole=0.85 indep=1.00 frozen=0.85 honest=1.00
+MAP lat=70 n=12 jitter=2h R=0.84 schuster=0.99 whole=0.61 indep=0.99 frozen=0.61 honest=0.99
+MAPSIZE lat=70 n=57 daytime=False lists=400 schuster=0.020 whole=0.018 indep=0.025
+MAPSIZE lat=70 n=57 daytime=True lists=400 schuster=0.043 whole=0.030 indep=0.035
+BLINDMAP done sites=8
