@@ -1,0 +1,11 @@
+# SHA-256 of the exact source copies read by sealed job rift-sources-v1 (2026-12-11), as downloaded.
+# The documents are not redistributed here; these hashes identify them. Format: sha256  key  url
+a79eed0e729336feb10de3ee28f782225c644896950cffd976d1708b8a32e61e  tryggvason1980  https://journal.geophysicsjournal.com/JofG/article/download/76/36
+7690d7770bf8dcec0e3e6e914bb0bc03f24f989d8ae18b782d08f3cdc03555ae  einarsson_brandsdottir1980  https://journal.geophysicsjournal.com/JofG/article/download/134/93
+2af62d163e28a769208a3e54703bb0fdab089ef035245cd1503969f42448c455  brandsdottir_einarsson1979  https://www.osti.gov/etdeweb/biblio/5815605
+ef5d6eddc758e2f75582809e55714c461045dfec70252b10078c921ef8cba290  einarsson_brandsdottir2021  https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.628967/pdf
+8cb2d2d2f720a8d497a0d2a7ea1bc364b01902f8f9954f2f7e4684f775457e27  belachew2011  https://eprints.bbk.ac.uk/id/eprint/15304/1/Belachew_et_al-2011-Journal_of_Geophysical_Research-_Solid_Earth_%281978-2012%29.pdf
+b5b93bf071ca22a2c918f173f23ba84e7567903318e6c190c207fd44636c999c  grandin2011  https://flore.unifi.it/bitstream/2158/1110129/1/Grandin_et_al-2011-Geochemistry%2c_Geophysics%2c_Geosystems.pdf
+517be9cd8a3949422944b1ee7c4dfe60dc3c753aa2bb8504246189678a83f9bf  ayele2009  https://flore.unifi.it/bitstream/2158/1110101/1/Ayele_et_al-2009-Geophysical_Research_Letters.pdf
+b42791b9c690af21c3badceff9cc8b0c1d983179060bf4084cee7f9387b3c694  barnie2016  https://eprints.bbk.ac.uk/id/eprint/13396/1/Geological%20Society%2C%20London%2C%20Special%20Publications-2015-Barnie-SP420.6.pdf
+32d1f95d079735999f9b6e7e5cc4f56648f4786509e7882df6fdbd633c3a678b  wright2012  https://flore.unifi.it/bitstream/2158/1110082/1/ngeo1428.pdf

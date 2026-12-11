@@ -1,0 +1,25 @@
+event_id,draft_onset_utc,source_key,pdf_page,printed_text,check
+K01,1975-12-20T12:00Z,tryggvason1980,3,started on December 20 1975 simultaneously with observed seismic tremor (no clock time),MATCH day; no clock time in T1980
+K02,1976-09-29T12:00Z,tryggvason1980,4,no readings were taken between September 25 10h and September 29 10h; first event lasting from September 29 (or earlier) to September 30 21h,MATCH day; start not timed
+K03,1976-10-31T02:00Z,tryggvason1980,5,tremor at Husavik and Reynihlid on October 31 2h0m or few minutes later; the subsidence lasted roughly 42 h from October 31 02h to November 1 20h,MATCH (also printed as the start of the subsidence)
+K04,1977-01-19T23:50Z,tryggvason1980,5,continuous tremor started about 23h50m on January 19; assumed to coincide with the beginning of the subsidence; again: from the beginning of the subsidence event on January 19 at 23h50m,MATCH
+K05,1977-04-27T13:17Z,tryggvason1980,6,continuous seismic tremor commenced at 13h17m on April 27; tilt reading at 8h30m showed no sign; at 14h10m the subsidence had started,MATCH (swarm/tremor start; no deflation start time printed)
+K06,1977-09-08T15:40Z,tryggvason1980,7,electronic tiltmeter showed the beginning of the subsidence to be on September 8 15h40m or possibly some five minutes earlier,MATCH
+K07,1977-11-02T06:00Z,tryggvason1980,9,the subsidence started at about 6h00m,MATCH
+K08,1978-01-06T15:00Z,tryggvason1980,10,electronic tiltmeter showed slight subsidence to commence on January 6 at 15h approximately; on January 7 at about 07h the rate started to increase dramatically,MATCH (rule R2: earliest printed start)
+K09,1978-07-10T11:00Z,tryggvason1980,11,electronic tiltmeter at the power house showed that the tilt started on July 10 at about 11h; Reynihlid tilt started at about 19h,MATCH (rule R2)
+K10,1978-11-10T12:00Z,tryggvason1980,12,heading only: The Subsidence Events of November 10-15 1978 and May 13-18 1979,MATCH day; no clock time
+K11,1979-05-13T12:00Z,tryggvason1980,12,heading only (see K10),MATCH day; no clock time
+K01-K20,dates,einarsson_brandsdottir2021,5,Table 1 rows 1975 12 20 / 1976 09 29 / 1976 10 31 / 1977 01 20 / 1977 04 27 / 1977 09 08 / 1977 11 02 / 1978 01 06 / 1978 07 10 / 1978 11 10 / 1979 05 13 / 1979 12 02 / 1980 02 10 / 1980 03 16 / 1980 07 10 / 1980 10 18 / 1980 12 24 / 1981 01 30 / 1981 11 18 / 1984 09 04,MATCH all 20 dates; table has no clock-time column (its Prec.t column is precursor time to eruption from Einarsson 2018 and is not used)
+A00,2005-09-04T12:00Z,ayele2009,2,stronger activity commenced on September 4 with an earthquake of magnitude 4.3 Mw (no clock time); figure caption Sept. 4 to Oct. 4 2005 episode,MATCH day (rule R6)
+A01,2006-06-17T12:39Z,belachew2011,6,Table 2 Dike 2 12:39 (17-Jun. 2006); footnote: Dikes 2 and 3 from Keir et al. 2009; All times are in UTC (p6),MATCH
+A02,2006-07-25T20:00Z,belachew2011,6,Table 2 Dike 3 20:00 (25 Jul. 2006),MATCH
+A06,2007-08-11T23:29Z,belachew2011,6,text: A localized seismic swarm started at 23:29 on August 11 with a tectonic earthquake of 1.8 ML; Table 2 Dike 7 23:48 (11 Aug. 2007),MATCH (rule R3: text)
+A07,2007-11-11T16:04Z,belachew2011,9,text: 11 November 2007 at 16:04; Table 2 Dike 8 16:04 (11-Nov. 2007),MATCH
+A08,2008-03-31T03:38Z,belachew2011,9,text: 03:38 on 31 March 2010 (typo); Table 2 Dike 9 3:38 (31-Mar. 2008); same text later says 01 April 2008,MATCH (year from table and context)
+A09,2008-07-09T08:24Z,belachew2011,9,text: swarm associated with this dike started at 08:24 on [9 July]; Table 2 Dike 10 08:24 (9-July. 2008),MATCH
+A10,2008-10-17T07:15Z,belachew2011,11,text: approximately 07:15 on October 17 2008; Table 2 Dike 11 07:15 (17-Oct. 2008),MATCH
+A11,2009-02-11T17:11Z,belachew2011,11,text: (ML = 2) at 17:11 on 11 February 2009; Table 2 Dike 12 17:11 (11-Feb. 2009),MATCH
+A12,2009-06-28T08:00Z,belachew2011,11,text: preceded by a seismic swarm that started around 08:00 on 28 June 2009; Table 2 Dike 13 row reads 12:39 (17-Jun. 2009) (copy of Dike 2),MATCH (rule R3: text)
+A13,2010-05-20T18:09Z,barnie2016,9,cluster of ML 0.6-1.37 earthquakes on the 20 May between 18:09 and 18:47 at the segment centre; Times are in UTC (p8),MATCH
+d3-d5,none,belachew2011,4,Unfortunately Dikes 4-6 occurred during a gap in local-scale seismic monitoring; Table S1 is a magnitude-completeness table (no dates),NO DATE (Grandin 2010 Table 1 still to be extracted)

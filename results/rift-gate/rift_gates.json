@@ -1,0 +1,70 @@
+{
+ "RG1": {
+  "krafla": {
+   "RG1_pass": true,
+   "cos2E_first_quarter_1979-03-05T16:23Z": -0.999999185933995,
+   "cos2E_full_moon_1979-03-13T21:14Z": 0.9998586060957583,
+   "cos2E_new_moon_1979-02-26T16:45Z": 0.999486221355392,
+   "half_cycle_hours_min_median_max": [
+    0.08536199521687296,
+    8.430117590990331,
+    16.36235276819931
+   ],
+   "refs_ok": true,
+   "uz_max_m": 0.14270113097087253,
+   "uz_min_m": -0.18763453643683312,
+   "uz_ok": true
+  },
+  "manda_hararo": {
+   "RG1_pass": true,
+   "cos2E_first_quarter_2009-02-02T23:13Z": -0.9999989811629588,
+   "cos2E_full_moon_2009-02-09T14:49Z": 0.9992967478921199,
+   "cos2E_new_moon_2009-01-26T07:55Z": 0.9999588012998996,
+   "half_cycle_hours_min_median_max": [
+    4.497288327415784,
+    6.180996760957771,
+    8.245788681639565
+   ],
+   "refs_ok": true,
+   "uz_max_m": 0.3742867112296365,
+   "uz_min_m": -0.1890359951429501,
+   "uz_ok": true
+  }
+ },
+ "all_pass": true,
+ "bounds": {
+  "krafla": {
+   "uz_max": [
+    0.06,
+    0.45
+   ],
+   "uz_min": [
+    -0.45,
+    -0.05
+   ]
+  },
+  "manda_hararo": {
+   "uz_max": [
+    0.12,
+    0.6
+   ],
+   "uz_min": [
+    -0.6,
+    -0.05
+   ]
+  }
+ },
+ "grids": {
+  "krafla": [
+   "1974-06-01T00:00Z",
+   "1986-03-01T00:00Z"
+  ],
+  "manda_hararo": [
+   "2004-06-01T00:00Z",
+   "2012-03-01T00:00Z"
+  ]
+ },
+ "kt_version": "0.1.0",
+ "mode": "gate-only",
+ "version": "0.1.1"
+}

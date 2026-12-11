@@ -1,0 +1,88 @@
+{
+ "gates": {
+  "krafla": {
+   "RG1_pass": true,
+   "cos2E_first_quarter_1979-03-05T16:23Z": -0.999999185933995,
+   "cos2E_full_moon_1979-03-13T21:14Z": 0.9998586060957583,
+   "cos2E_new_moon_1979-02-26T16:45Z": 0.999486221355392,
+   "half_cycle_hours_min_median_max": [
+    0.35524920092688667,
+    8.365564360378517,
+    16.361485451194977
+   ],
+   "refs_ok": true,
+   "uz_max_m": 0.08360146786619457,
+   "uz_min_m": -0.18741975009951062,
+   "uz_ok": true
+  },
+  "manda_hararo": {
+   "RG1_pass": true,
+   "cos2E_first_quarter_2009-02-02T23:13Z": -0.9999989811629588,
+   "cos2E_full_moon_2009-02-09T14:49Z": 0.9992967478921199,
+   "cos2E_new_moon_2009-01-26T07:55Z": 0.9999588012998996,
+   "half_cycle_hours_min_median_max": [
+    4.774444585574998,
+    6.18881220082442,
+    8.048636262615522
+   ],
+   "refs_ok": true,
+   "uz_max_m": 0.35836610064491814,
+   "uz_min_m": -0.18866756172261032,
+   "uz_ok": true
+  }
+ },
+ "locked_phase": {
+  "R": 1.0,
+  "R_independent_median": 0.38401690397788657,
+  "R_independent_q975": 0.6772238436705242,
+  "R_whole_list_median": 0.6458651164904958,
+  "R_whole_list_q975": 0.9817451641081315,
+  "frozen_rule_pass": true,
+  "mean_phase_deg": 0.0,
+  "n": 12,
+  "n_independent_draws": 2000,
+  "n_rows": 12,
+  "n_whole_list_shifts": 84,
+  "p_independent_shift": 0.0004997501249375312,
+  "p_schuster": 6.14421235332821e-06,
+  "p_whole_list_shift": 0.011764705882352941,
+  "power_honest_pass": true
+ },
+ "locked_spring": {
+  "C": 0.9960339614015649,
+  "C_null_q025": -0.4514803468800823,
+  "C_null_q975": 0.3525821194330047,
+  "direction": "spring",
+  "n": 12,
+  "n_independent_draws": 2000,
+  "p_neap": 1.0,
+  "p_spring": 0.0004997501249375312,
+  "p_two": 0.0009995002498750624,
+  "report_whole_list": {
+   "C_null_q025": -0.9736536290210913,
+   "C_null_q975": 0.9718252683685715,
+   "n_shifts": 84,
+   "p_neap": 1.0,
+   "p_spring": 0.011764705882352941,
+   "p_two": 0.023529411764705882
+  }
+ },
+ "random_phase": {
+  "R": 0.09422989036242006,
+  "R_independent_median": 0.22607369426339102,
+  "R_independent_q975": 0.4800955217285864,
+  "R_whole_list_median": 0.2587458022768086,
+  "R_whole_list_q975": 0.5640321355298802,
+  "frozen_rule_pass": false,
+  "mean_phase_deg": 55.99151419977588,
+  "n": 16,
+  "n_independent_draws": 2000,
+  "n_rows": 16,
+  "n_whole_list_shifts": 84,
+  "p_independent_shift": 0.8895552223888056,
+  "p_schuster": 0.8675619515648042,
+  "p_whole_list_shift": 0.8823529411764706,
+  "power_honest_pass": false
+ },
+ "selftest_pass": true
+}

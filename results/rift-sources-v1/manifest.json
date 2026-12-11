@@ -1,0 +1,192 @@
+[
+ {
+  "key": "tryggvason1980",
+  "citation": "Tryggvason E. 1980, Subsidence events in the Krafla area, North Iceland, 1975-1979. J. Geophys. 47, 141-153",
+  "role": "Krafla time of day, source 1",
+  "tries": [
+   {
+    "url": "https://journal.geophysicsjournal.com/JofG/article/download/76/36",
+    "final_url": "https://journal.geophysicsjournal.com/JofG/article/download/76/36",
+    "status": 200,
+    "bytes": 779767,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "a79eed0e729336feb10de3ee28f782225c644896950cffd976d1708b8a32e61e",
+  "url_used": "https://journal.geophysicsjournal.com/JofG/article/download/76/36",
+  "pages": 13,
+  "text_chars": 54741,
+  "ocr_chars": 54494,
+  "method": "pypdf+ocr",
+  "hit_lines": 78
+ },
+ {
+  "key": "einarsson_brandsdottir1980",
+  "citation": "Einarsson P., Brandsdottir B. 1980, Seismological evidence for lateral magma intrusion during the July 1978 deflation of the Krafla volcano in NE-Iceland. J. Geophys. 47, 160-165",
+  "role": "Krafla time of day, source 4",
+  "tries": [
+   {
+    "url": "https://journal.geophysicsjournal.com/JofG/article/download/134/93",
+    "final_url": "https://journal.geophysicsjournal.com/JofG/article/download/134/93",
+    "status": 200,
+    "bytes": 961707,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "7690d7770bf8dcec0e3e6e914bb0bc03f24f989d8ae18b782d08f3cdc03555ae",
+  "url_used": "https://journal.geophysicsjournal.com/JofG/article/download/134/93",
+  "pages": 6,
+  "text_chars": 28067,
+  "ocr_chars": 27509,
+  "method": "pypdf+ocr",
+  "hit_lines": 24
+ },
+ {
+  "key": "brandsdottir_einarsson1979",
+  "citation": "Brandsdottir B., Einarsson P. 1979, Seismic activity associated with the September 1977 deflation of the Krafla central volcano in NE-Iceland. J. Volcanol. Geotherm. Res. 6, 197-212, doi 10.1016/0377-0273(79)90001-5",
+  "role": "Krafla time of day, source 4 (abstract on OSTI only)",
+  "tries": [
+   {
+    "url": "https://www.osti.gov/etdeweb/biblio/5815605",
+    "final_url": "https://www.osti.gov/etdeweb/biblio/5815605",
+    "status": 200,
+    "bytes": 83726,
+    "is_pdf": false
+   }
+  ],
+  "ok": true,
+  "sha256": "2af62d163e28a769208a3e54703bb0fdab089ef035245cd1503969f42448c455",
+  "url_used": "https://www.osti.gov/etdeweb/biblio/5815605",
+  "method": "html",
+  "text_chars": 7552,
+  "hit_lines": 4
+ },
+ {
+  "key": "einarsson_brandsdottir2021",
+  "citation": "Einarsson P., Brandsdottir B. 2021, Front. Earth Sci. 9:628967, doi 10.3389/feart.2021.628967",
+  "role": "Krafla event list (Table 1)",
+  "tries": [
+   {
+    "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.628967/pdf",
+    "final_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.628967/pdf",
+    "status": 200,
+    "bytes": 8658018,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "ef5d6eddc758e2f75582809e55714c461045dfec70252b10078c921ef8cba290",
+  "url_used": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.628967/pdf",
+  "pages": 17,
+  "text_chars": 88672,
+  "method": "pypdf",
+  "hit_lines": 43
+ },
+ {
+  "key": "belachew2011",
+  "citation": "Belachew M. et al. 2011, J. Geophys. Res. 116, B06405, doi 10.1029/2010JB007908",
+  "role": "Afar onsets, source 1",
+  "tries": [
+   {
+    "url": "https://eprints.bbk.ac.uk/id/eprint/15304/1/Belachew_et_al-2011-Journal_of_Geophysical_Research-_Solid_Earth_%281978-2012%29.pdf",
+    "final_url": "https://eprints.bbk.ac.uk/id/eprint/15304/1/Belachew_et_al-2011-Journal_of_Geophysical_Research-_Solid_Earth_%281978-2012%29.pdf",
+    "status": 200,
+    "bytes": 4203182,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "8cb2d2d2f720a8d497a0d2a7ea1bc364b01902f8f9954f2f7e4684f775457e27",
+  "url_used": "https://eprints.bbk.ac.uk/id/eprint/15304/1/Belachew_et_al-2011-Journal_of_Geophysical_Research-_Solid_Earth_%281978-2012%29.pdf",
+  "pages": 23,
+  "text_chars": 100334,
+  "method": "pypdf",
+  "hit_lines": 79
+ },
+ {
+  "key": "grandin2011",
+  "citation": "Grandin R. et al. 2011, Geochem. Geophys. Geosyst. 12, Q0AB08, doi 10.1029/2010GC003434",
+  "role": "Afar onsets, source 2",
+  "tries": [
+   {
+    "url": "https://flore.unifi.it/bitstream/2158/1110129/1/Grandin_et_al-2011-Geochemistry%2c_Geophysics%2c_Geosystems.pdf",
+    "final_url": "https://flore.unifi.it/bitstream/2158/1110129/1/Grandin_et_al-2011-Geochemistry%2c_Geophysics%2c_Geosystems.pdf",
+    "status": 200,
+    "bytes": 4191238,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "b5b93bf071ca22a2c918f173f23ba84e7567903318e6c190c207fd44636c999c",
+  "url_used": "https://flore.unifi.it/bitstream/2158/1110129/1/Grandin_et_al-2011-Geochemistry%2c_Geophysics%2c_Geosystems.pdf",
+  "pages": 24,
+  "text_chars": 103347,
+  "method": "pypdf",
+  "hit_lines": 31
+ },
+ {
+  "key": "ayele2009",
+  "citation": "Ayele A. et al. 2009, Geophys. Res. Lett. 36, L20306, doi 10.1029/2009GL039605",
+  "role": "Afar d0, source 3",
+  "tries": [
+   {
+    "url": "https://flore.unifi.it/bitstream/2158/1110101/1/Ayele_et_al-2009-Geophysical_Research_Letters.pdf",
+    "final_url": "https://flore.unifi.it/bitstream/2158/1110101/1/Ayele_et_al-2009-Geophysical_Research_Letters.pdf",
+    "status": 200,
+    "bytes": 324594,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "517be9cd8a3949422944b1ee7c4dfe60dc3c753aa2bb8504246189678a83f9bf",
+  "url_used": "https://flore.unifi.it/bitstream/2158/1110101/1/Ayele_et_al-2009-Geophysical_Research_Letters.pdf",
+  "pages": 5,
+  "text_chars": 24783,
+  "method": "pypdf",
+  "hit_lines": 9
+ },
+ {
+  "key": "barnie2016",
+  "citation": "Barnie T.D. et al. 2016, Geol. Soc. London Spec. Publ. 420, doi 10.1144/SP420.6",
+  "role": "Afar 2010 dike, source 4",
+  "tries": [
+   {
+    "url": "https://eprints.bbk.ac.uk/id/eprint/13396/1/Geological%20Society%2C%20London%2C%20Special%20Publications-2015-Barnie-SP420.6.pdf",
+    "final_url": "https://eprints.bbk.ac.uk/id/eprint/13396/1/Geological%20Society%2C%20London%2C%20Special%20Publications-2015-Barnie-SP420.6.pdf",
+    "status": 200,
+    "bytes": 3817726,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "b42791b9c690af21c3badceff9cc8b0c1d983179060bf4084cee7f9387b3c694",
+  "url_used": "https://eprints.bbk.ac.uk/id/eprint/13396/1/Geological%20Society%2C%20London%2C%20Special%20Publications-2015-Barnie-SP420.6.pdf",
+  "pages": 15,
+  "text_chars": 64906,
+  "method": "pypdf",
+  "hit_lines": 62
+ },
+ {
+  "key": "wright2012",
+  "citation": "Wright T.J. et al. 2012, Nature Geosci. 5, 242-250, doi 10.1038/ngeo1428",
+  "role": "Afar, source 5 (any dike still without a date)",
+  "tries": [
+   {
+    "url": "https://flore.unifi.it/bitstream/2158/1110082/1/ngeo1428.pdf",
+    "final_url": "https://flore.unifi.it/bitstream/2158/1110082/1/ngeo1428.pdf",
+    "status": 200,
+    "bytes": 3893321,
+    "is_pdf": true
+   }
+  ],
+  "ok": true,
+  "sha256": "32d1f95d079735999f9b6e7e5cc4f56648f4786509e7882df6fdbd633c3a678b",
+  "url_used": "https://flore.unifi.it/bitstream/2158/1110082/1/ngeo1428.pdf",
+  "pages": 9,
+  "text_chars": 56188,
+  "method": "pypdf",
+  "hit_lines": 2
+ }
+]

@@ -1,7 +1,7 @@
 event_id,episode,onset_utc,precision,source,note
 K01,krafla,1975-12-20T12:00Z,day,EB2021 Table 1; Tryggvason 1980 (no clock time),T1980: began simultaneously with seismic tremor; no time printed. T1984 unread (paywalled); Bjornsson 1985 pending
 K02,krafla,1976-09-29T12:00Z,day,EB2021 Table 1; Tryggvason 1980 (no clock time),T1980: no readings 25 Sep 10h to 29 Sep 10h; first of two sub-events (29 Sep or earlier to 30 Sep 21h); start not timed
-K03,krafla,1976-10-31T02:00Z,minute,Tryggvason 1980 (tremor onset),T1980: deflation began after 30 Oct 22h22 and before 31 Oct 2h15 (bracket only); tremor at Husavik and Reynihlid 31 Oct 2h0min or a few minutes later
+K03,krafla,1976-10-31T02:00Z,minute,Tryggvason 1980 (deflation start),T1980 p5: subsidence lasted roughly 42 h from October 31 02h to November 1 20h; tremor at Husavik and Reynihlid 31 Oct 2h0min or a few minutes later; tilt brackets 30 Oct 22h22 to 31 Oct 2h15
 K04,krafla,1977-01-19T23:50Z,minute,Tryggvason 1980 (deflation start),T1980: continuous tremor started about 23h50 on 19 Jan; author takes it as the start of the subsidence. EB2021 date 1977-01-20
 K05,krafla,1977-04-27T13:17Z,minute,Tryggvason 1980 (tremor onset),T1980: tremor commenced 13h17 on 27 Apr; subsidence had started by 14h10 (no start time printed for the deflation itself)
 K06,krafla,1977-09-08T15:40Z,minute,Tryggvason 1980 (deflation start),T1980: beginning of subsidence 8 Sep 15h40 or possibly some five minutes earlier. Brandsdottir & Einarsson 1979 abstract: tremor and deflation shortly before 16:00 UTC (consistent; not used)
