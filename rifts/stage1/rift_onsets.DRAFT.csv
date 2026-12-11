@@ -1,0 +1,32 @@
+event_id,episode,onset_utc,precision,source,note
+K01,krafla,1975-12-20T12:00Z,day,EB2021 Table 1; Tryggvason 1980 (no clock time),T1980: began simultaneously with seismic tremor; no time printed. T1984 unread (paywalled); Bjornsson 1985 pending
+K02,krafla,1976-09-29T12:00Z,day,EB2021 Table 1; Tryggvason 1980 (no clock time),T1980: no readings 25 Sep 10h to 29 Sep 10h; first of two sub-events (29 Sep or earlier to 30 Sep 21h); start not timed
+K03,krafla,1976-10-31T02:00Z,minute,Tryggvason 1980 (tremor onset),T1980: deflation began after 30 Oct 22h22 and before 31 Oct 2h15 (bracket only); tremor at Husavik and Reynihlid 31 Oct 2h0min or a few minutes later
+K04,krafla,1977-01-19T23:50Z,minute,Tryggvason 1980 (deflation start),T1980: continuous tremor started about 23h50 on 19 Jan; author takes it as the start of the subsidence. EB2021 date 1977-01-20
+K05,krafla,1977-04-27T13:17Z,minute,Tryggvason 1980 (tremor onset),T1980: tremor commenced 13h17 on 27 Apr; subsidence had started by 14h10 (no start time printed for the deflation itself)
+K06,krafla,1977-09-08T15:40Z,minute,Tryggvason 1980 (deflation start),T1980: beginning of subsidence 8 Sep 15h40 or possibly some five minutes earlier. Brandsdottir & Einarsson 1979 abstract: tremor and deflation shortly before 16:00 UTC (consistent; not used)
+K07,krafla,1977-11-02T06:00Z,hour,Tryggvason 1980 (deflation start),T1980: the subsidence started at about 6h00min
+K08,krafla,1978-01-06T15:00Z,hour,Tryggvason 1980 (deflation start),T1980: electronic tiltmeter shows slight subsidence commencing 6 Jan at 15h approximately; rate increased dramatically 7 Jan about 07h (not used: rule R2)
+K09,krafla,1978-07-10T11:00Z,hour,Tryggvason 1980 (deflation start),T1980: tilt at the Krafla power house started 10 Jul at about 11h (very slow until about 15h); at Reynihlid about 19h (not used: rule R2)
+K10,krafla,1978-11-10T12:00Z,day,EB2021 Table 1; Tryggvason 1980 (no clock time),T1980 heading only: November 10-15 1978. Bjornsson 1985 pending
+K11,krafla,1979-05-13T12:00Z,day,EB2021 Table 1; Tryggvason 1980 (no clock time),T1980 heading only: May 13-18 1979. Bjornsson 1985 pending
+K12,krafla,1979-12-02T12:00Z,day,EB2021 Table 1,after T1980; Bjornsson 1985 pending
+K13,krafla,1980-02-10T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K14,krafla,1980-03-16T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K15,krafla,1980-07-10T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K16,krafla,1980-10-18T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K17,krafla,1980-12-24T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K18,krafla,1981-01-30T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K19,krafla,1981-11-18T12:00Z,day,EB2021 Table 1,Bjornsson 1985 pending
+K20,krafla,1984-09-04T12:00Z,day,EB2021 Table 1,Bjornsson 1985 (published 1985) pending
+A00,manda_hararo,2005-09-04T12:00Z,day,Ayele et al. 2009 (d0 rule),Ayele: stronger activity commenced on 4 Sep (Mw 4.3) and the episode is Sept 4 to Oct 4 2005; no clock time. Grandin 2010 pending (d0 rule source 2). Report-only alternative: 2005-09-20 (Ayele/Wright 2012 restart)
+A01,manda_hararo,2006-06-17T12:39Z,minute,Belachew et al. 2011 Table 2 (Dike 2),Belachew numbering: Dike n = d(n-1); values from Keir et al. 2009 per the table footnote; UTC
+A02,manda_hararo,2006-07-25T20:00Z,minute,Belachew et al. 2011 Table 2 (Dike 3),UTC
+A06,manda_hararo,2007-08-11T23:29Z,minute,Belachew et al. 2011 text (Dike 7),text: localized swarm started 23:29 on 11 Aug with an ML 1.8 tectonic earthquake; Table 2 gives 23:48 (rule R3: text used)
+A07,manda_hararo,2007-11-11T16:04Z,minute,Belachew et al. 2011 (Dike 8),text and Table 2 agree; UTC
+A08,manda_hararo,2008-03-31T03:38Z,minute,Belachew et al. 2011 (Dike 9),text says 31 March 2010 (typo: heading and Table 2 give 2008); UTC
+A09,manda_hararo,2008-07-09T08:24Z,minute,Belachew et al. 2011 (Dike 10),text and Table 2 agree; UTC
+A10,manda_hararo,2008-10-17T07:15Z,minute,Belachew et al. 2011 (Dike 11),text: began at approximately 07:15; UTC
+A11,manda_hararo,2009-02-11T17:11Z,minute,Belachew et al. 2011 (Dike 12),text and Table 2 agree; UTC
+A12,manda_hararo,2009-06-28T08:00Z,hour,Belachew et al. 2011 text (Dike 13),text: swarm started around 08:00 on 28 June 2009; Table 2 row repeats Dike 2 (12:39 17-Jun) (rule R3: text used)
+A13,manda_hararo,2010-05-20T18:09Z,minute,Barnie et al. 2016 (2010 dike),dyke initiated 18:09 20 May (cluster 18:09-18:47; activity recommenced 20:21); times in UTC
