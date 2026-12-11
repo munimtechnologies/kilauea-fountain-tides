@@ -9,20 +9,21 @@ Pre-registered tests of whether Earth tides time episodic lava fountains and dik
 | A1 Kilauea 2024-26 (Halemaʻumaʻu, episodes 1-57) | **graded 2026-12-04** | null: P1 (tidal phase) R = 0.163, Schuster p 0.22, p_shift 0.34; P2 (spring tides) C = 0.004, p_shift 0.47 |
 | A2 Etna 2020-22 (South-East Crater, 60 paroxysms) | **graded 2026-12-06** | null (2020-2022 only): E1 R = 0.121, Schuster p 0.42, p_shift 0.40; E2 C = -0.053, p_shift 0.80 |
 | A3 Historical Kilauea (1959, 1969, 1983-86; 75 onsets) | **graded 2026-12-06** | null: H1 R = 0.078, Schuster p 0.63, p_shift 0.28; H2 C = +0.075, p_shift 0.20 |
-| A4 Iceland, Sundhnúkur dikes 2023-25 (10 onsets) | **graded 2026-12-09** | null: P1 R = 0.170, Schuster p 0.75, p_shift 0.59; P2 C = -0.316, two-sided p 0.54. Excludes a tight lock only (10 events) |
-| P4 pooled spring/neap test, all four records (203 onsets) | **graded 2026-12-09** | null: C_pool = -0.004, two-sided p 0.85 |
-| Kilauea 2024-26, prospective (episodes 58-77) | open | directional test P5 declared 2026-12-07, before episode 58 |
+| A4 Iceland, Sundhnúkur dikes 2023-25 (10 onsets) | **graded 2026-12-09, reproduced on a second machine 2026-12-11** | null: P1 R = 0.170, Schuster p 0.75, p_shift 0.59; P2 C = -0.316, two-sided p 0.54. Excludes a tight lock only (10 events) |
+| P4 pooled spring/neap test, all four records (203 onsets) | **graded 2026-12-09, reproduced 2026-12-11** | null: C_pool = -0.004, two-sided p 0.85 |
+| Kilauea 2024-26, prospective (episodes 58-77) | open | directional test P5 declared 2026-12-07, before episode 58 (not started as of 2026-12-10 10:01 HST) |
 | Iceland, prospective (dikes after the 2026-12-09 freeze, to 2027-06-30) | open | no event yet |
+| A5 Rift dikes, Krafla 1975-84 and Dabbahu-Manda-Hararo 2005-10 | draft v2 + code, not frozen | the slowly loaded systems where a threshold-failure model predicts the strongest tidal timing; no rift onset list built, no tide computed |
 | Power study and upper limit | **graded 2026-12-08** | any cosine modulation of the fountain-onset rate by the body tide is below a = 0.38 (95%, 192 onsets pooled; 0.36-0.57 per record) |
 | Latitude map of two method traps | **scored 2026-12-09** | see below |
 
-All nine pre-registered retrospective tests (203 onsets, three volcanoes, 1959-2026) are null. Details: `findings/2026-12-04-kilauea-graded.md`, `findings/2026-12-06-etna-hist-graded.md`, `findings/2026-12-08-power-study-graded.md`, `findings/2026-12-09-iceland-graded.md`.
+All nine pre-registered retrospective tests (203 onsets, three volcanoes, 1959-2026) are null. Details: `findings/2026-12-04-kilauea-graded.md`, `findings/2026-12-06-etna-hist-graded.md`, `findings/2026-12-08-power-study-graded.md`, `findings/2026-12-09-iceland-graded.md`. Independent rerun of the Iceland grade on a second machine (identical numbers): `findings/2026-12-11-iceland-sealed-rerun.md`, raw outputs in `results/iceland-stage2-sealed/`.
 
 ## Two traps in the standard methods (synthetic measurements, report only)
 
 Measured at Kilauea, Etna and Svartsengi (`results/power-null-inspiron-1208/`) and on a latitude grid from 0° to 70° (`results/blindmap-1208/blindmap.json`):
 
-1. **Whole-list day shifts lose power.** Calibrating a tidal-phase statistic by shifting the whole onset list by whole days misses most short lists that really are locked to the tide. For 12 onsets locked within one hour, our frozen rule flags 28% of lists at the equator, 46% at 40° and 86% at 70°. A null that shifts each onset by its own whole number of days (keeping its clock time) flags 99-100% at every latitude.
+1. **Whole-list day shifts lose power.** Calibrating a tidal-phase statistic by shifting the whole onset list by whole days misses most short lists that really are locked to the tide. For 12 onsets locked within one hour, our frozen rule flags 28% of lists at the equator, 46% at 40° and 86% at 70°. A null that shifts each onset by its own whole number of days (keeping its clock time) flags 99-100% at every latitude. We expect the same weakness for a fortnightly (spring/neap) statistic calibrated by joint shifts when the lock is strong (not yet measured; a unit test checks it on one synthetic lock), so the rift arm A5 uses each-onset shifts for both of its tests.
 2. **Daylight-only reporting fools the Schuster test.** For 57 random onsets that are only reported between 08:00 and 16:00 local solar time, the Schuster test alone is falsely significant 8-13% of the time from 0° to 60° at a nominal 2.5%. Both shift nulls stay near nominal.
 
 The nulls above do not depend on either trap: their Schuster p-values, which use no shift, are far from 0.025, and the each-onset-shift p-values agree (0.23, 0.52, 0.64, 0.75).
@@ -35,7 +36,7 @@ A third limit, measured on the Iceland list: two published sources date two of t
 2. **Etna** (`etna/PREREG-ETNA.md`). A re-test of Sottili et al. (2007) on South-East Crater paroxysms, frozen before the Kilauea outcome was known. The primary source (Calvari & Nunnari 2022, S1) could not be downloaded (HTTP 403), so under the frozen fallback rule the list is Giuffrida et al. (2023) Table 1, 2020-2022 only (`etna/ONSETS-FROZEN.md`).
 3. **Historical Kilauea** (`historical/PREREG-HISTORICAL.md`, frozen 2026-12-02). Kilauea Iki 1959, Mauna Ulu 1969 and Puʻu ʻŌʻō episodes 1-47, from USGS chronologies (`historical/ONSETS-FROZEN.md`).
 4. **Iceland** (`iceland/PREREG-ICELAND.md`, frozen 2026-12-05). Dike injections from the Svartsengi reservoir into the Sundhnúkur crater row, 2023-2027: a slowly loaded system as a contrast to Kilauea. Onset list from the Icelandic Meteorological Office's statements, then Parks et al. (2025) Table 1 (`iceland/ONSETS-FROZEN.md`, frozen 2026-12-09). Also defines P4, the pooled fortnightly test across all four arms.
-5. **Rifts** (`rifts/PREREG-RIFTS.draft.md`): a draft, not frozen. No rift onset date has been read.
+5. **Rifts** (`rifts/PREREG-RIFTS.draft.md`, draft v2, and `rifts/rift_tides.py` 0.1.0 with tests). Why it matters: in a threshold-failure picture the tidal modulation of onsets grows with the time between events, so a few-day or ten-day cycle (Etna, Kilauea) should show little, and dike intrusions months apart should show a lot. Tests: P6 spring/neap and P7 tidal phase, both with each-onset-shift nulls. Not frozen; no rift onset list built; the dates seen so far in search snippets are disclosed in the draft.
 
 The stage-1 protocol for onset lists (list frozen with its SHA-256 before any tide is computed) is in `findings/2026-12-02-stage1-protocol.md`.
 
@@ -43,7 +44,7 @@ The stage-1 protocol for onset lists (list frozen with its SHA-256 before any ti
 
 - `kilauea_tides.py`: degree-2 lunisolar tidal potential (ERFA ephemerides), phase assignment, and the P1/P2 tests with the day-shift null. All arms import it, pinned at v0.1.0, commit 17185d76. `test_kilauea_tides.py`: offline unit tests.
 - `episodes_transcribed.csv`: our transcription of HVO's episode table, used as a cross-check (0 mismatches in kft-v1).
-- `etna/`, `historical/`, `iceland/`: each arm's pre-registration, extraction, frozen onset list and analysis script (`etna_tides.py`, `hist_tides.py`, `iceland_tides.py`) with tests. `iceland/parks_first.py`: the declared report-only variant with Parks et al. onset times.
+- `etna/`, `historical/`, `iceland/`, `rifts/`: each arm's pre-registration, extraction, frozen onset list and analysis script (`etna_tides.py`, `hist_tides.py`, `iceland_tides.py`, `rift_tides.py`) with tests. `iceland/parks_first.py`: the declared report-only variant with Parks et al. onset times.
 - `power/`: `power_null.py` (each-onset-shift null; synthetic power and false-positive checks), `upper_limit.py` (95% upper limit on the tidal modulation of onset rate), `pooled_fortnightly.py` (P4), `blindmap.py` (latitude map), their tests, and the sealed job definitions.
 - `findings/`: dated notes, addenda and gradings. `results/`: job outputs, unchanged. `inspiron/`: runner scripts for MV2's Ubuntu machine.
 

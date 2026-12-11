@@ -1,0 +1,47 @@
+===== setup-01-pip: pip install -q numpy pyerfa
+
+===== run-01-python: python fetch_stage2.py
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/iceland/ONSETS-FROZEN.md -> ONSETS-FROZEN.md 1727 bytes sha256 82e53c7f993924c7729b4c48db9a2694498de678fbc82bb54651dc5f783b1ca2
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/iceland/iceland_onsets.csv -> iceland_onsets.csv 4077 bytes sha256 8bf5d540c5d2d152517e9f18f128f66364a47c8b06b32f676d623bc8741f2814 HASH_OK
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/iceland/iceland_tides.py -> iceland_tides.py 18879 bytes sha256 0bdf7a64f6412ad6d14b85712394cd40ba0b6fc1b263087f6dc10ba3ed144931
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/iceland/parks_first.py -> parks_first.py 5143 bytes sha256 4dec76726665f2e921ff47f0c884b97d41d8b6201e3dc810c6c4e88699629cac
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/iceland/test_iceland_tides.py -> test_iceland_tides.py 7325 bytes sha256 5082d12252dcb7ddfb68da40aa00875aa6ed9a364ac28ffab68966228adae873
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/iceland/test_parks_first.py -> test_parks_first.py 3427 bytes sha256 a5292966ec7eceedd28322a357eb54a6f0786b08a52bb585ae72f444095c43fe
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/etna/etna_tides.py -> etna_tides.py 24275 bytes sha256 c18a245f5e691a84c41f86fa7e06101f79ea36640ca962cc22907736b158f0b4 HASH_OK
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/historical/hist_tides.py -> hist_tides.py 26033 bytes sha256 b8efa84ec5b4316d940b8bcfe57f22ae210912d51f65f651c12736b5c50f8a37
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/power/power_null.py -> power_null.py 17601 bytes sha256 56f681fcd362e36dd3871f6c642609149ac3ba509f122d00da9ce093f2a3ad6d
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/power/pooled_fortnightly.py -> pooled_fortnightly.py 11212 bytes sha256 ad67ca48444f7fd5952dde4333f0b107e00a07eb9b96ad0c13c6c979dfaa90e9
+GOT 17185d76d3f8f5e968eaf1f62982b648b6168a8a/kilauea_tides.py -> kilauea_tides.py 22497 bytes sha256 fac6b6992b52c9cebf793d042609ccac9001b7aac00369192ec5196c83f1a6d5 HASH_OK
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/results/kft-v1/kft_onsets.csv -> kft_onsets.csv 3471 bytes sha256 42fccaea060ab322654f6ef7a7852478f0c3d1df016a1d55745392d4de2bc447
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/results/etna-tides-v2/out/etna_onset_phases.csv -> etna_onset_phases.csv 3662 bytes sha256 ddc2b0b2dc8e31d0a48ccf00209818d476af07f7dac3070e6350caaf819c8027
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/results/hist-tides-v1/out/hist_onset_phases.csv -> hist_onset_phases.csv 3996 bytes sha256 5610dac35a0518191c3f1c3e4fabdd8de3dfe959b28dd6108b82281c3b6f3339
+FETCH done files=14
+
+===== run-02-python: python iceland_tides.py --onsets iceland_onsets.csv --out-dir /out/ice
+FROZEN ok=True
+IG1 pass=True
+PRIMARY retrospective n=10 NULL
+PRIMARY prospective n=0 UNDERPOWERED (n < 8): report only
+SUMMARY {"retrospective": "NULL", "prospective": "UNDERPOWERED (n < 8): report only"}
+
+===== run-03-python: python pooled_fortnightly.py --out-dir /out/p4
+ARM kilauea_2024_26 {"C": 0.003973405952126457, "graded_C": 0.004, "graded_n": 57, "max_row_diff": 5.014947056014574e-05, "n": 57, "ok": true, "rows_ok": true}
+ARM etna_2020_22 {"C": -0.053076000745792426, "graded_C": -0.0531, "graded_n": 60, "max_row_diff": 4.78295017368735e-05, "n": 60, "ok": true, "rows_ok": true}
+ARM kilauea_1959_86 {"C": 0.07508499430722783, "graded_C": 0.0751, "graded_n": 75, "max_row_diff": 0.00019437200603644733, "n": 75, "ok": true, "rows_ok": true}
+PRIMARY P4 n=203 C_pool=-0.0040 p_spring=0.4248 p_neap=0.5766 p_two=0.8497 pass=False
+REPORT equal_weight C=-0.0725 p_two=0.251
+
+===== run-04-python: python power_null.py --kilauea kft_onsets.csv --etna etna_onset_phases.csv --historical hist_onset_phases.csv --iceland /out/ice/iceland_onset_phases.csv --out-dir /out/pn
+ARM kilauea n=57 R=0.1632 p_schuster=0.2189 p_whole=0.3393 p_indep=0.2293 frozen_rule=False power_honest=False phase_check=True maxdiff=0.04766684507177388
+ARM etna n=60 R=0.1207 p_schuster=0.4172 p_whole=0.4028 p_indep=0.5225 frozen_rule=False power_honest=False phase_check=True maxdiff=0.04843020718655566
+ARM historical n=75 R=0.0784 p_schuster=0.6305 p_whole=0.2759 p_indep=0.6413 frozen_rule=False power_honest=False phase_check=True maxdiff=0.04955599143670497
+ARM iceland n=10 R=0.1701 p_schuster=0.7488 p_whole=0.5931 p_indep=0.7514 frozen_rule=False power_honest=False phase_check=True maxdiff=0.047127974971573394
+POOLED n=202 R=0.1064 p_schuster=0.1018 p_whole=0.05517 p_indep=0.1022
+
+===== run-05-python: python parks_first.py --onsets iceland_onsets.csv --out-dir /out/pf
+FROZEN ok=True
+PF IMO-FIRST n1=10 R=0.1701 p_schuster=0.7488 p_shift=0.5931 mean_phase=267.3 n2=11 C=-0.3159 p_two=0.5407
+PF PARKS-FIRST n1=10 R=0.2918 p_schuster=0.4267 p_shift=0.3476 mean_phase=255.6 n2=11 C=-0.3125 p_two=0.5407
+PF DIFF events=10 max_abs_phase_diff_deg=57.89568164432157 minutes=[["D01", 115.0], ["D02", -13.0], ["D03", -5.0], ["D04", -23.0], ["D05", -83.0], ["D06", 0.0], ["D07", 0.0], ["D08", 0.0], ["D09", -10.0]]
+
+===== run-06-python: python -m unittest -v test_iceland_tides test_parks_first

@@ -1,0 +1,86 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "iceland-stage2-v2",
+ "id": "6a8a0cd52314",
+ "field": "earth-planets",
+ "run": "20261209T024757Z-earth-planets",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-09T11:35:05.386584+00:00",
+ "finished_at": "2026-12-09T11:46:13.429471+00:00",
+ "duration_seconds": 668,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 240.0
+ },
+ "peak_memory_gb": 0.03,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -q numpy pyerfa",
+   "exit": 0,
+   "seconds": 5
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python fetch_stage2.py",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python iceland_tides.py --onsets iceland_onsets.csv --out-dir /out/ice",
+   "exit": 0,
+   "seconds": 21
+  },
+  {
+   "step": "run-03-python",
+   "cmd": "python pooled_fortnightly.py --out-dir /out/p4",
+   "exit": 0,
+   "seconds": 15
+  },
+  {
+   "step": "run-04-python",
+   "cmd": "python power_null.py --kilauea kft_onsets.csv --etna etna_onset_phases.csv --historical hist_onset_phases.csv --iceland /out/ice/iceland_onset_phases.csv --out-dir /out/pn",
+   "exit": 0,
+   "seconds": 112
+  },
+  {
+   "step": "run-05-python",
+   "cmd": "python parks_first.py --onsets iceland_onsets.csv --out-dir /out/pf",
+   "exit": 0,
+   "seconds": 18
+  },
+  {
+   "step": "run-06-python",
+   "cmd": "python -m unittest -v test_iceland_tides test_parks_first",
+   "exit": 0,
+   "seconds": 2
+  }
+ ],
+ "out_files": [
+  "ice/iceland_onset_phases.csv",
+  "ice/iceland_summary.json",
+  "p4/pooled_fortnightly_summary.json",
+  "pf/parks_first_summary.json",
+  "pn/power_null_summary.json"
+ ],
+ "out_files_total": 5,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-06-python stderr] .. ok\ntest_decluster_and_precision (test_iceland_tides.TestSelect.test_decluster_and_precision) ... ok\ntest_empty_period (test_iceland_tides.TestTide.test_empty_period) ... ok\ntest_fortnightly_two_sided (test_iceland_tides.TestTide.test_fortnightly_two_sided) ... ok\ntest_ig1_reference_moments (test_iceland_tides.TestTide.test_ig1_reference_moments) ... ok\ntest_locked_onsets_detected (test_iceland_tides.TestTide.test_locked_onsets_detected) ... ok\ntest_phase_table_refuses_past (test_iceland_tides.TestTide.test_phase_table_refuses_past) ... ok\ntest_site_restored (test_iceland_tides.TestTide.test_site_restored) ... ok\ntest_verdict_labels (test_iceland_tides.TestTide.test_verdict_labels) ... ok\ntest_circ_diff (test_parks_first.ParksFirstTests.test_circ_diff) ... ok\ntest_parks_table_parses (test_parks_first.ParksFirstTests.test_parks_table_parses) ... ok\ntest_selection_counts_after_substitution (test_parks_first.ParksFirstTests.test_selection_counts_after_substitution) ... ok\ntest_substitute_changes_only_d01_d09 (test_parks_first.ParksFirstTests.test_substitute_changes_only_d01_d09) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 1.311s\n\nOK\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261209T024757Z-earth-planets\\repro-job)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-volc-iceland-stage2, kept for later jobs)"
+ },
+ "note": ""
+}

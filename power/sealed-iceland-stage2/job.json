@@ -1,0 +1,21 @@
+{
+ "name": "iceland-stage2-v2",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261209T024757Z-earth-planets/repro-job",
+ "image": "python:3.12",
+ "setup": ["pip install -q numpy pyerfa"],
+ "run": [
+  "python fetch_stage2.py",
+  "python iceland_tides.py --onsets iceland_onsets.csv --out-dir /out/ice",
+  "python pooled_fortnightly.py --out-dir /out/p4",
+  "python power_null.py --kilauea kft_onsets.csv --etna etna_onset_phases.csv --historical hist_onset_phases.csv --iceland /out/ice/iceland_onset_phases.csv --out-dir /out/pn",
+  "python parks_first.py --onsets iceland_onsets.csv --out-dir /out/pf",
+  "python -m unittest -v test_iceland_tides test_parks_first"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "volc-iceland-stage2",
+ "cpu": 1,
+ "memory_gb": 2,
+ "timeout_minutes": 240
+}

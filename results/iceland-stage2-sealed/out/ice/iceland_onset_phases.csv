@@ -1,0 +1,11 @@
+event_id,kind,onset_utc,precision,period,phase_deg,phase_moon_deg,cos2E
+D01,dike,2023-11-10T15:00Z,hour,retrospective,133.2,134.0,0.4287
+D02,dike,2023-12-18T21:00Z,hour,retrospective,262.6,72.4,-0.9164
+D03,dike,2024-01-14T03:00Z,hour,retrospective,356.4,339.5,0.2939
+D04,dike,2024-02-08T05:30Z,minute,retrospective,90.7,91.6,0.6518
+D05,dike,2024-03-02T16:00Z,hour,retrospective,308.7,309.5,-0.9210
+D06,dike,2024-03-16T19:29Z,minute,retrospective,4.6,3.6,-0.9887
+D07,dike,2024-05-29T10:42Z,minute,retrospective,272.1,203.6,-0.8369
+D08,dike,2024-08-22T20:48Z,minute,retrospective,163.4,160.2,0.0623
+D09,dike,2024-11-20T22:30Z,hour,retrospective,272.7,264.3,-0.6602
+D10,dike,2025-04-01T06:30Z,hour,retrospective,177.8,178.1,0.1795
