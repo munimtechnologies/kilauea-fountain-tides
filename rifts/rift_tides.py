@@ -5,10 +5,9 @@
 loaded rifting episodes (Krafla, Iceland, 1975-84; Dabbahu-Manda-Hararo, Afar, 2005-10) timed by
 Earth tides?
 
-Design: rifts/PREREG-RIFTS.md (draft until a commit marks it "FROZEN YYYY-MM-DD RIFTS"). This
-script was written before any rift onset list existed and before any rift onset date was read for
-the purpose of the test (one Afar onset time seen in a search snippet on 2026-12-09 is disclosed in
-the pre-registration).
+Design: rifts/PREREG-RIFTS.md (frozen 2026-12-11, mark "FROZEN 2026-12-11 RIFTS"). This script was
+written before any rift onset list existed and before any rift onset date was read for the purpose
+of the test (the few Afar times seen in search snippets are disclosed in the pre-registration).
 
 Tests
   P6  fortnightly: C = mean cos 2E over every declustered rift onset (all precisions, both
@@ -22,15 +21,20 @@ Tests
       episode's site (0 at the uplift maximum, 180 at the minimum). Pass if the Schuster p AND the
       each-onset-shift p are both <= 0.025. Needs n >= 8 (RG0-P7), else report only.
   RG1 tide-model gate per episode: cos 2E at reference new/full moons > 0.95 and at a first
-      quarter < -0.95; uplift extremes inside fixed bounds.
+      quarter < -0.95; uplift extremes inside sanity bounds.
 
 Body tide only (kilauea_tides.py 0.1.0, commit 17185d76), with TT-UTC set per calendar year.
 
 Modes
   --selftest      synthetic checks on short grids (no onset list, no network)
+  --gate-only     RG1 on the full grids of both episodes (no onset list, no network); exit 1 if
+                  a gate fails. Run before stage 1 so a tide-model problem is fixed before data.
   (default)       stage 2: refuse unless the local list, the public list and the hash in the public
                   rifts/ONSETS-FROZEN.md agree and PREREG-RIFTS.md carries the freeze mark; then grade.
 Standard library + numpy + pyerfa.
+
+0.1.1 (2026-12-11, before the freeze): uplift sanity bounds of RG1 widened (the 8-month self-test
+grids gave values near the 0.1.0 edges), --gate-only added. Statistics unchanged from 0.1.0.
 """
 import argparse
 import csv
@@ -55,7 +59,7 @@ import kilauea_tides as kt  # noqa: E402
 import hist_tides as ht  # noqa: E402
 import power_null as pn  # noqa: E402
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 KT_VERSION_REQUIRED = "0.1.0"
 UTC = timezone.utc
 ALPHA = 0.025
@@ -70,12 +74,13 @@ PRECISIONS = ("minute", "hour", "day")
 PHASE_PRECISIONS = ("minute", "hour")
 
 # Sites: centre of each episode's source reservoir (approximate; a few km do not change a body tide).
+# Uplift bounds are sanity checks on the tide model (widened in 0.1.1 before the freeze).
 EPISODES = {
     "krafla": {
         "name": "Krafla 1975-84", "site": (65.715, -16.780, 500.0),
         "grid": (datetime(1974, 6, 1, tzinfo=UTC), datetime(1986, 3, 1, tzinfo=UTC)),
         "first": datetime(1975, 12, 1, tzinfo=UTC), "last": datetime(1984, 12, 31, 23, 59, tzinfo=UTC),
-        "uz_max": (0.08, 0.35), "uz_min": (-0.35, -0.05),
+        "uz_max": (0.06, 0.45), "uz_min": (-0.45, -0.05),
         # 1979-02-26 total solar eclipse (new moon ~16:45), first quarter 1979-03-05 16:23,
         # 1979-03-13 lunar eclipse (full moon ~21:14); public moon-phase tables, 2026-12-11.
         "refs": {"new_moon_1979-02-26T16:45Z": (datetime(1979, 2, 26, 16, 45, tzinfo=UTC), 1),
@@ -86,7 +91,7 @@ EPISODES = {
         "name": "Dabbahu-Manda-Hararo 2005-10", "site": (12.40, 40.60, 600.0),
         "grid": (datetime(2004, 6, 1, tzinfo=UTC), datetime(2012, 3, 1, tzinfo=UTC)),
         "first": datetime(2005, 9, 1, tzinfo=UTC), "last": datetime(2010, 12, 31, 23, 59, tzinfo=UTC),
-        "uz_max": (0.12, 0.45), "uz_min": (-0.45, -0.05),
+        "uz_max": (0.12, 0.60), "uz_min": (-0.60, -0.05),
         # 2009-01-26 annular solar eclipse (new moon 07:55), 2009-02-09 penumbral lunar eclipse
         # (full moon 14:49), first quarter 2009-02-02 23:13.
         "refs": {"new_moon_2009-01-26T07:55Z": (datetime(2009, 1, 26, 7, 55, tzinfo=UTC), 1),
@@ -476,11 +481,32 @@ def _write(out_dir, name, obj):
         json.dump(obj, f, indent=1, sort_keys=True, default=str)
 
 
+def run_gate_only(out_dir):
+    """RG1 on the full grids of both episodes, written to rift_gates.json. Returns True if all pass."""
+    tides = {ep: build_tide(ep) for ep in EPISODE_ORDER}
+    gates = {ep: gate(ep, tides[ep]) for ep in EPISODE_ORDER}
+    for ep in EPISODE_ORDER:
+        g = gates[ep]
+        print("RG1 %s pass=%s refs_ok=%s uz_ok=%s uz_max_m=%.4f uz_min_m=%.4f grid=%s..%s" % (
+            ep, g["RG1_pass"], g["refs_ok"], g["uz_ok"], g["uz_max_m"], g["uz_min_m"],
+            iso(EPISODES[ep]["grid"][0]), iso(EPISODES[ep]["grid"][1])), flush=True)
+    ok = all(g["RG1_pass"] for g in gates.values())
+    _write(out_dir, "rift_gates.json", {
+        "version": VERSION, "kt_version": kt.VERSION, "mode": "gate-only",
+        "grids": {ep: [iso(EPISODES[ep]["grid"][0]), iso(EPISODES[ep]["grid"][1])] for ep in EPISODE_ORDER},
+        "bounds": {ep: {"uz_max": EPISODES[ep]["uz_max"], "uz_min": EPISODES[ep]["uz_min"]}
+                   for ep in EPISODE_ORDER},
+        "RG1": gates, "all_pass": bool(ok)})
+    print("GATE-ONLY pass=%s" % ok)
+    return ok
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--onsets", default="rift_onsets.csv")
     ap.add_argument("--out-dir", default="out")
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--gate-only", action="store_true")
     a = ap.parse_args(argv)
     if getattr(kt, "VERSION", None) != KT_VERSION_REQUIRED:
         print("REFUSED: kilauea_tides version %r, need %s" % (getattr(kt, "VERSION", None), KT_VERSION_REQUIRED))
@@ -494,6 +520,8 @@ def main(argv=None):
             s["locked_spring"].get("C", float("nan")), s["locked_spring"].get("p_spring", float("nan")),
             s["random_phase"].get("R", float("nan"))))
         return 0 if s["selftest_pass"] else 1
+    if a.gate_only:
+        return 0 if run_gate_only(a.out_dir) else 1
     summary = {"version": VERSION, "kt_version": kt.VERSION}
     fz = check_frozen(a.onsets)
     summary["frozen"] = fz

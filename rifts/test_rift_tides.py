@@ -37,6 +37,7 @@ class TestHelpers(unittest.TestCase):
 
     def test_prereg_mark(self):
         self.assertTrue(rt.PREREG_MARK_RE.search("Status: FROZEN 2026-12-14 RIFTS"))
+        self.assertTrue(rt.PREREG_MARK_RE.search("# FROZEN 2026-12-11 RIFTS: are the dike intrusions"))
         self.assertFalse(rt.PREREG_MARK_RE.search("DRAFT (not frozen)"))
 
     def test_two_sided(self):
@@ -45,6 +46,13 @@ class TestHelpers(unittest.TestCase):
         self.assertLess(ps, 0.02)
         self.assertGreater(pn_, 0.9)
         self.assertAlmostEqual(p2, 2 * ps)
+
+    def test_bounds_are_sane(self):
+        for ep, e in rt.EPISODES.items():
+            self.assertLess(e["uz_max"][0], e["uz_max"][1], ep)
+            self.assertLess(e["uz_min"][0], e["uz_min"][1], ep)
+            self.assertGreater(e["uz_max"][0], 0.0, ep)
+            self.assertLess(e["uz_min"][1], 0.0, ep)
 
 
 class TestOnsets(unittest.TestCase):
@@ -156,6 +164,16 @@ class TestTideModel(unittest.TestCase):
         self.assertGreater(s["locked_spring"]["C"], 0.9)
         self.assertLessEqual(s["locked_spring"]["p_spring"], rt.ALPHA)
         self.assertTrue(s["selftest_pass"])
+
+    def test_gate_only_on_short_grid(self):
+        """The gate-only writer on a short grid (uz bounds are not asserted on a short grid)."""
+        with tempfile.TemporaryDirectory(prefix="mv2-rift-test-") as d:
+            tide = rt.build_tide("manda_hararo", rt.SELFTEST_GRIDS["manda_hararo"])
+            g = rt.gate("manda_hararo", tide)
+            self.assertTrue(g["refs_ok"])
+            self.assertIn("uz_max_m", g)
+            rt._write(d, "rift_gates.json", {"RG1": {"manda_hararo": g}})
+            self.assertTrue(os.path.exists(os.path.join(d, "rift_gates.json")))
 
 
 if __name__ == "__main__":

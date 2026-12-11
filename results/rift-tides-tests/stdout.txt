@@ -1,0 +1,12 @@
+===== setup-01-pip: pip install -q numpy pyerfa
+
+===== run-01-python: python fetch_deps.py
+GOT 17185d76d3f8f5e968eaf1f62982b648b6168a8a/kilauea_tides.py -> kilauea_tides.py 22497 bytes sha256 fac6b6992b52c9cebf793d042609ccac9001b7aac00369192ec5196c83f1a6d5 HASH_OK
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/historical/hist_tides.py -> hist_tides.py 26033 bytes sha256 b8efa84ec5b4316d940b8bcfe57f22ae210912d51f65f651c12736b5c50f8a37 HASH_OK
+GOT dcabf81e9471ca7f0c97172143c3296299dbcc31/power/power_null.py -> power_null.py 17601 bytes sha256 56f681fcd362e36dd3871f6c642609149ac3ba509f122d00da9ce093f2a3ad6d HASH_OK
+FETCH done files=3
+
+===== run-02-python: python -m unittest -v test_rift_tides
+
+===== run-03-python: python rift_tides.py --selftest --out-dir /out/selftest
+SELFTEST pass=True locked_R=1.000 locked_p_ind=0.0004998 spring_C=0.996 spring_p=0.0004998 random_R=0.094

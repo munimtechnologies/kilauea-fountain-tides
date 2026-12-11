@@ -1,0 +1,45 @@
+{
+ "source": "E:\\MV2-Pursuit\\work\\20261210T235613Z-earth-planets\\compete\\rift-tides-tests\\job.json",
+ "normalized": {
+  "id": "b8d9d08449e3",
+  "name": "rift-tides-tests-v1",
+  "job_path": "E:\\MV2-Pursuit\\work\\20261210T235613Z-earth-planets\\compete\\rift-tides-tests\\job.json",
+  "run": "20261210T235613Z-earth-planets",
+  "field": "earth-planets",
+  "kind": "compete",
+  "workdir": "E:\\MV2-Pursuit\\work\\20261210T235613Z-earth-planets\\rifts",
+  "image": "python:3.12",
+  "run_network": true,
+  "network": true,
+  "setup": [
+   {
+    "name": "setup-01-pip",
+    "cmd": "pip install -q numpy pyerfa",
+    "timeout_seconds": 0
+   }
+  ],
+  "run_steps": [
+   {
+    "name": "run-01-python",
+    "cmd": "python fetch_deps.py",
+    "timeout_seconds": 0
+   },
+   {
+    "name": "run-02-python",
+    "cmd": "python -m unittest -v test_rift_tides",
+    "timeout_seconds": 0
+   },
+   {
+    "name": "run-03-python",
+    "cmd": "python rift_tides.py --selftest --out-dir /out/selftest",
+    "timeout_seconds": 0
+   }
+  ],
+  "data_urls": [],
+  "data_key": "volc-rift-tests",
+  "cpu": 1,
+  "memory_gb": 2.0,
+  "timeout_minutes": 120.0,
+  "host_choice": "any"
+ }
+}

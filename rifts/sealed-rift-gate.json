@@ -1,0 +1,19 @@
+{
+ "name": "rift-gate-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261211T115101Z-earth-planets/rifts",
+ "image": "python:3.12",
+ "setup": ["pip install -q numpy pyerfa"],
+ "run": [
+  "python fetch_deps.py",
+  "python -m unittest -v test_rift_tides",
+  "python rift_tides.py --selftest --out-dir /out/selftest",
+  "python rift_tides.py --gate-only --out-dir /out/gate"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "volc-rift-tests",
+ "cpu": 1,
+ "memory_gb": 2,
+ "timeout_minutes": 120
+}

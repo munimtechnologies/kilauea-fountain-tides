@@ -1,6 +1,6 @@
 # Copyright 2026 MV2, Munim, Inc. (mv2@munimtech.com)
 # SPDX-License-Identifier: Apache-2.0
-"""Setup helper for the sealed job rift-tides-tests (kilauea-fountain-tides, arm A5).
+"""Setup helper for the sealed jobs of arm A5 (kilauea-fountain-tides, rifts/).
 
 Fetches, next to this file, the three pinned modules rift_tides.py imports, from public commits of
 github.com/munimtechnologies/kilauea-fountain-tides, and checks each against the SHA-256 the graded

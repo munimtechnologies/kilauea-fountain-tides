@@ -1,0 +1,64 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "rift-tides-tests-v1",
+ "id": "b8d9d08449e3",
+ "field": "earth-planets",
+ "run": "20261210T235613Z-earth-planets",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-11T11:53:20.218640+00:00",
+ "finished_at": "2026-12-11T11:57:54.373058+00:00",
+ "duration_seconds": 274,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 120.0
+ },
+ "peak_memory_gb": null,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -q numpy pyerfa",
+   "exit": 0,
+   "seconds": 6
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python fetch_deps.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python -m unittest -v test_rift_tides",
+   "exit": 0,
+   "seconds": 6
+  },
+  {
+   "step": "run-03-python",
+   "cmd": "python rift_tides.py --selftest --out-dir /out/selftest",
+   "exit": 0,
+   "seconds": 5
+  }
+ ],
+ "out_files": [
+  "selftest/rift_selftest.json"
+ ],
+ "out_files_total": 1,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-03-python stdout] SELFTEST pass=True locked_R=1.000 locked_p_ind=0.0004998 spring_C=0.996 spring_p=0.0004998 random_R=0.094\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261210T235613Z-earth-planets\\rifts)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-volc-rift-tests, kept for later jobs)"
+ },
+ "note": ""
+}

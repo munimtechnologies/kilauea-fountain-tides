@@ -1,0 +1,23 @@
+===== setup-01-pip: pip install -q numpy pyerfa
+
+===== run-01-python: python fetch_deps.py
+
+===== run-02-python: python -m unittest -v test_rift_tides
+test_check_frozen_offline (test_rift_tides.TestFreezeCheck.test_check_frozen_offline) ... ok
+test_frozen_hash (test_rift_tides.TestHelpers.test_frozen_hash) ... ok
+test_prereg_mark (test_rift_tides.TestHelpers.test_prereg_mark) ... ok
+test_tt_for_year (test_rift_tides.TestHelpers.test_tt_for_year) ... ok
+test_two_sided (test_rift_tides.TestHelpers.test_two_sided) ... ok
+test_header_checked (test_rift_tides.TestOnsets.test_header_checked) ... ok
+test_read_good_and_bad (test_rift_tides.TestOnsets.test_read_good_and_bad) ... ok
+test_select_declusters_per_episode (test_rift_tides.TestOnsets.test_select_declusters_per_episode) ... ok
+test_fortnightly_locked_and_random (test_rift_tides.TestStatistics.test_fortnightly_locked_and_random) ... ok
+test_verdict_labels (test_rift_tides.TestStatistics.test_verdict_labels) ... ok
+test_selftest (test_rift_tides.TestTideModel.test_selftest) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.791s
+
+OK
+
+===== run-03-python: python rift_tides.py --selftest --out-dir /out/selftest
