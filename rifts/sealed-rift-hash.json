@@ -1,0 +1,18 @@
+{
+ "name": "rift-hash-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261212T001110Z-earth-planets/rifts",
+ "image": "python:3.12",
+ "setup": ["pip install -q pypdf"],
+ "run": [
+  "python -m unittest -v test_wait_hash",
+  "python wait_hash.py --local rift_onsets.csv --tries 20 --wait 600 | tee /out/hash.txt",
+  "mkdir -p /out/context && (python context_text.py --out-dir /out/context | tee /out/context/hits.txt || echo CONTEXT-FAILED)"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "rift-hash",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 240
+}

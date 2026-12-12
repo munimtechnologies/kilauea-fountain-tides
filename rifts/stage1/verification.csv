@@ -22,4 +22,13 @@ A10,2008-10-17T07:15Z,belachew2011,11,text: approximately 07:15 on October 17 20
 A11,2009-02-11T17:11Z,belachew2011,11,text: (ML = 2) at 17:11 on 11 February 2009; Table 2 Dike 12 17:11 (11-Feb. 2009),MATCH
 A12,2009-06-28T08:00Z,belachew2011,11,text: preceded by a seismic swarm that started around 08:00 on 28 June 2009; Table 2 Dike 13 row reads 12:39 (17-Jun. 2009) (copy of Dike 2),MATCH (rule R3: text)
 A13,2010-05-20T18:09Z,barnie2016,9,cluster of ML 0.6-1.37 earthquakes on the 20 May between 18:09 and 18:47 at the segment centre; Times are in UTC (p8),MATCH
-d3-d5,none,belachew2011,4,Unfortunately Dikes 4-6 occurred during a gap in local-scale seismic monitoring; Table S1 is a magnitude-completeness table (no dates),NO DATE (Grandin 2010 Table 1 still to be extracted)
+d3-d5,none,belachew2011,4,Unfortunately Dikes 4-6 occurred during a gap in local-scale seismic monitoring; Table S1 is a magnitude-completeness table (no dates),NO DATE in Belachew (next source: Grandin 2010 Table 1)
+A00,2005-09-04T12:00Z,grandin2010,4,Table 1 rows d0 / d0a / d0b: 24 Sep 2005 (no clock time),FINAL: no clock time so rule R6 keeps Ayele's day; 24 Sep 2005 report-only
+A03,2006-09-10T12:00Z,grandin2010,4,Table 1 row d3: 10 Sep 2006 (date only),FINAL: added at day precision (rule R7; single date not an interval)
+A04,2006-12-07T12:00Z,grandin2010,4,Table 1 row d4: 7 Dec 2006 (date only),FINAL: added at day precision (rule R7)
+A05,2007-01-14T12:00Z,grandin2010,4,Table 1 row d5: 14 Jan 2007 (date only),FINAL: added at day precision (rule R7)
+A01 A02 A08-A12,see rows,grandin2010,4,Table 1 rows d1 17 Jun 2006 / d2 25 Jul 2006 / d8 31 Mar 2008 / d9 9 Jul 2008 / d10 17 Oct 2008 / d11 11 Feb 2009 / d12 28 Jun 2009,CROSS-CHECK: same day as Belachew for all seven
+A06 A07,see rows,grandin2010,4,Table 1 rows d6 12 Aug 2007 / d7 (d7a d7b) 12 Nov 2007,CROSS-CHECK: one day after Belachew's swarm start (11 Aug 23:29 UTC; 11 Nov 16:04 UTC); Belachew first in source order so unchanged
+grandin2010,clock times,grandin2010,all,no sentence in the paper gives a clock time for a dike or swarm start (browser search for UTC GMT and hh:mm patterns),NONE
+A03-A05,context,hamling2009,not a listed source,10 Sep 2006 local swarm of 14 ML 2.6-3.4 near Ado'Ale; GPS: 7 Dec 2006 and 14 Jan 2007,CONTEXT: same days as Grandin; read via a summarising tool; full-text check in results/rift-hash
+bjornsson1985,none,bjornsson1985,-,publisher asked for login or purchase,NOT READ (departure 3): K01 K02 K10-K20 stay at day precision
