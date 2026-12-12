@@ -1,0 +1,17 @@
+{
+ "name": "rift-stage2-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261212T022150Z-earth-planets/rifts2",
+ "image": "python:3.12",
+ "setup": ["pip install -q numpy pyerfa"],
+ "run": [
+  "python -m unittest -v test_stage2_prep",
+  "mkdir -p /out/rift && python stage2_prep.py --tries 14 --wait 600 | tee /out/prep.txt; test \"$(grep -c '^FROZEN-MATCH True' /out/prep.txt)\" = 1 && python fetch_deps.py > /out/deps.txt 2>&1 && cat /out/deps.txt && python -m unittest -v test_rift_tides && python rift_tides.py --onsets rift_onsets.csv --out-dir /out/rift | tee /out/rift/stdout.txt || echo STAGE2-NOT-RUN-OR-FAILED"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "volc-rift-tests",
+ "cpu": 1,
+ "memory_gb": 2,
+ "timeout_minutes": 300
+}
