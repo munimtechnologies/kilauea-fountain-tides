@@ -1,0 +1,62 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "rift-stage2-v1",
+ "id": "2682836f2f15",
+ "field": "earth-planets",
+ "run": "20261212T022150Z-earth-planets",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-13T17:16:02.429230+00:00",
+ "finished_at": "2026-12-13T17:24:28.867463+00:00",
+ "duration_seconds": 506,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 300.0
+ },
+ "peak_memory_gb": null,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -q numpy pyerfa",
+   "exit": 0,
+   "seconds": 28
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_stage2_prep",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-mkdir",
+   "cmd": "mkdir -p /out/rift && python stage2_prep.py --tries 14 --wait 600 | tee /out/prep.txt; test \"$(grep -c '^FROZEN-MATCH True' /out/prep.txt)\" = 1 && python fetch_deps.py > /out/deps.txt 2>&1 && cat /out/deps.txt && python -m unittest -v test_rift_tides && python rift_tides.py --onsets rift_onsets.csv --out-dir /out/rift | tee /out/rift/stdout.txt || echo STAGE2-NOT-RUN-OR-FAILED",
+   "exit": 0,
+   "seconds": 138
+  }
+ ],
+ "out_files": [
+  "deps.txt",
+  "prep.txt",
+  "rift/rift_onset_phases.csv",
+  "rift/rift_summary.json",
+  "rift/stdout.txt"
+ ],
+ "out_files_total": 5,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-mkdir stderr] eCheck.test_check_frozen_offline) ... ok\ntest_bounds_are_sane (test_rift_tides.TestHelpers.test_bounds_are_sane) ... ok\ntest_frozen_hash (test_rift_tides.TestHelpers.test_frozen_hash) ... ok\ntest_prereg_mark (test_rift_tides.TestHelpers.test_prereg_mark) ... ok\ntest_tt_for_year (test_rift_tides.TestHelpers.test_tt_for_year) ... ok\ntest_two_sided (test_rift_tides.TestHelpers.test_two_sided) ... ok\ntest_header_checked (test_rift_tides.TestOnsets.test_header_checked) ... ok\ntest_read_good_and_bad (test_rift_tides.TestOnsets.test_read_good_and_bad) ... ok\ntest_select_declusters_per_episode (test_rift_tides.TestOnsets.test_select_declusters_per_episode) ... ok\ntest_fortnightly_locked_and_random (test_rift_tides.TestStatistics.test_fortnightly_locked_and_random) ... ok\ntest_verdict_labels (test_rift_tides.TestStatistics.test_verdict_labels) ... ok\ntest_gate_only_on_short_grid (test_rift_tides.TestTideModel.test_gate_only_on_short_grid)\nThe gate-only writer on a short grid (uz bounds are not asserted on a short grid). ... ok\ntest_selftest (test_rift_tides.TestTideModel.test_selftest) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 13.163s\n\nOK\n[run-02-mkdir stdout] afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4 b64 JnLiavoSDjT4HQ+8g6Nl4ypilIjb46A2Iyn0Nh7Te8Q=\nLIST main==pin True\nLIST jsdelivr_b64_match True\nTRY 1 ONSETS-FROZEN.md hash 2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4\nFROZEN-MATCH True SHA-256 2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4\nGOT 17185d76d3f8f5e968eaf1f62982b648b6168a8a/kilauea_tides.py -> kilauea_tides.py 22497 bytes sha256 fac6b6992b52c9cebf793d042609ccac9001b7aac00369192ec5196c83f1a6d5 HASH_OK\nGOT dcabf81e9471ca7f0c97172143c3296299dbcc31/historical/hist_tides.py -> hist_tides.py 26033 bytes sha256 b8efa84ec5b4316d940b8bcfe57f22ae210912d51f65f651c12736b5c50f8a37 HASH_OK\nGOT dcabf81e9471ca7f0c97172143c3296299dbcc31/power/power_null.py -> power_null.py 17601 bytes sha256 56f681fcd362e36dd3871f6c642609149ac3ba509f122d00da9ce093f2a3ad6d HASH_OK\nFETCH done files=3\nFROZEN ok=True\nRG1 pass=True\nPRIMARY P6 n=34 C=-0.0797 p_two=0.5762 (whole-list report p_two=0.08)\nPRIMARY P7 n=17 R=0.2610 p_schuster=0.314 p_independent=0.3229 (whole-list report p=0.5724)\nSUMMARY {\"P6_pass\": false, \"P7_pass\": false, \"RG0_P6\": true, \"RG0_P7\": true, \"RG1_pass\": true, \"label\": \"P6 NULL; P7 NULL\"}\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261212T022150Z-earth-planets\\rifts2)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-volc-rift-tests, kept for later jobs)"
+ },
+ "note": ""
+}

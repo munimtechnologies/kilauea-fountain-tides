@@ -1,0 +1,114 @@
+{
+ "P6": {
+  "C": -0.07969236737039088,
+  "C_null_q025": -0.24758036434237174,
+  "C_null_q975": 0.22271443132833338,
+  "direction": "neap",
+  "n": 34,
+  "n_independent_draws": 20000,
+  "p_neap": 0.28808559572021397,
+  "p_spring": 0.711964401779911,
+  "p_two": 0.5761711914404279,
+  "report_whole_list": {
+   "C_null_q025": -0.08303818687269501,
+   "C_null_q975": 0.05593069645218879,
+   "n_shifts": 724,
+   "p_neap": 0.04,
+   "p_spring": 0.9613793103448276,
+   "p_two": 0.08
+  }
+ },
+ "P7": {
+  "R": 0.2610186733918012,
+  "R_independent_median": 0.20307785951609664,
+  "R_independent_q975": 0.4580178214889293,
+  "R_whole_list_median": 0.27765432006928525,
+  "R_whole_list_q975": 0.4165923252315001,
+  "frozen_rule_pass": false,
+  "mean_phase_deg": 264.73121006967415,
+  "n": 17,
+  "n_independent_draws": 20000,
+  "n_rows": 17,
+  "n_whole_list_shifts": 724,
+  "p_independent_shift": 0.32293385330733465,
+  "p_schuster": 0.31404383101158917,
+  "p_whole_list_shift": 0.5724137931034483,
+  "power_honest_pass": false
+ },
+ "RG1": {
+  "krafla": {
+   "RG1_pass": true,
+   "cos2E_first_quarter_1979-03-05T16:23Z": -0.999999185933995,
+   "cos2E_full_moon_1979-03-13T21:14Z": 0.9998586060957583,
+   "cos2E_new_moon_1979-02-26T16:45Z": 0.999486221355392,
+   "half_cycle_hours_min_median_max": [
+    0.08536199521687296,
+    8.430117590990331,
+    16.36235276819931
+   ],
+   "refs_ok": true,
+   "uz_max_m": 0.14270113097087253,
+   "uz_min_m": -0.18763453643683312,
+   "uz_ok": true
+  },
+  "manda_hararo": {
+   "RG1_pass": true,
+   "cos2E_first_quarter_2009-02-02T23:13Z": -0.9999989811629588,
+   "cos2E_full_moon_2009-02-09T14:49Z": 0.9992967478921199,
+   "cos2E_new_moon_2009-01-26T07:55Z": 0.9999588012998996,
+   "half_cycle_hours_min_median_max": [
+    4.497288327415784,
+    6.180996760957771,
+    8.245788681639565
+   ],
+   "refs_ok": true,
+   "uz_max_m": 0.3742867112296365,
+   "uz_min_m": -0.1890359951429501,
+   "uz_ok": true
+  }
+ },
+ "declustered_out": 0,
+ "frozen": {
+  "frozen_sha256": "2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4",
+  "local_sha256": "2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4",
+  "ok": true,
+  "prereg_frozen_mark": true,
+  "public_sha256": "2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4"
+ },
+ "kt_version": "0.1.0",
+ "report_per_episode": {
+  "krafla": {
+   "C": -0.1458091273091327,
+   "median_interval_days": 100.0,
+   "n_all": 20,
+   "n_phase": 7,
+   "phase": {
+    "R": 0.40262017983998893,
+    "mean_phase_deg": 312.394521279176,
+    "n": 7,
+    "p_schuster": 0.3215117898795822
+   }
+  },
+  "manda_hararo": {
+   "C": 0.014760146827811729,
+   "median_interval_days": 100.1986111111111,
+   "n_all": 14,
+   "n_phase": 10,
+   "phase": {
+    "R": 0.3284474168042334,
+    "mean_phase_deg": 225.36366878964165,
+    "n": 10,
+    "p_schuster": 0.34001108598891533
+   }
+  }
+ },
+ "verdict": {
+  "P6_pass": false,
+  "P7_pass": false,
+  "RG0_P6": true,
+  "RG0_P7": true,
+  "RG1_pass": true,
+  "label": "P6 NULL; P7 NULL"
+ },
+ "version": "0.1.1"
+}

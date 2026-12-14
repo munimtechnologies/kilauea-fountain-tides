@@ -1,0 +1,9 @@
+CODE rifts/rift_tides.py bytes=26266 sha256 1e7290a3d2d977d8060048c2779c5d64e3648b61e230c709864f6de257e14485 b64 HnKQo9LZd9gGAEjCd5xdZONki2HiMMcJhk9t4lfhRIU= JSD_OK
+CODE rifts/test_rift_tides.py bytes=7915 sha256 1fb3df45708dc849578d69020b4f895edda70a55796b0f9d94c8c3a8cd737fc7 b64 H7PfRXCNyElXjWkCC0+JXt2nClV5aw+dlMjDqM1zf8c= no-jsd-entry
+CODE rifts/fetch_deps.py bytes=2264 sha256 260b3a82dacb8d9855342a28e662f5df4d15d12ff72ccd64c30260d54dc5ab80 b64 Jgs6gtrLjZhVNCoo5mL1300V0S/3LM1kwwJg1U3Fq4A= no-jsd-entry
+CODE rift_tides.py identical to freeze commit 97214bdd: True
+LIST main bytes=5895 crlf=False sha256 2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4 b64 JnLiavoSDjT4HQ+8g6Nl4ypilIjb46A2Iyn0Nh7Te8Q=
+LIST main==pin True
+LIST jsdelivr_b64_match True
+TRY 1 ONSETS-FROZEN.md hash 2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4
+FROZEN-MATCH True SHA-256 2672e26afa120e34f81d0fbc83a365e32a629488dbe3a0362329f4361ed37bc4

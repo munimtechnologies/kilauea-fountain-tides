@@ -1,0 +1,5 @@
+FROZEN ok=True
+RG1 pass=True
+PRIMARY P6 n=34 C=-0.0797 p_two=0.5762 (whole-list report p_two=0.08)
+PRIMARY P7 n=17 R=0.2610 p_schuster=0.314 p_independent=0.3229 (whole-list report p=0.5724)
+SUMMARY {"P6_pass": false, "P7_pass": false, "RG0_P6": true, "RG0_P7": true, "RG1_pass": true, "label": "P6 NULL; P7 NULL"}
