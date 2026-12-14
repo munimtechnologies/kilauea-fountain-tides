@@ -1,0 +1,17 @@
+{
+ "name": "kft-loadrate-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261214T180537Z-earth-planets/loadrate",
+ "image": "python:3.12",
+ "setup": ["pip install -q numpy"],
+ "run": [
+  "python -m unittest -v test_loadrate",
+  "mkdir -p /out/pinned && python fetch_pinned.py --dest /out/pinned > /out/fetch.txt 2>&1; cat /out/fetch.txt; grep -q '^FETCH-OK' /out/fetch.txt && python loadrate.py --pinned /out/pinned --out-dir /out > /out/loadrate.txt 2>&1; cat /out/loadrate.txt"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "volc-loadrate",
+ "cpu": 2,
+ "memory_gb": 2,
+ "timeout_minutes": 120
+}
