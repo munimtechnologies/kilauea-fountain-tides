@@ -1,0 +1,17 @@
+LIMIT kilauea n=57 R=0.1633 a95=0.57 a50=0.47 a80=0.62 size=0.025
+LIMIT etna n=60 R=0.1207 a95=0.48 a50=0.46 a80=0.61 size=0.026
+LIMIT historical n=75 R=0.0784 a95=0.36 a50=0.41 a80=0.55 size=0.026
+LIMIT pooled n=192 R=0.1115 a95=0.38 a50=0.26 a80=0.35 size=0.025
+LR0 pass rerun=[('/arms/etna/a95_upper_limit', 0.48), ('/arms/historical/a95_upper_limit', 0.36), ('/arms/kilauea/a95_upper_limit', 0.57), ('/pooled_report_only/a95_upper_limit', 0.38)] committed=[('/arms/etna/a95_upper_limit', 0.48), ('/arms/historical/a95_upper_limit', 0.36), ('/arms/kilauea/a95_upper_limit', 0.57), ('/pooled_report_only/a95_upper_limit', 0.38)]
+LR0 arms found: ['etna', 'historical', 'kilauea']
+LR1 DIFFER R=0.26112604207
+ARM A1 Kilauea 2024-26 fountains | n=57 nphase=57 R=0.163 | median gap 10.903 d | a95=0.57 | K_min=232.2
+ARM A2 Etna 2020-22 fountains | n=60 nphase=60 R=0.121 | median gap 2.052 d | a95=0.48 | K_min=51.9
+ARM A3 Kilauea 1959-86 fountains | n=75 nphase=75 R=0.078 | median gap 20.792 d | a95=0.36 | K_min=701.2
+ARM A4 Sundhnukur dikes 2023-25 | n=10 nphase=10 R=0.170 | median gap 38.25 d | a95=0.77 | K_min=603.1
+ARM A5 rift dikes Krafla + Manda-Hararo | n=34 nphase=17 R=0.261 | median gap 100.099 d | a95=0.89 | K_min=1365.5
+ARM A5a Krafla 1975-84 dikes | n=20 nphase=7 R=0.403 | median gap 100.0 d | a95=None | K_min=None
+ARM A5b Manda-Hararo 2005-10 dikes | n=14 nphase=10 R=0.329 | median gap 100.199 d | a95=None | K_min=None
+SUMMARY strongest K_min 1365.5 from A5 rift dikes Krafla + Manda-Hararo (dsigma >= 1365.5 x tidal stress amplitude under the threshold model)
+EP58 provisional onset 2026-12-14T08:25Z phase_deg=230.5 cos2E=-0.4245
+DONE loadrate 0.1.0

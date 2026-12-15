@@ -1,0 +1,204 @@
+{
+ "version": "0.1.0",
+ "report_only": true,
+ "t_tide_hours": 12.4206012,
+ "model": "threshold failure under constant loading; a = 2 pi A T_gap / (dsigma T_tide); K_min = 2 pi T_gap / (a95 T_tide)",
+ "gates": {
+  "LR0": {
+   "pass": true,
+   "rc": 0,
+   "rerun_a95": [
+    [
+     "/arms/etna/a95_upper_limit",
+     0.48
+    ],
+    [
+     "/arms/historical/a95_upper_limit",
+     0.36
+    ],
+    [
+     "/arms/kilauea/a95_upper_limit",
+     0.57
+    ],
+    [
+     "/pooled_report_only/a95_upper_limit",
+     0.38
+    ]
+   ],
+   "committed_a95": [
+    [
+     "/arms/etna/a95_upper_limit",
+     0.48
+    ],
+    [
+     "/arms/historical/a95_upper_limit",
+     0.36
+    ],
+    [
+     "/arms/kilauea/a95_upper_limit",
+     0.57
+    ],
+    [
+     "/pooled_report_only/a95_upper_limit",
+     0.38
+    ]
+   ]
+  },
+  "LR1": {
+   "pass": false,
+   "R": 0.2611260420731396,
+   "expected": 0.26101867339
+  }
+ },
+ "arms": [
+  {
+   "arm": "A1 Kilauea 2024-26 fountains",
+   "file": "kft_onsets.csv",
+   "n_onsets": 57,
+   "n_phase": 57,
+   "R": 0.163255,
+   "n_gaps": 56,
+   "median_gap_days": 10.903,
+   "min_gap_days": 1.236,
+   "max_gap_days": 52.701,
+   "limit_source": "LR0 rerun of pinned upper_limit.py (arm kilauea)",
+   "a95": 0.57,
+   "a50_schuster_rule": 0.47,
+   "a80_schuster_rule": 0.62,
+   "ul_R_obs": 0.16325528029268738,
+   "K_min": 232.2,
+   "dsigma_min_MPa_if_A_1kPa": 0.232
+  },
+  {
+   "arm": "A2 Etna 2020-22 fountains",
+   "file": "etna_onset_phases.csv",
+   "n_onsets": 60,
+   "n_phase": 60,
+   "R": 0.12072,
+   "n_gaps": 59,
+   "median_gap_days": 2.052,
+   "min_gap_days": 0.554,
+   "max_gap_days": 110.431,
+   "limit_source": "LR0 rerun of pinned upper_limit.py (arm etna)",
+   "a95": 0.48,
+   "a50_schuster_rule": 0.46,
+   "a80_schuster_rule": 0.61,
+   "ul_R_obs": 0.12072027434298106,
+   "K_min": 51.9,
+   "dsigma_min_MPa_if_A_1kPa": 0.052
+  },
+  {
+   "arm": "A3 Kilauea 1959-86 fountains",
+   "file": "hist_onset_phases.csv",
+   "n_onsets": 75,
+   "n_phase": 75,
+   "R": 0.07842,
+   "n_gaps": 72,
+   "median_gap_days": 20.792,
+   "min_gap_days": 0.528,
+   "max_gap_days": 77.392,
+   "limit_source": "LR0 rerun of pinned upper_limit.py (arm historical)",
+   "a95": 0.36,
+   "a50_schuster_rule": 0.41,
+   "a80_schuster_rule": 0.55,
+   "ul_R_obs": 0.07842023863864665,
+   "K_min": 701.2,
+   "dsigma_min_MPa_if_A_1kPa": 0.701
+  },
+  {
+   "arm": "A4 Sundhnukur dikes 2023-25",
+   "file": "iceland_onset_phases.csv",
+   "n_onsets": 10,
+   "n_phase": 10,
+   "R": 0.170179,
+   "n_gaps": 9,
+   "median_gap_days": 38.25,
+   "min_gap_days": 14.145,
+   "max_gap_days": 131.333,
+   "limit_source": "pinned upper_limit.limits, seed 20261227",
+   "a95": 0.77,
+   "a50_schuster_rule": null,
+   "a80_schuster_rule": null,
+   "ul_R_obs": 0.17017920548381849,
+   "K_min": 603.1,
+   "dsigma_min_MPa_if_A_1kPa": 0.603
+  },
+  {
+   "arm": "A5 rift dikes Krafla + Manda-Hararo",
+   "file": "rift_onset_phases.csv",
+   "n_onsets": 34,
+   "n_phase": 17,
+   "R": 0.261126,
+   "n_gaps": 32,
+   "median_gap_days": 100.099,
+   "min_gap_days": 31.583,
+   "max_gap_days": 1021.0,
+   "limit_source": "pinned upper_limit.limits, seed 20261228",
+   "a95": 0.89,
+   "a50_schuster_rule": 0.86,
+   "a80_schuster_rule": null,
+   "ul_R_obs": 0.2611260420731396,
+   "K_min": 1365.5,
+   "dsigma_min_MPa_if_A_1kPa": 1.365
+  },
+  {
+   "arm": "A5a Krafla 1975-84 dikes",
+   "file": "rift_onset_phases.csv",
+   "n_onsets": 20,
+   "n_phase": 7,
+   "R": 0.402644,
+   "n_gaps": 19,
+   "median_gap_days": 100.0,
+   "min_gap_days": 31.583,
+   "max_gap_days": 1021.0,
+   "limit_source": "pinned upper_limit.limits, seed 20261229",
+   "a95": null,
+   "a50_schuster_rule": null,
+   "a80_schuster_rule": null,
+   "ul_R_obs": 0.40264442094108344,
+   "K_min": null,
+   "dsigma_min_MPa_if_A_1kPa": null
+  },
+  {
+   "arm": "A5b Manda-Hararo 2005-10 dikes",
+   "file": "rift_onset_phases.csv",
+   "n_onsets": 14,
+   "n_phase": 10,
+   "R": 0.328523,
+   "n_gaps": 13,
+   "median_gap_days": 100.199,
+   "min_gap_days": 38.0,
+   "max_gap_days": 326.423,
+   "limit_source": "pinned upper_limit.limits, seed 20261230",
+   "a95": null,
+   "a50_schuster_rule": null,
+   "a80_schuster_rule": null,
+   "ul_R_obs": 0.3285231006697935,
+   "K_min": null,
+   "dsigma_min_MPa_if_A_1kPa": null
+  }
+ ],
+ "strongest_bound": {
+  "arm": "A5 rift dikes Krafla + Manda-Hararo",
+  "K_min": 1365.5
+ },
+ "episode58_provisional": {
+  "onset_utc": "2026-12-14T08:25Z",
+  "rows": [
+   {
+    "utc": "2026-12-14T08:20",
+    "phase_deg": "228.3",
+    "cos2E": "-0.423",
+    "W_m2s2": "-0.332"
+   },
+   {
+    "utc": "2026-12-14T08:30",
+    "phase_deg": "232.7",
+    "cos2E": "-0.426",
+    "W_m2s2": "-0.213"
+   }
+  ],
+  "phase_deg": 230.5,
+  "cos2E": -0.4245
+ }
+}

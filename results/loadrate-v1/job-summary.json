@@ -1,0 +1,69 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "kft-loadrate-v1",
+ "id": "5af14ab418bb",
+ "field": "earth-planets",
+ "run": "20261214T180537Z-earth-planets",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-15T11:00:07.723270+00:00",
+ "finished_at": "2026-12-15T11:10:48.853533+00:00",
+ "duration_seconds": 641,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 120.0
+ },
+ "peak_memory_gb": null,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -q numpy",
+   "exit": 0,
+   "seconds": 8
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_loadrate",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-mkdir",
+   "cmd": "mkdir -p /out/pinned && python fetch_pinned.py --dest /out/pinned > /out/fetch.txt 2>&1; cat /out/fetch.txt; grep -q '^FETCH-OK' /out/fetch.txt && python loadrate.py --pinned /out/pinned --out-dir /out > /out/loadrate.txt 2>&1; cat /out/loadrate.txt",
+   "exit": 0,
+   "seconds": 184
+  }
+ ],
+ "out_files": [
+  "fetch.txt",
+  "loadrate.txt",
+  "loadrate_summary.json",
+  "pinned/etna_onset_phases.csv",
+  "pinned/hist_onset_phases.csv",
+  "pinned/iceland_onset_phases.csv",
+  "pinned/kft_onsets.csv",
+  "pinned/kft_phase_table_2026-12.csv",
+  "pinned/rift_onset_phases.csv",
+  "pinned/rift_summary.json",
+  "pinned/upper_limit.py",
+  "pinned/upper_limit_summary.json"
+ ],
+ "out_files_total": 12,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-mkdir stdout] a/a95_upper_limit', 0.48), ('/arms/historical/a95_upper_limit', 0.36), ('/arms/kilauea/a95_upper_limit', 0.57), ('/pooled_report_only/a95_upper_limit', 0.38)]\nLR0 arms found: ['etna', 'historical', 'kilauea']\nLR1 DIFFER R=0.26112604207\nARM A1 Kilauea 2024-26 fountains | n=57 nphase=57 R=0.163 | median gap 10.903 d | a95=0.57 | K_min=232.2\nARM A2 Etna 2020-22 fountains | n=60 nphase=60 R=0.121 | median gap 2.052 d | a95=0.48 | K_min=51.9\nARM A3 Kilauea 1959-86 fountains | n=75 nphase=75 R=0.078 | median gap 20.792 d | a95=0.36 | K_min=701.2\nARM A4 Sundhnukur dikes 2023-25 | n=10 nphase=10 R=0.170 | median gap 38.25 d | a95=0.77 | K_min=603.1\nARM A5 rift dikes Krafla + Manda-Hararo | n=34 nphase=17 R=0.261 | median gap 100.099 d | a95=0.89 | K_min=1365.5\nARM A5a Krafla 1975-84 dikes | n=20 nphase=7 R=0.403 | median gap 100.0 d | a95=None | K_min=None\nARM A5b Manda-Hararo 2005-10 dikes | n=14 nphase=10 R=0.329 | median gap 100.199 d | a95=None | K_min=None\nSUMMARY strongest K_min 1365.5 from A5 rift dikes Krafla + Manda-Hararo (dsigma >= 1365.5 x tidal stress amplitude under the threshold model)\nEP58 provisional onset 2026-12-14T08:25Z phase_deg=230.5 cos2E=-0.4245\nDONE loadrate 0.1.0\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261214T180537Z-earth-planets\\loadrate)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-volc-loadrate, kept for later jobs)"
+ },
+ "note": ""
+}

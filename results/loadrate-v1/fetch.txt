@@ -1,0 +1,11 @@
+COMMIT ddae432c7ad5d5425d72d008cafa43289dbb1a15
+PIN power/upper_limit.py sha256=c456926f7c55733faf73f5cbdbe5d9a4746e446629e1d08f63b1dc30addba808 bytes=7177 MATCH True
+PIN results/kft-v1/kft_onsets.csv sha256=42fccaea060ab322654f6ef7a7852478f0c3d1df016a1d55745392d4de2bc447 bytes=3471 MATCH True
+PIN results/kft-v1/kft_phase_table_2026-12.csv sha256=5648409aaac119902d29612ff783dddc042b0face4df70b65e9714774ec36455 bytes=474745 MATCH True
+PIN results/etna-tides-v2/out/etna_onset_phases.csv sha256=ddc2b0b2dc8e31d0a48ccf00209818d476af07f7dac3070e6350caaf819c8027 bytes=3662 MATCH True
+PIN results/hist-tides-v1/out/hist_onset_phases.csv sha256=5610dac35a0518191c3f1c3e4fabdd8de3dfe959b28dd6108b82281c3b6f3339 bytes=3996 MATCH True
+PIN results/iceland-stage2-sealed/out/ice/iceland_onset_phases.csv sha256=d41c3f6ad3b8c4e496d0153a05aa03d7824986103f3e1e06615a20d2ce6cd0b4 bytes=739 MATCH True
+PIN results/rift-stage2/rift_onset_phases.csv sha256=9b470717100e3f699c285dee5342c1b85d7386d0fd580952dec61ec984474292 bytes=1709 MATCH True
+PIN results/rift-stage2/rift_summary.json sha256=71320c3249c6a03696b80bd29d90e377ec558e1978362caf2c353d8cf7a6f90d bytes=3019 MATCH True
+PIN results/power-null-inspiron-1208/pw/out/upper_limit_summary.json sha256=346c195c0acd54c449a28506a6b143f8ca9e611b50a26caebd5ec417b6b0b1dd bytes=54168 MATCH True
+FETCH-OK 9
